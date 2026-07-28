@@ -270,9 +270,10 @@ function buildGroupTrack(
     const xs = np.generations.map(xFor);
     const y = ys[i] + CEN;
     const laneCol = np.status === "discontinued" ? GREY2 : GREY4;
-    // 廃番レーンは最終世代のノードで切らず、販売終了の年まで伸ばす。
+    // レーンは最終世代のノードで切らない。廃番は販売終了の年まで、現行は「現在」まで
+    // 伸ばす（いまも売られていることが読み取れ、後発の派生の分岐点も親レーンに載る）。
     const endYear = np.status === "discontinued" ? np.endYear : undefined;
-    const xEnd = endYear != null ? xFor(endYear) : xs[xs.length - 1];
+    const xEnd = endYear != null ? xFor(endYear) : xFor(Y1);
     connectors.push({
       kind: "line",
       x1: xs[0],

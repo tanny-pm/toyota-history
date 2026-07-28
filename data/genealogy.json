@@ -313,6 +313,104 @@
       }
     },
     {
+      "label": "GRカローラ",
+      "sub": "派生 / カローラ",
+      "category": "sedan",
+      "status": "active",
+      "currentYear": 2022,
+      "derivativeOf": "カローラ",
+      "branchYear": 2022,
+      "generations": [2022],
+      "overviews": {
+        "2022": "GRヤリスで作った3気筒ターボと四輪駆動を、より実用的なカローラのハッチバック車体に移した高性能モデル。二人乗り寄りのヤリスに対し、後席や積載を確保しつつ本格的な走りを持たせた。GRの技術を日常使える形へ広げた一台と位置づけられる。"
+      },
+      "images": {
+        "2022": {
+          "src": "vehicles/coupe-sports-18-2022.jpg",
+          "credit": "MercurySable99",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Toyota_GR_Corolla_Circuit_Edition,_front_left,_06-08-2024.jpg"
+        }
+      }
+    },
+    {
+      "label": "カローラクロス",
+      "sub": "派生 / カローラ",
+      "category": "sedan",
+      "status": "active",
+      "currentYear": 2021,
+      "generations": [2021],
+      "overviews": {
+        "2021": "カローラの車台を用いて仕立てたSUVで、ヤリスクロスより一回り大きく、家族向けの余裕を持たせた。悪路志向は控えめで、普段使いのしやすさとハイブリッドの燃費を売りにした。世界各地で幅広く売られている。"
+      },
+      "images": {
+        "2021": {
+          "src": "vehicles/suv-11-2021.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_Hybrid_1X7A1861.jpg"
+        }
+      },
+      "derivativeOf": "カローラ",
+      "branchYear": 2021
+    },
+    {
+      "label": "カローラレビン",
+      "sub": "派生 / カローラ",
+      "category": "sedan",
+      "status": "discontinued",
+      "endYear": 2000,
+      "derivativeOf": "カローラ",
+      "branchYear": 1972,
+      "generations": [1972, 1979, 1983, 1987, 1991, 1995],
+      "overviews": {
+        "1972": "カローラをベースに、ツインカムの2T-Gエンジンを積んだスポーツ版として登場した初代。型式からTE27とも呼ばれる。オーバーフェンダーを張り出した精悍な姿で、大衆車のカローラに走りの顔を与えた一台だった。",
+        "1979": "2代目。角ばったボディに変わり、上級化が進んだ。エンジンは引き続きツインカムを軸にしつつ、装備や快適性も高めていった。次に控える名機の陰にやや隠れがちだが、レビンの系譜をつないだ世代である。",
+        "1983": "3代目。後輪駆動で軽い車体を持つAE86型で、「ハチロク」の通称で知られる。レビンは固定式の丸目ヘッドライトを持つ。走り好きに支持され、のちの漫画やドリフト文化を通じて長く語り継がれることになった。カローラ系の後輪駆動としては最後の世代にあたる。",
+        "1987": "4代目AE92。ここで前輪駆動へ移り、スーパーチャージャー付きなど新しい高性能版もそろえた。ハチロクからの駆動方式の変化に戸惑う声もあったが、車体は近代化され速さそのものは上がったと言われる。",
+        "1991": "5代目AE101。バブル期らしく装備が充実し、ボディも一段と立派になった。高回転まで回る4A-Gの20バルブ版を積む型もあり、エンジンの気持ちよさで選ぶ人が多かったという。",
+        "1995": "6代目AE111にして最終型。軽さを取り戻す方向で見直され、20バルブの4A-Gも改良された。しかしクーペ需要そのものが細り、レビンとしての歴史はこの代で終わった。"
+      },
+      "images": {
+        "1972": {
+          "src": "vehicles/coupe-sports-02-1972.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Toyota_Corolla_Levin_TE27.jpg"
+        },
+        "1979": {
+          "src": "vehicles/coupe-sports-02-1979.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Coup%C3%A9_1.6_GT_DOHC_(TE71)_01.jpg"
+        },
+        "1983": {
+          "src": "vehicles/coupe-sports-02-1983.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_LEVIN_GT_APEX_(E-AE86-ECMVF)_front.jpg"
+        },
+        "1987": {
+          "src": "vehicles/coupe-sports-02-1987.jpg",
+          "credit": "Shadman Samee from Dhaka, Bangladesh",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Levin_AE92,_Bangladesh._(37856197696).jpg"
+        },
+        "1991": {
+          "src": "vehicles/coupe-sports-02-1991.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993-1995_Toyota_Corolla_Levin_(AE101)_GT_Apex_coupe_01.jpg"
+        },
+        "1995": {
+          "src": "vehicles/coupe-sports-02-1995.jpg",
+          "credit": "ae_works",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Corolla_Levin_XZ_(AE111).jpg"
+        }
+      }
+    },
+    {
       "label": "スプリンター",
       "sub": "派生 / カローラ",
       "category": "sedan",
@@ -379,6 +477,62 @@
           "credit": "Kuha455405",
           "license": "CC BY-SA 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter.jpg"
+        }
+      }
+    },
+    {
+      "label": "スプリンタートレノ",
+      "sub": "派生 / スプリンター",
+      "category": "sedan",
+      "status": "discontinued",
+      "endYear": 2000,
+      "derivativeOf": "スプリンター",
+      "branchYear": 1972,
+      "generations": [1972, 1979, 1983, 1987, 1991, 1995],
+      "overviews": {
+        "1972": "カローラの姉妹車スプリンターに、レビンと同じツインカムを積んだ兄弟モデル。型式はTE27。基本はレビンと共通ながら、販売店の違いで別の名前が与えられた。ツインカム大衆スポーツの初代にあたる。",
+        "1979": "2代目。レビンと足並みをそろえて角ばったボディへ更新された。中身はレビンとほぼ共通で、外観の細部と売る店が違うという関係が続いた。次の代の名声を前にした端境期の世代である。",
+        "1983": "3代目AE86。トレノはリトラクタブル式の格納ヘッドライトを持ち、同じハチロクでも固定ライトのレビンと顔が違う。軽い後輪駆動として走り好きに愛され、漫画の主役車として世界的に知られるようになった。カローラ系後輪駆動の最終世代でもある。",
+        "1987": "4代目AE92。レビンと同様に前輪駆動化した。ハチロクからの方向転換で性格は変わったが、装備と車体はしっかり現代化された。姉妹のレビンと歩みをそろえた世代だった。",
+        "1991": "5代目AE101。豪華さと車格が増し、20バルブの4A-Gを積む型も設定された。トレノとレビンの差はますます小さくなり、選ぶ楽しみより中身の完成度で語られるようになっていった。",
+        "1995": "6代目AE111が最終型。軽量化に振り直したものの、クーペ人気の後退には抗えなかった。スプリンタートレノの名前はこの代で使われなくなった。"
+      },
+      "images": {
+        "1972": {
+          "src": "vehicles/coupe-sports-03-1972.jpg",
+          "credit": "dacheket from Tochigi, Japan, cropped and altered by uploader Mr.choppers",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Trueno_TE27_orange.jpg"
+        },
+        "1979": {
+          "src": "vehicles/coupe-sports-03-1979.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-TE71_Sprinter_COUPE_1600_TRUENO_(24041409514).jpg"
+        },
+        "1983": {
+          "src": "vehicles/trueno-1983.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE86_Sprinter_Trueno_GT_APEX_(22010314081).jpg"
+        },
+        "1987": {
+          "src": "vehicles/coupe-sports-03-1987.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_GT_APEX_(E-AE92)_front.jpg"
+        },
+        "1991": {
+          "src": "vehicles/coupe-sports-03-1991.jpg",
+          "credit": "Almighty Franklinstein",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE101_Sprinter_Trueno_GT_APEX_(06061701492).jpg"
+        },
+        "1995": {
+          "src": "vehicles/coupe-sports-03-1995.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_BZ-G_(AE111)_front.JPG"
         }
       }
     },
@@ -1300,17 +1454,17 @@
       }
     },
     {
-      "label": "スープラ",
-      "sub": "1986–2002 廃番",
+      "label": "スープラ / GRスープラ",
+      "sub": "1986–現行",
       "category": "coupe-sports",
-      "status": "discontinued",
-      "endYear": 2002,
+      "status": "active",
       "derivativeOf": "セリカXX",
       "branchYear": 1986,
-      "generations": [1986, 1993],
+      "generations": [1986, 1993, 2019],
       "overviews": {
         "1986": "セリカXXの後継として、セリカの名を外し独立したスポーツカーになった最初の世代。型式A70で、直列6気筒やターボを積んだ。国内でも初めてスープラを名乗り、本格的なグランツーリスモへ舵を切った。",
-        "1993": "型式A80。2JZ-GTEという直列6気筒ツインターボを積み、大きな出力に耐える素性の良さから、のちに世界中のチューニング好きに支持された。映画での活躍もあって伝説的な人気を得たが、国内販売はこの代で終わった。"
+        "1993": "型式A80。2JZ-GTEという直列6気筒ツインターボを積み、大きな出力に耐える素性の良さから、のちに世界中のチューニング好きに支持された。映画での活躍もあって伝説的な人気を得たが、国内販売はこの代で終わった。",
+        "2019": "長く途絶えていたスープラの名を復活させた世代。BMWと共同で開発し、同社のZ4と車台やエンジンの多くを分け合う。直列6気筒と後輪駆動という往年の要素を受け継ぎつつ、開発は国際的な協業で進めた点が特徴だと言われる。"
       },
       "images": {
         "1986": {
@@ -1324,27 +1478,15 @@
           "credit": "John Robert McPherson",
           "license": "CC0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_1994_Coupe_Pacific_Highway_Chinderah_NSW_P1020175.jpg"
-        }
-      }
-    },
-    {
-      "label": "GRスープラ",
-      "sub": "2019–現行",
-      "category": "coupe-sports",
-      "status": "active",
-      "currentYear": 2019,
-      "generations": [2019],
-      "overviews": {
-        "2019": "長く途絶えていたスープラの名を復活させた世代。BMWと共同で開発し、同社のZ4と車台やエンジンの多くを分け合う。直列6気筒と後輪駆動という往年の要素を受け継ぎつつ、開発は国際的な協業で進めた点が特徴だと言われる。"
-      },
-      "images": {
+        },
         "2019": {
           "src": "vehicles/coupe-sports-11-2019.jpg",
           "credit": "SsmIntrigue",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_09-08-2019_1.jpg"
         }
-      }
+      },
+      "currentYear": 2019
     },
     {
       "label": "ソアラ",
@@ -1432,14 +1574,14 @@
       }
     },
     {
-      "label": "86",
-      "sub": "2012–2021 廃番",
+      "label": "86 / GR86",
+      "sub": "2012–現行",
       "category": "coupe-sports",
-      "status": "discontinued",
-      "endYear": 2021,
-      "generations": [2012],
+      "status": "active",
+      "generations": [2012, 2021],
       "overviews": {
-        "2012": "トヨタがスバルと共同で開発した後輪駆動スポーツ。スバルの水平対向エンジンを低く積み、軽い車体で操る楽しさを狙った。名前と思想はかつてのハチロクを受け継ぎ、手の届く値段で走りを味わえる車として若い世代にも支持された。"
+        "2012": "トヨタがスバルと共同で開発した後輪駆動スポーツ。スバルの水平対向エンジンを低く積み、軽い車体で操る楽しさを狙った。名前と思想はかつてのハチロクを受け継ぎ、手の届く値段で走りを味わえる車として若い世代にも支持された。",
+        "2021": "86の2代目にあたり、GRブランドのもとで生まれ変わった。スバルとの共同開発は続き、エンジンの排気量を増やして低回転からの力強さを補った。初代で指摘された非力さへの答えという色合いが濃く、走りの素性をさらに磨いた世代である。"
       },
       "images": {
         "2012": {
@@ -1447,139 +1589,15 @@
           "credit": "Tokumeigakarinoaoshima",
           "license": "CC0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_86_GT%22Limited%22_(ZN6)_front.jpg"
-        }
-      }
-    },
-    {
-      "label": "GR86",
-      "sub": "2021–現行",
-      "category": "coupe-sports",
-      "status": "active",
-      "currentYear": 2021,
-      "generations": [2021],
-      "overviews": {
-        "2021": "86の2代目にあたり、GRブランドのもとで生まれ変わった。スバルとの共同開発は続き、エンジンの排気量を増やして低回転からの力強さを補った。初代で指摘された非力さへの答えという色合いが濃く、走りの素性をさらに磨いた世代である。"
-      },
-      "images": {
+        },
         "2021": {
           "src": "vehicles/coupe-sports-14-2021.jpg",
           "credit": "Tokumeigakarinoaoshima",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR86_RZ_(3BA-ZN8-A2E8)_front.jpg"
         }
-      }
-    },
-    {
-      "label": "カローラレビン",
-      "sub": "派生 / カローラ",
-      "category": "coupe-sports",
-      "status": "discontinued",
-      "endYear": 2000,
-      "derivativeOf": "カローラ",
-      "branchYear": 1972,
-      "generations": [1972, 1979, 1983, 1987, 1991, 1995],
-      "overviews": {
-        "1972": "カローラをベースに、ツインカムの2T-Gエンジンを積んだスポーツ版として登場した初代。型式からTE27とも呼ばれる。オーバーフェンダーを張り出した精悍な姿で、大衆車のカローラに走りの顔を与えた一台だった。",
-        "1979": "2代目。角ばったボディに変わり、上級化が進んだ。エンジンは引き続きツインカムを軸にしつつ、装備や快適性も高めていった。次に控える名機の陰にやや隠れがちだが、レビンの系譜をつないだ世代である。",
-        "1983": "3代目。後輪駆動で軽い車体を持つAE86型で、「ハチロク」の通称で知られる。レビンは固定式の丸目ヘッドライトを持つ。走り好きに支持され、のちの漫画やドリフト文化を通じて長く語り継がれることになった。カローラ系の後輪駆動としては最後の世代にあたる。",
-        "1987": "4代目AE92。ここで前輪駆動へ移り、スーパーチャージャー付きなど新しい高性能版もそろえた。ハチロクからの駆動方式の変化に戸惑う声もあったが、車体は近代化され速さそのものは上がったと言われる。",
-        "1991": "5代目AE101。バブル期らしく装備が充実し、ボディも一段と立派になった。高回転まで回る4A-Gの20バルブ版を積む型もあり、エンジンの気持ちよさで選ぶ人が多かったという。",
-        "1995": "6代目AE111にして最終型。軽さを取り戻す方向で見直され、20バルブの4A-Gも改良された。しかしクーペ需要そのものが細り、レビンとしての歴史はこの代で終わった。"
       },
-      "images": {
-        "1972": {
-          "src": "vehicles/coupe-sports-02-1972.jpg",
-          "credit": "TTTNIS",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Toyota_Corolla_Levin_TE27.jpg"
-        },
-        "1979": {
-          "src": "vehicles/coupe-sports-02-1979.jpg",
-          "credit": "Rutger van der Maar",
-          "license": "CC BY 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Coup%C3%A9_1.6_GT_DOHC_(TE71)_01.jpg"
-        },
-        "1983": {
-          "src": "vehicles/coupe-sports-02-1983.jpg",
-          "credit": "Tokumeigakarinoaoshima",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_LEVIN_GT_APEX_(E-AE86-ECMVF)_front.jpg"
-        },
-        "1987": {
-          "src": "vehicles/coupe-sports-02-1987.jpg",
-          "credit": "Shadman Samee from Dhaka, Bangladesh",
-          "license": "CC BY-SA 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Levin_AE92,_Bangladesh._(37856197696).jpg"
-        },
-        "1991": {
-          "src": "vehicles/coupe-sports-02-1991.jpg",
-          "credit": "OSX",
-          "license": "Public domain",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993-1995_Toyota_Corolla_Levin_(AE101)_GT_Apex_coupe_01.jpg"
-        },
-        "1995": {
-          "src": "vehicles/coupe-sports-02-1995.jpg",
-          "credit": "ae_works",
-          "license": "CC BY 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Corolla_Levin_XZ_(AE111).jpg"
-        }
-      }
-    },
-    {
-      "label": "スプリンタートレノ",
-      "sub": "派生 / スプリンター",
-      "category": "coupe-sports",
-      "status": "discontinued",
-      "endYear": 2000,
-      "derivativeOf": "スプリンター",
-      "branchYear": 1972,
-      "generations": [1972, 1979, 1983, 1987, 1991, 1995],
-      "overviews": {
-        "1972": "カローラの姉妹車スプリンターに、レビンと同じツインカムを積んだ兄弟モデル。型式はTE27。基本はレビンと共通ながら、販売店の違いで別の名前が与えられた。ツインカム大衆スポーツの初代にあたる。",
-        "1979": "2代目。レビンと足並みをそろえて角ばったボディへ更新された。中身はレビンとほぼ共通で、外観の細部と売る店が違うという関係が続いた。次の代の名声を前にした端境期の世代である。",
-        "1983": "3代目AE86。トレノはリトラクタブル式の格納ヘッドライトを持ち、同じハチロクでも固定ライトのレビンと顔が違う。軽い後輪駆動として走り好きに愛され、漫画の主役車として世界的に知られるようになった。カローラ系後輪駆動の最終世代でもある。",
-        "1987": "4代目AE92。レビンと同様に前輪駆動化した。ハチロクからの方向転換で性格は変わったが、装備と車体はしっかり現代化された。姉妹のレビンと歩みをそろえた世代だった。",
-        "1991": "5代目AE101。豪華さと車格が増し、20バルブの4A-Gを積む型も設定された。トレノとレビンの差はますます小さくなり、選ぶ楽しみより中身の完成度で語られるようになっていった。",
-        "1995": "6代目AE111が最終型。軽量化に振り直したものの、クーペ人気の後退には抗えなかった。スプリンタートレノの名前はこの代で使われなくなった。"
-      },
-      "images": {
-        "1972": {
-          "src": "vehicles/coupe-sports-03-1972.jpg",
-          "credit": "dacheket from Tochigi, Japan, cropped and altered by uploader Mr.choppers",
-          "license": "CC BY 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Trueno_TE27_orange.jpg"
-        },
-        "1979": {
-          "src": "vehicles/coupe-sports-03-1979.jpg",
-          "credit": "先従隗始",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-TE71_Sprinter_COUPE_1600_TRUENO_(24041409514).jpg"
-        },
-        "1983": {
-          "src": "vehicles/trueno-1983.jpg",
-          "credit": "先従隗始",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE86_Sprinter_Trueno_GT_APEX_(22010314081).jpg"
-        },
-        "1987": {
-          "src": "vehicles/coupe-sports-03-1987.jpg",
-          "credit": "Tokumeigakarinoaoshima",
-          "license": "CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_GT_APEX_(E-AE92)_front.jpg"
-        },
-        "1991": {
-          "src": "vehicles/coupe-sports-03-1991.jpg",
-          "credit": "Almighty Franklinstein",
-          "license": "CC BY-SA 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE101_Sprinter_Trueno_GT_APEX_(06061701492).jpg"
-        },
-        "1995": {
-          "src": "vehicles/coupe-sports-03-1995.jpg",
-          "credit": "Tokumeigakarinoaoshima",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_BZ-G_(AE111)_front.JPG"
-        }
-      }
+      "currentYear": 2021
     },
     {
       "label": "サイノス",
@@ -1644,48 +1662,6 @@
           "credit": "Tokumeigakarinoaoshima",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CURREN_FS_(E-ST206)_front.jpg"
-        }
-      }
-    },
-    {
-      "label": "GRヤリス",
-      "sub": "2020–現行",
-      "category": "coupe-sports",
-      "status": "active",
-      "currentYear": 2020,
-      "derivativeOf": "ヤリス",
-      "branchYear": 2020,
-      "generations": [2020],
-      "overviews": {
-        "2020": "ラリー参戦に必要な認定を得るため、ヤリスの名を借りて専用に作り上げたスポーツモデル。3気筒ターボと四輪駆動のGR-FOURを組み合わせ、屋根やドアまで専用設計にした。市販車をベースにする従来のやり方と逆に、競技のための車を一般にも売った点が異例だった。"
-      },
-      "images": {
-        "2020": {
-          "src": "vehicles/coupe-sports-17-2020.jpg",
-          "credit": "Alexander-93",
-          "license": "CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Yaris_RZ_(2020)_IMG_9308.jpg"
-        }
-      }
-    },
-    {
-      "label": "GRカローラ",
-      "sub": "2022–現行",
-      "category": "coupe-sports",
-      "status": "active",
-      "currentYear": 2022,
-      "derivativeOf": "カローラ",
-      "branchYear": 2022,
-      "generations": [2022],
-      "overviews": {
-        "2022": "GRヤリスで作った3気筒ターボと四輪駆動を、より実用的なカローラのハッチバック車体に移した高性能モデル。二人乗り寄りのヤリスに対し、後席や積載を確保しつつ本格的な走りを持たせた。GRの技術を日常使える形へ広げた一台と位置づけられる。"
-      },
-      "images": {
-        "2022": {
-          "src": "vehicles/coupe-sports-18-2022.jpg",
-          "credit": "MercurySable99",
-          "license": "CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Toyota_GR_Corolla_Circuit_Edition,_front_left,_06-08-2024.jpg"
         }
       }
     },
@@ -1949,44 +1925,6 @@
           "credit": "Ahri.boy",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Raize_2021_Red.jpg"
-        }
-      }
-    },
-    {
-      "label": "ヤリスクロス",
-      "sub": "2020–現行",
-      "category": "suv",
-      "status": "active",
-      "currentYear": 2020,
-      "generations": [2020],
-      "overviews": {
-        "2020": "コンパクトカーのヤリスをもとに背を高くしたSUVで、扱いやすい大きさと荷室の使い勝手を両立させた。四輪駆動やハイブリッドも選べ、都市で使うちょうどよいSUVとして人気を得た。"
-      },
-      "images": {
-        "2020": {
-          "src": "vehicles/suv-10-2020.jpg",
-          "credit": "Alexander-93",
-          "license": "CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1846.jpg"
-        }
-      }
-    },
-    {
-      "label": "カローラクロス",
-      "sub": "2021–現行",
-      "category": "suv",
-      "status": "active",
-      "currentYear": 2021,
-      "generations": [2021],
-      "overviews": {
-        "2021": "カローラの車台を用いて仕立てたSUVで、ヤリスクロスより一回り大きく、家族向けの余裕を持たせた。悪路志向は控えめで、普段使いのしやすさとハイブリッドの燃費を売りにした。世界各地で幅広く売られている。"
-      },
-      "images": {
-        "2021": {
-          "src": "vehicles/suv-11-2021.jpg",
-          "credit": "Alexander-93",
-          "license": "CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_Hybrid_1X7A1861.jpg"
         }
       }
     },
@@ -3211,6 +3149,48 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-2024_Toyota_Yaris_Hybrid.jpg"
         }
       }
+    },
+    {
+      "label": "GRヤリス",
+      "sub": "派生 / ヤリス",
+      "category": "compact",
+      "status": "active",
+      "currentYear": 2020,
+      "derivativeOf": "ヤリス",
+      "branchYear": 2020,
+      "generations": [2020],
+      "overviews": {
+        "2020": "ラリー参戦に必要な認定を得るため、ヤリスの名を借りて専用に作り上げたスポーツモデル。3気筒ターボと四輪駆動のGR-FOURを組み合わせ、屋根やドアまで専用設計にした。市販車をベースにする従来のやり方と逆に、競技のための車を一般にも売った点が異例だった。"
+      },
+      "images": {
+        "2020": {
+          "src": "vehicles/coupe-sports-17-2020.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Yaris_RZ_(2020)_IMG_9308.jpg"
+        }
+      }
+    },
+    {
+      "label": "ヤリスクロス",
+      "sub": "派生 / ヤリス",
+      "category": "compact",
+      "status": "active",
+      "currentYear": 2020,
+      "generations": [2020],
+      "overviews": {
+        "2020": "コンパクトカーのヤリスをもとに背を高くしたSUVで、扱いやすい大きさと荷室の使い勝手を両立させた。四輪駆動やハイブリッドも選べ、都市で使うちょうどよいSUVとして人気を得た。"
+      },
+      "images": {
+        "2020": {
+          "src": "vehicles/suv-10-2020.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1846.jpg"
+        }
+      },
+      "derivativeOf": "ヤリス",
+      "branchYear": 2020
     },
     {
       "label": "bB",

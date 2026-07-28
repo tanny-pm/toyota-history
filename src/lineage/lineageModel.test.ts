@@ -48,6 +48,32 @@ describe("buildLineageView", () => {
     });
   });
 
+  it("後継としての GR は素の車種と1系統に統合される（86 / GR86）", () => {
+    const gens = allNodes.filter((n) => n.label === "86 / GR86").map((n) => n.year);
+    expect(gens).toEqual([2012, 2021]);
+    expect(allNodes.some((n) => n.label === "GR86")).toBe(false);
+    expect(allNodes.some((n) => n.label === "GRスープラ")).toBe(false);
+  });
+
+  it("併売の GR・クロス系は素の車種と同じグループに並ぶ", () => {
+    const inGroup = (id: string) =>
+      new Set(view.groups.find((g) => g.id === id)!.nodes.map((n) => n.label));
+    const compact = inGroup("compact");
+    for (const l of ["ヤリス", "GRヤリス", "ヤリスクロス"]) expect(compact).toContain(l);
+    const sedan = inGroup("sedan");
+    for (const l of ["カローラ", "GRカローラ", "カローラクロス"]) expect(sedan).toContain(l);
+  });
+
+  it("現行レーンは「現在」まで伸びる（派生の分岐点が親レーンに載る）", () => {
+    // trackW = xFor(Y1) + 70 なので、現在の x は trackW - 70
+    const xNow = view.axis.trackW - 70;
+    const compact = view.groups.find((g) => g.id === "compact")!;
+    const yarisNodes = compact.nodes.filter((n) => n.label === "ヤリス");
+    expect(yarisNodes.length).toBeGreaterThan(0);
+    const lanes = compact.connectors.filter((c) => c.kind === "line" && c.x2 === xNow);
+    expect(lanes.length).toBeGreaterThan(0);
+  });
+
   it("廃番ネームプレートは販売終了年まで伸ばした終端印を持つ", () => {
     const discontinued = genealogy.nameplates.filter((n) => n.status === "discontinued");
     const marks = new Map(view.groups.flatMap((g) => g.endMarks).map((m) => [m.label, m] as const));
