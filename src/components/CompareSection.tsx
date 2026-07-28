@@ -42,7 +42,15 @@ export function CompareSection({ view }: { view: LineageView }) {
                 </div>
                 {v.cells.map((cell, ci) => (
                   <div key={ci} style={css(cell.style)}>
-                    <span style={css(cell.textStyle)}>{cell.text}</span>
+                    {cell.badges.length > 0 ? (
+                      cell.badges.map((b) => (
+                        <span key={b.label} title={b.title} style={css(b.style)}>
+                          {b.label}
+                        </span>
+                      ))
+                    ) : (
+                      <span style={css(cell.textStyle)}>{cell.text}</span>
+                    )}
                     {cell.tag && <span style={css(cell.tagStyle)}>{cell.tag}</span>}
                   </div>
                 ))}

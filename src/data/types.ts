@@ -2,6 +2,7 @@
 // buildLineageView() はこれらを入力に受け取り、描画用の LineageView を組み立てる。
 // レイヤは3つ: 系譜（手書き）/ 現行車種マニフェスト＋列定義（手書き）/ 諸元（機械生成）。
 
+import type { DriveLayout, Powertrain } from "./badges";
 import type { CategoryId } from "./categories";
 
 // ---- 系譜レイヤ（手書き: data/genealogy.json） ----
@@ -24,6 +25,16 @@ export interface Nameplate {
   branchYear?: number;
   /** 世代の年リスト（左→右に並ぶノード） */
   generations: number[];
+  /**
+   * 世代ごとのパワートレイン（キー = generations の年を文字列化）。
+   * 1世代に複数の設定がありうるため配列。語彙は badges.ts の POWERTRAINS。
+   */
+  powertrains?: Record<string, Powertrain[]>;
+  /**
+   * 世代ごとの駆動方式（キー = generations の年を文字列化）。
+   * 配列の先頭が代表値で、樹形図ノードにはこれだけを表示する。語彙は badges.ts の DRIVES。
+   */
+  drive?: Record<string, DriveLayout[]>;
   /**
    * 世代ごとの解説文（キー = generations の年を文字列化）。
    * ノードクリック時の詳細パネルに表示するプロトタイプ用のダミー文。任意。
