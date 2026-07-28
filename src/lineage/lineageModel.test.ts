@@ -48,6 +48,31 @@ describe("buildLineageView", () => {
     });
   });
 
+  it("廃番ネームプレートは販売終了年まで伸ばした終端印を持つ", () => {
+    const discontinued = genealogy.nameplates.filter((n) => n.status === "discontinued");
+    const marks = new Map(view.groups.flatMap((g) => g.endMarks).map((m) => [m.label, m] as const));
+    expect(discontinued.length).toBeGreaterThan(0);
+    for (const np of discontinued) {
+      const m = marks.get(np.label);
+      expect(m, `${np.label} の終端印が無い`).toBeDefined();
+      expect(m!.text).toBe(`${np.endYear}年 販売終了`);
+    }
+    // 現行ネームプレートには付かない
+    const activeLabels = new Set(
+      genealogy.nameplates.filter((n) => n.status === "active").map((n) => n.label),
+    );
+    expect([...marks.keys()].some((l) => activeLabels.has(l))).toBe(false);
+  });
+
+  it("写真のあるノードは imageThumb を持ち、無いノードは両方とも undefined", () => {
+    const withImage = allNodes.filter((n) => n.image);
+    expect(withImage.length).toBeGreaterThan(0);
+    for (const n of withImage) {
+      expect(n.imageThumb).toBe(n.image!.src.replace(/^vehicles\//, "vehicles/thumb/"));
+    }
+    expect(allNodes.filter((n) => !n.image).every((n) => n.imageThumb === undefined)).toBe(true);
+  });
+
   it("現行ノードは active な各ネームプレートの currentYear に1件ずつ付く", () => {
     const expected = genealogy.nameplates.filter(
       (n) => n.status === "active" && n.currentYear != null,

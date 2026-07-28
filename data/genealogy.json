@@ -27,6 +27,104 @@
         "2012": "14代目。台形の大きなグリルで顔つきを大胆に変え、ピンク色のクラウンを期間限定で売り出す話題づくりも行った代。堅い高級車のイメージを崩し、若い客の興味を引こうとした。賛否はあったが、クラウンらしさの幅を広げる試みだった。",
         "2018": "15代目。TNGAと呼ばれる新しい車台に載せ替え、通信機能を全車へ標準で備えた代。走りと乗り心地の両立を狙い、正統な4ドアセダンとしてのクラウンをもう一段磨いた。ただしセダン人気の後退もあり、次の代でクラウンは大きく姿を変えることになる。",
         "2022": "長く4ドアセダン一本だったクラウンが、この代でクロスオーバーを筆頭に複数のボディ形状へ広がった。国内向けに近かった車を世界で売る方針へ切り替えた世代でもある。伝統からの振り切り方には賛否があったが、名前を残すための選択だったと見られている。"
+      },
+      "images": {
+        "1955": {
+          "src": "vehicles/crown-1955.jpg",
+          "credit": "Morio",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyopet_Crown_RS_(1955)_front-left_Toyota_Automobile_Museum.jpg"
+        },
+        "1962": {
+          "src": "vehicles/sedan-01-1962.jpg",
+          "credit": "DryPot",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ToyotaCrown_1962_1.JPG"
+        },
+        "1967": {
+          "src": "vehicles/sedan-01-1967.jpg",
+          "credit": "sv1ambo",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Toyota_Crown_Deluxe_2300,_front_right.jpg"
+        },
+        "1971": {
+          "src": "vehicles/sedan-01-1971.jpg",
+          "credit": "DryPot",
+          "license": "CC BY 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ToyotaCrown_1971_1.JPG"
+        },
+        "1974": {
+          "src": "vehicles/sedan-01-1974.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1974-1976_Toyota_Crown_2000_Super_Saloon.jpg"
+        },
+        "1979": {
+          "src": "vehicles/sedan-01-1979.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Crown_Royal_Saloon_2.8_MS112.jpg"
+        },
+        "1983": {
+          "src": "vehicles/sedan-01-1983.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-MS123_Crown_4Door_Hardtop_Royal_Saloon_G_(23052110211).jpg"
+        },
+        "1987": {
+          "src": "vehicles/sedan-01-1987.jpg",
+          "credit": "Navigator84",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_S130_Sedan_01_China_2016-04-07.jpg"
+        },
+        "1991": {
+          "src": "vehicles/sedan-01-1991.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Toyota_Crown_(16570864304).jpg"
+        },
+        "1995": {
+          "src": "vehicles/sedan-01-1995.jpg",
+          "credit": "Charles from Port Chester, New York",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Royal_Saloon_(S150,_1996)_(52230889520).jpg"
+        },
+        "1999": {
+          "src": "vehicles/sedan-01-1999.jpg",
+          "credit": "Jones028 from Hong Kong",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_Crown_Royal_Saloon_(49907109813).jpg"
+        },
+        "2003": {
+          "src": "vehicles/sedan-01-2003.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003-2005_Toyota_Crown_Royal_Saloon.jpg"
+        },
+        "2008": {
+          "src": "vehicles/sedan-01-2008.jpg",
+          "credit": "Ypy31",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CrownRoyalsaloon.jpg"
+        },
+        "2012": {
+          "src": "vehicles/sedan-01-2012.jpg",
+          "credit": "CEFICEFI",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_CROWN_S210_Athlete_01.JPG"
+        },
+        "2018": {
+          "src": "vehicles/sedan-01-2018.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Crown_2.0_S.jpg"
+        },
+        "2022": {
+          "src": "vehicles/sedan-01-2022.jpg",
+          "credit": "Benespit",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Toyota_Crown_Crossover_1.jpg"
+        }
       }
     },
     {
@@ -34,6 +132,7 @@
       "sub": "派生 / クラウン",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2018,
       "derivativeOf": "クラウン",
       "branchYear": 1991,
       "generations": [1991, 1995, 1999, 2004, 2009, 2013],
@@ -44,6 +143,44 @@
         "2004": "クラウン全体の刷新に合わせて作り直された4代目。上級らしい落ち着きを保ちつつ、走りや安全の装備も現代化した。高級車の主役がレクサスへ移るなかで、クラウンの頂点という立ち位置を守った。",
         "2009": "レクサスLSなどに高級車の座を譲るなか、クラウンの最上級として存在を保った5代目。ハイブリッドを積むなど時代に合わせた装備を加えた。役割が重なる車が増え、マジェスタ独自の意味は薄れつつあったと言われる。",
         "2013": "マジェスタとして最後となった6代目。クラウンの車体を延ばした専用ボディを与えたが、次の代でクラウン本体へ統合され、独立車種としての歴史を終えた。上級セダンの需要が細るなかでの幕引きだった。"
+      },
+      "images": {
+        "1991": {
+          "src": "vehicles/sedan-12-1991.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991_Toyota_Crown-Majesta_01.jpg"
+        },
+        "1995": {
+          "src": "vehicles/sedan-12-1995.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_MAJESTA_(S150)_front.JPG"
+        },
+        "1999": {
+          "src": "vehicles/sedan-12-1999.jpg",
+          "credit": "Jones028 from Hong Kong",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999_Toyota_Crown_Majesta_(S170).jpg"
+        },
+        "2004": {
+          "src": "vehicles/sedan-12-2004.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Toyota_Crown-Majesta_01.jpg"
+        },
+        "2009": {
+          "src": "vehicles/sedan-12-2009.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Toyota_Crown-Majesta_01.jpg"
+        },
+        "2013": {
+          "src": "vehicles/sedan-12-2013.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_MAJESTA_(S210)_front.JPG"
+        }
       }
     },
     {
@@ -57,6 +194,26 @@
         "1967": "トヨタが国産最高級車として仕立てた、要人や会社役員のためのショーファードリブン。V8を積み、内外装を落ち着いた威厳でまとめ、多くを手作業で組み上げたという。目立つ豪華さより格式を重んじる姿勢で、公用車などにも使われてきた。",
         "1997": "初代から30年ぶりに全面刷新した2代目。国産では珍しいV12を新たに積み、静かさと滑らかさを極めた代。デザインは初代の面影をあえて残し、流行を追わない特別な高級車という立ち位置を守った。台数は少ないが、日本の最上級車として別格の存在だった。",
         "2018": "20年ぶりに一新した3代目。V8にハイブリッドを組み合わせ、静粛性と環境性能を両立させた代。鳳凰の紋章や独特の内装など、初代から続く様式は丁寧に受け継いだ。派手さを避け、要人を後席で運ぶための車という役目を変えずに現代化した。"
+      },
+      "images": {
+        "1967": {
+          "src": "vehicles/sedan-04-1967.jpg",
+          "credit": "Charles from Port Chester, New York",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Century_(1995)_(52457426447).jpg"
+        },
+        "1997": {
+          "src": "vehicles/sedan-04-1997.jpg",
+          "credit": "Mohammed Hamad",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Century_Bahrain_2.jpg"
+        },
+        "2018": {
+          "src": "vehicles/sedan-04-2018.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_CENTURY_(G60)_HONG_KONG.jpg"
+        }
       }
     },
     {
@@ -79,6 +236,80 @@
         "2006": "世界共通の設計へ寄せて開発された10代目。国内向けはやや大きくなり、扱いやすさを求める声もあって、後の代で国内専用ボディを別に用意する布石になった。堅実な実用セダンとしての立ち位置は変わっていない。",
         "2012": "国内向けに、日本の道に合わせた専用ボディを与えた11代目。セダンのアクシオとワゴンのフィールダーが5ナンバー枠を保ち、世界戦略車とは別に国内事情へ寄せて作られた。取り回しやすさと価格を重んじる層に向けた現実的な選択だったと言われる。",
         "2019": "新しい車台に載せ替え、走りと安全装備を一新した12代目。国内でも3ナンバー幅の世界共通ボディへ戻し、セダンに加えワゴンのツーリング、ハッチのスポーツをそろえた。長く実用一辺倒だったカローラを、運転して楽しい方向へ振り直したと言われる。"
+      },
+      "images": {
+        "1966": {
+          "src": "vehicles/sedan-10-1966.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Toyota_Corolla_01.jpg"
+        },
+        "1970": {
+          "src": "vehicles/sedan-10-1970.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1971_Toyota_Corolla_1200_Deluxe.jpg"
+        },
+        "1974": {
+          "src": "vehicles/sedan-10-1974.jpg",
+          "credit": "sv1ambo",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1976_Toyota_Corolla_(KE30R)_SE_sedan_(6108518612).jpg"
+        },
+        "1979": {
+          "src": "vehicles/sedan-10-1979.jpg",
+          "credit": "Charles01",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_E70_4_door_sedan.jpg"
+        },
+        "1983": {
+          "src": "vehicles/sedan-10-1983.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_Corolla_sedan_1.3_GL_(52713020036).jpg"
+        },
+        "1987": {
+          "src": "vehicles/sedan-10-1987.jpg",
+          "credit": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_Toyota_Corolla_SE_Limited_1.6_(front),_Surabaya.jpg"
+        },
+        "1991": {
+          "src": "vehicles/sedan-10-1991.jpg",
+          "credit": "Manoj Prasad from Kuala Lumpur, Malaysia",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Toyota_Corolla_(E100)_4-door_sedan.jpg"
+        },
+        "1995": {
+          "src": "vehicles/sedan-10-1995.jpg",
+          "credit": "Retired electrician",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Toyota_Corolla_(E110)_sedan_(1997;_Europe_Oceania)_Sept_2025_01.jpg"
+        },
+        "2000": {
+          "src": "vehicles/sedan-10-2000.jpg",
+          "credit": "Celicagtfour at Indonesian Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003_Toyota_Corolla_(ZZE122)_Altis_1.8_G_01.jpg"
+        },
+        "2006": {
+          "src": "vehicles/sedan-10-2006.jpg",
+          "credit": "EurovisionNim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Corolla_Axio_(NZE141)_1.5X_sedan_(2016-01-06)_01.jpg"
+        },
+        "2012": {
+          "src": "vehicles/sedan-10-2012.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Axio_(E160)_front.JPG"
+        },
+        "2019": {
+          "src": "vehicles/sedan-10-2019.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_(E210)_1.6_V_2019.jpg"
+        }
       }
     },
     {
@@ -86,6 +317,7 @@
       "sub": "派生 / カローラ",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2002,
       "derivativeOf": "カローラ",
       "branchYear": 1968,
       "generations": [1968, 1970, 1974, 1979, 1983, 1987, 1991, 1995],
@@ -98,6 +330,56 @@
         "1987": "6代目。駆動方式が前輪駆動へ移り、実用的な小型セダンとしての性格を強めた代。人気だったトレノはこの代でも残ったが、前輪駆動化で走りの評判は前ほどではなかったとも言われる。全体としては堅実なカローラの兄弟という立ち位置に戻っていった。",
         "1991": "7代目。バブル期に開発され、小型車ながら内外装の質感を上げた代。派生としてスプリンターマリノという洒落たセダンも加わり、姉妹車の枝をさらに広げた。ただカローラとの中身の差は薄く、名前を分ける意味は問われ始めていた。",
         "1995": "8代目。スプリンターとして最後の代。基本はカローラとほぼ同じ中身で、販売網の違いを埋めるための別名という色が濃くなっていた。役目を終える形でこの後カローラへ一本化され、スプリンターの名は姿を消した。"
+      },
+      "images": {
+        "1968": {
+          "src": "vehicles/sprinter-1968.jpg",
+          "credit": "Iwao from Tokyo, Japan;cropped and adjusted by uploader Mr.choppers",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1968_Toyota_Corolla_Sprinter_Toyoglide_model_KE15.jpg"
+        },
+        "1970": {
+          "src": "vehicles/sprinter-1970.jpg",
+          "credit": "D a",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1973%E2%80%931974_Toyota_Sprinter_SR_coup%C3%A9_(TE27).jpg"
+        },
+        "1974": {
+          "src": "vehicles/sprinter-1974.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1975_Toyota_Sprinter_Coupe_1600_Trueno_GT.jpg"
+        },
+        "1979": {
+          "src": "vehicles/sprinter-1979.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_E-BD1051_Familia_1500XL_5door_(No.077)_-_Toyota_E-KE70_Sprinter_1300XL_(No.076)_(24042812045).jpg"
+        },
+        "1983": {
+          "src": "vehicles/sprinter-1983.jpg",
+          "credit": "Shadman Samee from Dhaka, Bangladesh",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_E80,_Bangladesh._(34430532103).jpg"
+        },
+        "1987": {
+          "src": "vehicles/sedan-02-1987.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:E90_Sprinter_Black_in_PH.jpg"
+        },
+        "1991": {
+          "src": "vehicles/sprinter-1991.jpg",
+          "credit": "GPS 56",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Sprinter.jpg"
+        },
+        "1995": {
+          "src": "vehicles/sedan-02-1995.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter.jpg"
+        }
       }
     },
     {
@@ -105,6 +387,7 @@
       "sub": "1957–2001 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2001,
       "generations": [1957, 1960, 1964, 1970, 1973, 1978, 1982, 1987, 1992, 1996],
       "overviews": {
         "1957": "トヨタが小型乗用車として送り出した初代で、当初はタクシーや商用の需要を見込んでいた。ただ日産のダットサンに押されて販売は伸び悩んだと言われ、トヨタにとっては苦戦の一台だったらしい。ここでの反省が、後のヒット作づくりへつながっていく。",
@@ -117,6 +400,68 @@
         "1987": "前輪駆動を全面的に採った8代目。派生車の4ドアハードトップ「コロナEXiV」も加わり、実用一辺倒だった車名に少し洒落た枝を伸ばした世代とされる。バブル期の勢いのなか、コロナも装備や質感の向上に力を入れていったらしい。",
         "1992": "丸みを帯びた穏やかな姿の9代目。バブルが崩れて派手さより堅実さが求められる空気に変わり、コロナも奇をてらわない実用セダンへ戻っていった。長年の定番として、法人需要やファミリー層に静かに支持され続けた世代と言える。",
         "1996": "コロナの名を実質的に締めくくった最終の10代目で、途中から「コロナプレミオ」を名乗った。角の取れた落ち着いた造形で、次のプレミオへ橋渡しする役割を担った。四十年続いた車名が、ここで一区切りを迎えることになる。"
+      },
+      "images": {
+        "1957": {
+          "src": "vehicles/sedan-18-1957.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyopet_ST10_Corona_(23110314453).jpg"
+        },
+        "1960": {
+          "src": "vehicles/sedan-18-1960.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyopet_Corona_1500_DELUXE_mid-year_1961.jpg"
+        },
+        "1964": {
+          "src": "vehicles/sedan-18-1964.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Toyota_Corona_(RT40)_sedan_(8454492059).jpg"
+        },
+        "1970": {
+          "src": "vehicles/sedan-18-1970.jpg",
+          "credit": "GTHO",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_1600_Sedan_(RT81).jpg"
+        },
+        "1973": {
+          "src": "vehicles/sedan-18-1973.jpg",
+          "credit": "Jeremy from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1975_Toyota_Corona_(RT104)_SE_sedan_(15523500010).jpg"
+        },
+        "1978": {
+          "src": "vehicles/sedan-18-1978.jpg",
+          "credit": "Daniel Cleaveley",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Toyota_Corona_(XT130)_CS_sedan_(2006-11-26)_01.jpg"
+        },
+        "1982": {
+          "src": "vehicles/sedan-18-1982.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuned_Toyota_CORONA_4door_Sedan_2000GT_(T140)_front.jpg"
+        },
+        "1987": {
+          "src": "vehicles/sedan-18-1987.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_T170_1991.jpg"
+        },
+        "1992": {
+          "src": "vehicles/sedan-18-1992.jpg",
+          "credit": "M.rJirapat",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_(T190)_01.jpg"
+        },
+        "1996": {
+          "src": "vehicles/sedan-18-1996.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_Premio.JPG"
+        }
       }
     },
     {
@@ -124,10 +469,25 @@
       "sub": "2001–2021 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2021,
       "generations": [2001, 2007],
       "overviews": {
         "2001": "コロナプレミオの後継として立てられた初代。姉妹車アリオンと組で、コロナ以来の実用セダンの流れを受け継いだ。堅実で扱いやすい四ドアとして、法人や年配の層に落ち着いて選ばれた車とされる。",
         "2007": "路線を保ちつつ手直しした2代目。派手さを求めず、上質で乗りやすいセダンという性格をそのまま守った。セダン離れが進むなかで長く作られ、コロナから続いた系譜の最後を務めることになった。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/sedan-23-2001.jpg",
+          "credit": "Mr.choppers",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001%E2%80%932004_Toyota_Premio_X_EX_Premium_in_Silver_Metallic,_front_left.jpg"
+        },
+        "2007": {
+          "src": "vehicles/sedan-23-2007.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Premio_01.jpg"
+        }
       }
     },
     {
@@ -135,6 +495,7 @@
       "sub": "1970–2001 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2001,
       "generations": [1970, 1977, 1981, 1984, 1988, 1992, 1996],
       "overviews": {
         "1970": "セリカと基本部分を共用して生まれた初代。「足のいいやつ」というCMの言い回しで知られ、走りの良さを前面に押し出した。コロナより少し若く硬派な性格づけで、スポーティなセダンを求める層を狙ったとされる。",
@@ -144,6 +505,50 @@
         "1988": "前輪駆動として熟成を進めた5代目。堅実な作りと手頃さで、家庭用や法人用に幅広く売られた。目立つ華やかさはないが、日常の足として信頼を集めた世代とされる。",
         "1992": "実用に徹した6代目。バブル後の落ち着いた空気に合わせ、飾りを削いだ素直なセダンに仕上がった。派生のカリーナEDが姉妹にいた時期でもあり、本体は堅実路線を守った。",
         "1996": "カリーナの名を締めくくった最終の7代目。飾り気のない実用セダンとして最後まで作られ、後継の座は姉妹関係にあった車へ譲られていった。長く続いた「足のいいやつ」の物語が、ここで終わりを迎える。"
+      },
+      "images": {
+        "1970": {
+          "src": "vehicles/sedan-20-1970.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Toyota_Carina_1600GT.jpg"
+        },
+        "1977": {
+          "src": "vehicles/sedan-20-1977.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Toyota_Carina_1600_ST_(25020090802).jpg"
+        },
+        "1981": {
+          "src": "vehicles/sedan-20-1981.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Carina_SE_(7548619162).jpg"
+        },
+        "1984": {
+          "src": "vehicles/sedan-20-1984.jpg",
+          "credit": "Navigator84",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Carina_T150_02_China_2018-03-23.jpg"
+        },
+        "1988": {
+          "src": "vehicles/sedan-20-1988.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Carina_II_(T170)_1X7A1952.jpg"
+        },
+        "1992": {
+          "src": "vehicles/sedan-20-1992.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Toyota_Carina_01.jpg"
+        },
+        "1996": {
+          "src": "vehicles/sedan-20-1996.jpg",
+          "credit": "XVR 7785",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Carina_GT_front.jpg"
+        }
       }
     },
     {
@@ -151,6 +556,7 @@
       "sub": "派生 / カリーナ",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 1998,
       "derivativeOf": "カリーナ",
       "branchYear": 1985,
       "generations": [1985, 1989, 1993],
@@ -158,6 +564,26 @@
         "1985": "カリーナから枝分かれした初代で、全高を低く抑えた4ドアハードトップという珍しい姿を売りにした。クーペのように寝かせた造形を4枚ドアで実現し、セリカやコロナEXiVと基本を分け合った。実用より見た目の格好よさを狙った一台とされる。",
         "1989": "4ドアハードトップの流行を牽引した2代目。低く構えたスタイルが若い層に強く受け、各社が似た形の車を追って出すきっかけになったと言われる。カリーナEDといえばこの姿を思い出す人が多いらしい。",
         "1993": "流行が一巡した後に出た最終の3代目。背の低いハードトップという型式そのものが下火になり、販売は先代ほど伸びなかったとされる。個性的だった車名も、この代で静かに幕を下ろした。"
+      },
+      "images": {
+        "1985": {
+          "src": "vehicles/sedan-22-1985.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Carinaed_1987.jpg"
+        },
+        "1989": {
+          "src": "vehicles/sedan-22-1989.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CARINA_ED_F_(E-ST180)_front.jpg"
+        },
+        "1993": {
+          "src": "vehicles/sedan-22-1993.jpg",
+          "credit": "Toyotacoronaexsaloon",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_carinaed_st200_1.8x_1_f.jpg"
+        }
       }
     },
     {
@@ -165,10 +591,25 @@
       "sub": "2001–2021 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2021,
       "generations": [2001, 2007],
       "overviews": {
         "2001": "コロナやカリーナの流れをくむ実用セダンとして、姉妹車プレミオとともに登場した初代アリオン。若向けを意識した名と装いで、扱いやすい中型セダンとして企画された。堅実な作りで、法人や年配の層にも幅広く売られたと言われる。",
         "2007": "初代の性格を受け継ぎ、質感と使い勝手を見直した2代目。セダン人気が細るなかでも、手堅い実用車を求める層に向けて長く作られた。大きな冒険はせず、着実さで売り続けたのがこの車らしさだと言われる。これを最後にアリオンの名は消えた。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/sedan-15-2001.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_Allion_01.jpg"
+        },
+        "2007": {
+          "src": "vehicles/sedan-15-2007.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Allion_01.jpg"
+        }
       }
     },
     {
@@ -176,6 +617,7 @@
       "sub": "1968–2004 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2004,
       "generations": [1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000],
       "overviews": {
         "1968": "コロナの上級版「コロナマークII」として登場した初代。コロナより一回り大きく上質な作りで、少し背伸びしたい層に向けた。後に独立した車名へ育っていくマークIIの、出発点にあたる一台とされる。",
@@ -187,6 +629,62 @@
         "1992": "バブル崩壊後に登場した7代目。派手さが影をひそめる時代に合わせ、造形や作りは落ち着いた方向へ振れた。それでも高性能グレードは健在で、走りを求める層にも応え続けた世代とされる。",
         "1996": "走りの評価が高い8代目。直列6気筒ターボを積む「ツアラーV」が人気を集め、後輪駆動セダンとして今も中古で探す人がいるという。落ち着いた見た目のなかに、速さを求める客への答えを隠していた一台だった。",
         "2000": "マークIIの名を締めくくった最終の9代目。時代はセダン離れへ向かい、次はより新しい「マークX」へ引き継がれた。長く続いた三兄弟の系譜も、この代でほぼ幕を下ろすことになる。"
+      },
+      "images": {
+        "1968": {
+          "src": "vehicles/sedan-19-1968.jpg",
+          "credit": "Charles from Port Chester, New York",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corona_Mark_II_Coup%C3%A9_(1969)_(54803941167).jpg"
+        },
+        "1972": {
+          "src": "vehicles/sedan-19-1972.jpg",
+          "credit": "Cars Down Under",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1974_Toyota_Corona_Mark_II_X10_Sedan.jpg"
+        },
+        "1976": {
+          "src": "vehicles/sedan-19-1976.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyopet_CORONA_MARK_II_(X30).jpg"
+        },
+        "1980": {
+          "src": "vehicles/sedan-19-1980.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-GX61_Corona_Mark_%E2%85%A1_HARDTOP_GRANDE_(No.240)_(24042811215).jpg"
+        },
+        "1984": {
+          "src": "vehicles/sedan-19-1984.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuned_Toyota_MARK_II_Hard-top_Grande_Limited_(GX71)_front.jpg"
+        },
+        "1988": {
+          "src": "vehicles/sedan-19-1988.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MARK_II_Hardtop_Grande_(E-GX81).jpg"
+        },
+        "1992": {
+          "src": "vehicles/sedan-19-1992.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MARK_II_Grande_REGALIA_2.5_(E-JZX90)_front.jpg"
+        },
+        "1996": {
+          "src": "vehicles/sedan-19-1996.jpg",
+          "credit": "n-hid",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JZX100_Toyota_Mark_II.jpg"
+        },
+        "2000": {
+          "src": "vehicles/sedan-19-2000.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MARK_II_GRANDE_iR-S_(TA-JZX110)_front.jpg"
+        }
       }
     },
     {
@@ -194,6 +692,7 @@
       "sub": "派生 / マークII",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2001,
       "derivativeOf": "マークII",
       "branchYear": 1977,
       "generations": [1977, 1980, 1984, 1988, 1992, 1996],
@@ -204,6 +703,44 @@
         "1988": "4代目。バブル期に開発され、内外装の豪華さと走りを両立させた代。ツインカムやターボを積む上級グレードが人気を集め、若い世代の憧れになった。後に中古が出回ると、走りを楽しむ改造のベースとしても注目されていく。",
         "1992": "5代目。直列6気筒ターボの1JZを積むツアラーVが看板となり、後輪駆動の走りを楽しむ客に強く支持された代。手頃な値段で速さと素性の良さが手に入るとして、後のドリフト人気を大きく後押ししたと言われる。",
         "1996": "6代目。チェイサーとして最後の代。前の代に続くツアラーVが引き続き人気で、後輪駆動スポーツセダンの定番として名を残した。中古市場では今も高く評価されるが、時代の流れで後継のベロッサへ引き継がれ、名前は途絶えた。"
+      },
+      "images": {
+        "1977": {
+          "src": "vehicles/chaser-1977.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Chaser_SEDAN_1800XL_(X30)_front.jpg"
+        },
+        "1980": {
+          "src": "vehicles/chaser-1980.jpg",
+          "credit": "ぺいぺい",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_chaser_X50_hardtop.jpg"
+        },
+        "1984": {
+          "src": "vehicles/chaser-1984.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-GX71_Chaser_GT_TWIN_TURBO_(No.89)_(23101509185).jpg"
+        },
+        "1988": {
+          "src": "vehicles/chaser-1988.jpg",
+          "credit": "Mr.choppers",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990_Toyota_Chaser_Avante_in_Super_White_IV,_front_right.jpg"
+        },
+        "1992": {
+          "src": "vehicles/chaser-1992.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CHASER_Avante_LORDLY_(JZX90)_front.JPG"
+        },
+        "1996": {
+          "src": "vehicles/sedan-03-1996.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996-1998_Toyota_Chaser.jpg"
+        }
       }
     },
     {
@@ -211,6 +748,7 @@
       "sub": "派生 / マークII",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2001,
       "derivativeOf": "マークII",
       "branchYear": 1980,
       "generations": [1980, 1984, 1988, 1992, 1996],
@@ -220,6 +758,38 @@
         "1988": "バブル期の勢いをそのまま受けた3代目。白いボディの豪華なセダンとしてよく売れ、兄弟のなかでも押し出しの穏やかな一台として選ばれた。装備の充実ぶりが、当時の景気の良さをよく物語っている。",
         "1992": "バブル崩壊後の4代目。派手さを抑えつつ、上質なセダンとしての性格は保った。高性能な直列6気筒を積むグレードもあり、静かな見た目の裏で走りを求める客にも応えた世代とされる。",
         "1996": "クレスタの名を締めくくった最終の5代目。セダン需要が細っていくなか、三兄弟の枠組みも役目を終えつつあった。次の世代でチェイサーともども姿を消し、マークX系へ集約されていくことになる。"
+      },
+      "images": {
+        "1980": {
+          "src": "vehicles/sedan-21-1980.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-GX61_Cresta_Super_Lucent_TwinCam_24_(24042810391).jpg"
+        },
+        "1984": {
+          "src": "vehicles/sedan-21-1984.jpg",
+          "credit": "Toyotacoronaexsaloon",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_cresta_gx71_superlucent_1_f.jpg"
+        },
+        "1988": {
+          "src": "vehicles/sedan-21-1988.jpg",
+          "credit": "Toyotacoronaexsaloon",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_cresta_gx81_superlucentexceed_1_f.jpg"
+        },
+        "1992": {
+          "src": "vehicles/sedan-21-1992.jpg",
+          "credit": "Skyline (Russian Wikipedia)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cresta_1993.jpg"
+        },
+        "1996": {
+          "src": "vehicles/sedan-21-1996.jpg",
+          "credit": "Skyline (Russian Wikipedia)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Cresta_1997.JPG"
+        }
       }
     },
     {
@@ -227,10 +797,25 @@
       "sub": "2004–2019 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2019,
       "generations": [2004, 2009],
       "overviews": {
         "2004": "長く続いたマークIIの名を引き継ぐ形で登場した代。名前を新しくし、後輪駆動のセダンとしての素性は残しつつ、より若く走りに寄せた性格を狙った。マークIIからの世代替わりを、名称の刷新という形で示した一台だった。",
         "2009": "2代目にして最後の代。後輪駆動の手頃なスポーツセダンという性格を守り、走りを楽しむ客に支持された。特別仕様のGRMNなど尖ったモデルも用意されたが、セダン人気の後退には抗えず、後継を持たないまま生産を終えた。"
+      },
+      "images": {
+        "2004": {
+          "src": "vehicles/sedan-06-2004.jpg",
+          "credit": "Ian Finnesey",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ToyotaMarkX2.jpg"
+        },
+        "2009": {
+          "src": "vehicles/sedan-06-2009.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Toyota_Mark-X_01.jpg"
+        }
       }
     },
     {
@@ -238,9 +823,18 @@
       "sub": "2001–2004 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2004,
       "generations": [2001],
       "overviews": {
         "2001": "チェイサーやクレスタの後を受けて登場した、後輪駆動の中型セダン。欧州車を思わせる個性的な外観が特徴で、それまでの兄弟車とは違う客層を狙ったと言われる。ただ独特の造形は好みが分かれ、短い期間で姿を消した不遇な一台だった。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/sedan-07-2001.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Verossa.jpg"
+        }
       }
     },
     {
@@ -248,6 +842,7 @@
       "sub": "1980–2023 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2023,
       "generations": [1980, 1982, 1986, 1990, 1994, 2001, 2006, 2011, 2017],
       "overviews": {
         "1980": "セリカの名を冠した「セリカカムリ」として登場した最初のカムリ。中身はまだ後輪駆動のセダンで、独立車種というより派生モデルの色が濃かった。次の代からの本格展開に向けた助走の位置づけだったと見られている。",
@@ -259,6 +854,62 @@
         "2006": "ハイブリッドを本格的に取り入れた7代目。北米でも燃費を重んじる層に向け、経済的なセダンとして訴求した。国内では販売の中心が他車へ移り、カムリはいっそう海外向けの色を強めていった。",
         "2011": "燃費と使い勝手を磨いた8代目。国内向けはハイブリッドを軸に据え、落ち着いた大人のセダンとして少数ながら売られた。北米では引き続き主力として大量に売れ、世界規模の量販車としての性格を保った。",
         "2017": "新しい車台に載せ替え、走りと見た目に力を入れた9代目。国内仕様はハイブリッド専用として売られたが、セダン人気の低下には抗えず、日本では最後のカムリとなった。海外では引き続き主力車として作られている。"
+      },
+      "images": {
+        "1980": {
+          "src": "vehicles/sedan-11-1980.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1982_Toyota_Celica_Camry_(12047332793).jpg"
+        },
+        "1982": {
+          "src": "vehicles/sedan-11-1982.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1982_Toyota_Camry_01.jpg"
+        },
+        "1986": {
+          "src": "vehicles/sedan-11-1986.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1986_Toyota_Camry_2.0_GT.jpg"
+        },
+        "1990": {
+          "src": "vehicles/sedan-11-1990.jpg",
+          "credit": "Ilya p",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990_Toyota_Camry_(Japanese_spec)_01.jpg"
+        },
+        "1994": {
+          "src": "vehicles/sedan-11-1994.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CAMRY_Lumiere_G_(E-SV40)_front.jpg"
+        },
+        "2001": {
+          "src": "vehicles/sedan-11-2001.jpg",
+          "credit": "Francis323",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_2002_XV30.jpg"
+        },
+        "2006": {
+          "src": "vehicles/sedan-11-2006.jpg",
+          "credit": "OWS Photography",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_(XV40)_Washington_DC_Metro_Area,_USA_(5).jpg"
+        },
+        "2011": {
+          "src": "vehicles/sedan-11-2011.jpg",
+          "credit": "Navigator84",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_XV50_01_China_2012-04-28.jpg"
+        },
+        "2017": {
+          "src": "vehicles/sedan-11-2017.jpg",
+          "credit": "Benespit",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_(XV70).jpg"
+        }
       }
     },
     {
@@ -266,6 +917,7 @@
       "sub": "1982–2003 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2003,
       "generations": [1982, 1986, 1990, 1994, 1998],
       "overviews": {
         "1982": "カムリと兄弟として同時に立ち上げられた初代ビスタ。前輪駆動の実用セダンで、別の販売店で売るための姉妹車という性格が強い。中身の多くをカムリと分け合いながら、内外装で差をつけて並んで売られた。",
@@ -273,6 +925,38 @@
         "1990": "バブル期に質感を上げて登場した3代目。カムリの姉妹という枠組みは変わらないが、内外装をより落ち着いた方向にまとめた。堅実な中型セダンとして手堅く売られたと言われる。",
         "1994": "実用性と居住性を見直した4代目。派手さより使い勝手を重んじ、家庭用セダンとして無理のない作りにまとめられた。カムリが海外へ軸を移すなか、国内向けの色合いを保った世代。",
         "1998": "独自色を強め、ワゴンのアルデオを加えた5代目。この車を看板に据える新しい販売網の中心的な役割を担った。ビスタとしては最後の代で、後継はやがて別の車種へと引き継がれた。"
+      },
+      "images": {
+        "1982": {
+          "src": "vehicles/sedan-13-1982.jpg",
+          "credit": "Ypy31",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-VistaLiftback.jpg"
+        },
+        "1986": {
+          "src": "vehicles/sedan-13-1986.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988-1990_Toyota_Vista_Etoile.jpg"
+        },
+        "1990": {
+          "src": "vehicles/sedan-13-1990.jpg",
+          "credit": "Toyotacoronaexsaloon",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_vista_sv32_2.0vx_1_f.jpg"
+        },
+        "1994": {
+          "src": "vehicles/sedan-13-1994.jpg",
+          "credit": "Retired electrician",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Toyota_Vista_(V40)_Oct_2025_01.jpg"
+        },
+        "1998": {
+          "src": "vehicles/sedan-13-1998.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1998_Toyota_Vista_02.jpg"
+        }
       }
     },
     {
@@ -280,11 +964,32 @@
       "sub": "1991–2006 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2006,
       "generations": [1991, 1996, 2001],
       "overviews": {
         "1991": "北米でレクサスESとして売る車を、国内向けに名を変えて出した初代ウィンダム。V6を横置きした前輪駆動の高級セダンで、クラウンとは違う軽快な上級車として企画された。若いオーナーにも手が届く高級車として売られたと言われる。",
         "1996": "初代の路線を受け継ぎ、車体を大きくして上質さを高めた2代目。北米のレクサスESと中身を共通にしつつ、国内では独自の名で売られ続けた。静かで滑らかな走りを好む層に支持されたと言われる。",
         "2001": "ウィンダムとして最後になった3代目。高級感をさらに押し上げたが、国内でレクサスブランドが立ち上がる流れのなかで役割を終えた。以後、この系統の車は日本でもレクサスESの名で扱われるようになった。"
+      },
+      "images": {
+        "1991": {
+          "src": "vehicles/sedan-14-1991.jpg",
+          "credit": "DY5W-sport",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Windom_3.0_VCV10_0382.JPG"
+        },
+        "1996": {
+          "src": "vehicles/sedan-14-1996.jpg",
+          "credit": "Alongvacation",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-windom-mcv21.jpg"
+        },
+        "2001": {
+          "src": "vehicles/sedan-14-2001.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_WINDOM_3.0G_(MCV30)_front.JPG"
+        }
       }
     },
     {
@@ -292,11 +997,32 @@
       "sub": "1989–2006 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2006,
       "generations": [1989, 1994, 2000],
       "overviews": {
         "1989": "トヨタが世界の高級車に真っ向から挑むために開発した最上級セダンで、海外ではレクサスLSとして売られた一台。静かさと造りの質にこだわり、欧州の名門ブランドを慌てさせたと言われる。国内ではセルシオの名で、トヨタの技術力を示す看板になった。",
         "1994": "2代目。初代で得た評価を土台に、静粛性や乗り心地をさらに磨いた代。見た目は大きく変えず、中身の完成度を上げる方向に徹した。目新しさより信頼を積み重ねる作りで、高級車としての地位を国内外で確かなものにしていった。",
         "2000": "3代目。セルシオとして最後の代で、電子制御の足回りなど新しい装備を積極的に取り入れた。国内にレクサス店が開かれると、この車は次の代からLSと名を変えることになる。セルシオという名前で売られた、最後の世代にあたる。"
+      },
+      "images": {
+        "1989": {
+          "src": "vehicles/celsior-1989.jpg",
+          "credit": "Navigator84",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LS_XF10_01_China_2014-04-25.jpg"
+        },
+        "1994": {
+          "src": "vehicles/sedan-05-1994.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997-2000_Toyota_Celsior_rear_right.jpg"
+        },
+        "2000": {
+          "src": "vehicles/sedan-05-2000.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003-2006_Toyota_Celsior.jpg"
+        }
       }
     },
     {
@@ -304,10 +1030,25 @@
       "sub": "1991–2005 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2005,
       "generations": [1991, 1997],
       "overviews": {
         "1991": "セルシオの下に置かれたスポーツ高級セダンの初代。直列6気筒ツインターボを積む俊足のグレードが人気を集めた。北米ではレクサスのGSとして売られており、国内向けとは別の顔を持っていたのも特徴とされる。",
         "1997": "走りの良さで評価を高めた2代目。滑らかで力強いエンジンと上質な内装を両立し、高級セダンながら速さを楽しめる一台として支持された。後にこの車名はレクサスGSへ吸収され、日本でも統合されていくことになる。"
+      },
+      "images": {
+        "1991": {
+          "src": "vehicles/sedan-24-1991.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_ARISTO_3.0V_(E-JZS147)_front.jpg"
+        },
+        "1997": {
+          "src": "vehicles/sedan-24-1997.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GH-JZS161_Aristo_V300_%E2%80%9CVERTEX_EDITION%E2%80%9D_(No.)_(24042811461).jpg"
+        }
       }
     },
     {
@@ -315,9 +1056,18 @@
       "sub": "1998–2005 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2005,
       "generations": [1998],
       "overviews": {
         "1998": "後輪駆動のスポーツセダンとして送り出した一代限りの車。回して楽しむエンジンを積み、走り好きに向けた硬派な性格を打ち出した。北米ではレクサスISとして売られ、後に日本でもレクサスブランドへ移っていくことになる。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/sedan-25-1998.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_ALTEZZA_RS200_(SXE10)_front.JPG"
+        }
       }
     },
     {
@@ -325,9 +1075,18 @@
       "sub": "1998–2007 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [1998],
       "overviews": {
         "1998": "小さくても上質という考えで作られた、コンパクトな高級セダン。外形は控えめだが内装や静粛性に金をかけ、大きな車を持て余す層へ向けた。目立たない実力派という売り方で、後のマークXやレクサスにつながる小型高級車の試みだったとされる。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/sedan-08-1998.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Progres_01.jpg"
+        }
       }
     },
     {
@@ -335,9 +1094,18 @@
       "sub": "2001–2007 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [2001],
       "overviews": {
         "2001": "プログレの流れをくむ、小さな高級セダンとして作られた1台。コンパクトな車体に上質な内装を与え、控えめだが格のある車を好む層に向けて売られた。後席をていねいに仕立てた作りだったが、販売は振るわず一代で終わった。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/sedan-17-2001.jpg",
+          "credit": "Aita45",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_Brevis.jpg"
+        }
       }
     },
     {
@@ -345,9 +1113,18 @@
       "sub": "2000–2001 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2001,
       "generations": [2000],
       "overviews": {
         "2000": "トヨタの生産累計が大きな節目を迎えたのを記念して、少数だけ作られた特別なセダン。初代クラウンを思わせる古風な佇まいをあえて選び、観音開き風の造形など懐かしい意匠を採り入れた。実用車というより記念碑的な一台で、限られた台数のみが世に出たとされる。"
+      },
+      "images": {
+        "2000": {
+          "src": "vehicles/sedan-26-2000.jpg",
+          "credit": "ITakePhotosOfCars",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Origin_right_front_quarter_view.jpg"
+        }
       }
     },
     {
@@ -355,9 +1132,18 @@
       "sub": "2009–2017 廃番",
       "category": "sedan",
       "status": "discontinued",
+      "endYear": 2017,
       "generations": [2009],
       "overviews": {
         "2009": "ハイブリッド専用車として企画された中型セダンで、レクサスのHS250hと兄弟にあたる一台。プリウスより上質な環境志向の車という位置づけで、静かさと燃費のよさを売りにした。派手さはないが、エコを上品に見せる狙いの車だった。"
+      },
+      "images": {
+        "2009": {
+          "src": "vehicles/sedan-09-2009.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Toyota_SAI_01.jpg"
+        }
       }
     },
     {
@@ -370,6 +1156,20 @@
       "overviews": {
         "2014": "水素で走る燃料電池車を、量産の市販車として世に出した初代ミライ。走行中に水しか出さない次世代車としてトヨタが力を入れ、環境技術の象徴として売り出した。台数より、技術を実際に走らせて見せることに意味があったと言われる。",
         "2020": "初代の実験的な立ち位置から、ふつうに選べる高級車へ寄せて作り直した2代目。後輪駆動の車台に載せ替え、走りと見た目を大きく引き上げた。水素で走る仕組みを、我慢して乗る車から乗りたい車へ近づけようとした世代だと言われる。"
+      },
+      "images": {
+        "2014": {
+          "src": "vehicles/sedan-16-2014.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MIRAI_(JPD10)_front.JPG"
+        },
+        "2020": {
+          "src": "vehicles/sedan-16-2020.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Mirai_(JPD20)_IMG_5303.jpg"
+        }
       }
     },
     {
@@ -377,9 +1177,18 @@
       "sub": "1965–1969 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1969,
       "generations": [1965],
       "overviews": {
         "1965": "大衆車パブリカの部品を使い、徹底した軽量化と空気抵抗の低減で走らせた小型スポーツカー。空冷2気筒という慎ましいエンジンながら、軽さを生かした走りと低燃費で知られた。丸い姿と外せる屋根から「ヨタハチ」の愛称で親しまれたという。"
+      },
+      "images": {
+        "1965": {
+          "src": "vehicles/coupe-sports-09-1965.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_UP15_Sports_800_(23052111213).jpg"
+        }
       }
     },
     {
@@ -387,9 +1196,18 @@
       "sub": "1967–1970 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1970,
       "generations": [1967],
       "overviews": {
         "1967": "トヨタがヤマハと組んで作り上げた、日本を代表するスポーツカーとして名高い一台。滑らかなロングノーズの姿を持ち、直列6気筒のツインカムを積んだ。手間のかかる少量生産で数が少なく、007の映画に登場したこともあって伝説的な扱いを受けている。"
+      },
+      "images": {
+        "1967": {
+          "src": "vehicles/2000gt-1967.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MF10_2000GT_(22102313564).jpg"
+        }
       }
     },
     {
@@ -397,6 +1215,7 @@
       "sub": "1970–2006 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2006,
       "generations": [1970, 1977, 1981, 1985, 1989, 1993, 1999],
       "overviews": {
         "1970": "トヨタが若い買い手に向けて出した、いわゆる日本初のスペシャリティカー。エンジンや内装、装備を組み合わせて注文できるフルチョイスシステムを売りにした。丸いフロントまわりから「ダルマセリカ」と呼ばれたという。速さより見た目と個性で選ばせる車で、のちの国産クーペブームの入口になった。",
@@ -406,6 +1225,50 @@
         "1989": "5代目。さらに丸く有機的な造形になり、ヘッドライトを埋め込んだ独特の顔つきが目を引いた。GT-FOURのST185がWRCで活躍し、日本車のラリー全盛期を支えた一台として語られる。デザイン面でも当時の話題をさらった世代だった。",
         "1993": "6代目。GT-FOURはST205へ進化し、ラリー向けの限定車も出した。もっとも競技では吸気の不正改造が問題になり、チームが出場停止処分を受けた出来事でも記憶されている。速さと引き換えの苦い一件がついて回る世代でもあった。",
         "1999": "7代目にして最終型。四輪駆動やターボの高性能路線から離れ、軽い前輪駆動で若い層に向けた手頃なクーペへ戻した。高回転型の2ZZエンジンを積む型もあった。人気クーペの縮小が進むなか、セリカの名はこの代で幕を閉じた。"
+      },
+      "images": {
+        "1970": {
+          "src": "vehicles/coupe-sports-01-1970.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_TA22_Celica_1600GT_(23110314490).jpg"
+        },
+        "1977": {
+          "src": "vehicles/coupe-sports-01-1977.jpg",
+          "credit": "Sicnag",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Toyota_Celica_GT_A40_Coupe.jpg"
+        },
+        "1981": {
+          "src": "vehicles/coupe-sports-01-1981.jpg",
+          "credit": "Fiver, der Hellseher",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1982_Toyota_Celica_2.0_XT_(front).jpg"
+        },
+        "1985": {
+          "src": "vehicles/coupe-sports-01-1985.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1987_Toyota_Celica_(ST162)_SX_liftback_(2015-11-11)_01.jpg"
+        },
+        "1989": {
+          "src": "vehicles/coupe-sports-01-1989.jpg",
+          "credit": "Jones028 from Hong Kong",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990_Toyota_Celica_GT-Four_(ST185)_(51297501181).jpg"
+        },
+        "1993": {
+          "src": "vehicles/coupe-sports-01-1993.jpg",
+          "credit": "IFCAR",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-Celica-T200.jpg"
+        },
+        "1999": {
+          "src": "vehicles/coupe-sports-01-1999.jpg",
+          "credit": "Bull-Doser",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%2700-%2702_Toyota_Celica_GT-S.JPG"
+        }
       }
     },
     {
@@ -413,12 +1276,27 @@
       "sub": "派生 / セリカ",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1986,
       "derivativeOf": "セリカ",
       "branchYear": 1978,
       "generations": [1978, 1981],
       "overviews": {
         "1978": "セリカの前を延ばして直列6気筒を積んだ上級版として登場した初代。ロングノーズの伸びやかな姿を持ち、北米ではスープラの名で売られた。四気筒のセリカに、より大きく滑らかなエンジンの魅力を足した車だった。",
         "1981": "2代目。角ばったデザインに改まり、6気筒の高級グランツーリスモとしての性格を強めた。この系譜がやがてセリカから独立し、スープラという独立した名前に育っていく。"
+      },
+      "images": {
+        "1978": {
+          "src": "vehicles/coupe-sports-05-1978.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Celica_XX_2000G.jpg"
+        },
+        "1981": {
+          "src": "vehicles/coupe-sports-05-1981.jpg",
+          "credit": "Ypy31",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-CelicaXX2800GT.JPG"
+        }
       }
     },
     {
@@ -426,12 +1304,27 @@
       "sub": "1986–2002 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2002,
       "derivativeOf": "セリカXX",
       "branchYear": 1986,
       "generations": [1986, 1993],
       "overviews": {
         "1986": "セリカXXの後継として、セリカの名を外し独立したスポーツカーになった最初の世代。型式A70で、直列6気筒やターボを積んだ。国内でも初めてスープラを名乗り、本格的なグランツーリスモへ舵を切った。",
         "1993": "型式A80。2JZ-GTEという直列6気筒ツインターボを積み、大きな出力に耐える素性の良さから、のちに世界中のチューニング好きに支持された。映画での活躍もあって伝説的な人気を得たが、国内販売はこの代で終わった。"
+      },
+      "images": {
+        "1986": {
+          "src": "vehicles/coupe-sports-06-1986.jpg",
+          "credit": "Sicnag",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_Toyota_A70_Supra_MkIII_3.0_Turbo_(30646890485).jpg"
+        },
+        "1993": {
+          "src": "vehicles/coupe-sports-06-1993.jpg",
+          "credit": "John Robert McPherson",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_1994_Coupe_Pacific_Highway_Chinderah_NSW_P1020175.jpg"
+        }
       }
     },
     {
@@ -443,6 +1336,14 @@
       "generations": [2019],
       "overviews": {
         "2019": "長く途絶えていたスープラの名を復活させた世代。BMWと共同で開発し、同社のZ4と車台やエンジンの多くを分け合う。直列6気筒と後輪駆動という往年の要素を受け継ぎつつ、開発は国際的な協業で進めた点が特徴だと言われる。"
+      },
+      "images": {
+        "2019": {
+          "src": "vehicles/coupe-sports-11-2019.jpg",
+          "credit": "SsmIntrigue",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_09-08-2019_1.jpg"
+        }
       }
     },
     {
@@ -450,12 +1351,39 @@
       "sub": "1981–2005 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2005,
       "generations": [1981, 1986, 1991, 2001],
       "overviews": {
         "1981": "トヨタが高級パーソナルクーペとして立ち上げた初代。速度や燃費を光る文字盤で示すエレクトロニックディスプレイメーターなど、当時としては先進的な電子装備で話題になった。大人がひとりで乗る上質なクーペという新しい価値を提案した。",
         "1986": "2代目。3.0GTのツインターボなど強力なエンジンをそろえ、バブル期の華やかな空気の象徴として若者のあこがれを集めた。デートカーという言葉とともに語られることが多く、売れ行きも好調だったと言われる。",
         "1991": "3代目。北米のレクサスと車体を共有して一気に大型化し、V8やアクティブサスペンションを備えた。重厚な高級GTへ性格を深めたぶん手が届きにくくなり、以前ほどの爆発的な人気とはいかなかったとも言われる。",
         "2001": "4代目にして最終型。屋根が電動で開閉するハードトップコンバーチブルになり、北米ではレクサスSC430として売られた。開放感を得た一方でクーペらしさは薄れ、ソアラの名はこの代で終わってレクサスへ引き継がれた。"
+      },
+      "images": {
+        "1981": {
+          "src": "vehicles/coupe-sports-04-1981.jpg",
+          "credit": "Iwao",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Soarer_2.8GT_Model_Z10,_1981.jpg"
+        },
+        "1986": {
+          "src": "vehicles/coupe-sports-04-1986.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_Toyota_Soarer_2.0GT_Twin_Turbo.jpg"
+        },
+        "1991": {
+          "src": "vehicles/coupe-sports-04-1991.jpg",
+          "credit": "Kieran White",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Toyota_Soarer_2.5.jpg"
+        },
+        "2001": {
+          "src": "vehicles/coupe-sports-04-2001.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SOARER_430SCV_(UA-UZZ40)_front.jpg"
+        }
       }
     },
     {
@@ -463,10 +1391,25 @@
       "sub": "1984–1999 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1984, 1989],
       "overviews": {
         "1984": "トヨタが送り出した国産初の量産ミッドシップ車。型式AW11。エンジンを座席の後ろに積む軽快な運動性能を、手の届く価格で楽しめる点が新しかった。小さく軽い車体で、走りの入門機として親しまれたという。",
         "1989": "2代目SW20。ひとまわり大きく重くなり、ターボ版では出力も大幅に上がった。速さは増した半面、限界域の挙動が難しいという評判もつきまとった。より本格的なミッドシップスポーツへ踏み込んだ世代だった。"
+      },
+      "images": {
+        "1984": {
+          "src": "vehicles/coupe-sports-07-1984.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AW11_MR2_G-Sport_Package_(23110313083).jpg"
+        },
+        "1989": {
+          "src": "vehicles/coupe-sports-07-1989.jpg",
+          "credit": "FotoSleuth",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1989-1991_Toyota_MR2_(SW20)_G-Limited_coupe_(13813691874).jpg"
+        }
       }
     },
     {
@@ -474,9 +1417,18 @@
       "sub": "1999–2007 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [1999],
       "overviews": {
         "1999": "MR2の後継にあたる、屋根を開けられるミッドシップの2座スポーツ。前のMR2の高性能路線から離れ、軽さと開放感で気軽に楽しむ方向へ振り直した。クラッチ操作のいらないシーケンシャル変速機を選べたのも当時としては目新しかった。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/coupe-sports-12-1999.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_MR2_Spyder_USDM.jpg"
+        }
       }
     },
     {
@@ -484,9 +1436,18 @@
       "sub": "2012–2021 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2021,
       "generations": [2012],
       "overviews": {
         "2012": "トヨタがスバルと共同で開発した後輪駆動スポーツ。スバルの水平対向エンジンを低く積み、軽い車体で操る楽しさを狙った。名前と思想はかつてのハチロクを受け継ぎ、手の届く値段で走りを味わえる車として若い世代にも支持された。"
+      },
+      "images": {
+        "2012": {
+          "src": "vehicles/coupe-sports-13-2012.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_86_GT%22Limited%22_(ZN6)_front.jpg"
+        }
       }
     },
     {
@@ -498,6 +1459,14 @@
       "generations": [2021],
       "overviews": {
         "2021": "86の2代目にあたり、GRブランドのもとで生まれ変わった。スバルとの共同開発は続き、エンジンの排気量を増やして低回転からの力強さを補った。初代で指摘された非力さへの答えという色合いが濃く、走りの素性をさらに磨いた世代である。"
+      },
+      "images": {
+        "2021": {
+          "src": "vehicles/coupe-sports-14-2021.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR86_RZ_(3BA-ZN8-A2E8)_front.jpg"
+        }
       }
     },
     {
@@ -505,6 +1474,7 @@
       "sub": "派生 / カローラ",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2000,
       "derivativeOf": "カローラ",
       "branchYear": 1972,
       "generations": [1972, 1979, 1983, 1987, 1991, 1995],
@@ -515,6 +1485,44 @@
         "1987": "4代目AE92。ここで前輪駆動へ移り、スーパーチャージャー付きなど新しい高性能版もそろえた。ハチロクからの駆動方式の変化に戸惑う声もあったが、車体は近代化され速さそのものは上がったと言われる。",
         "1991": "5代目AE101。バブル期らしく装備が充実し、ボディも一段と立派になった。高回転まで回る4A-Gの20バルブ版を積む型もあり、エンジンの気持ちよさで選ぶ人が多かったという。",
         "1995": "6代目AE111にして最終型。軽さを取り戻す方向で見直され、20バルブの4A-Gも改良された。しかしクーペ需要そのものが細り、レビンとしての歴史はこの代で終わった。"
+      },
+      "images": {
+        "1972": {
+          "src": "vehicles/coupe-sports-02-1972.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Toyota_Corolla_Levin_TE27.jpg"
+        },
+        "1979": {
+          "src": "vehicles/coupe-sports-02-1979.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Coup%C3%A9_1.6_GT_DOHC_(TE71)_01.jpg"
+        },
+        "1983": {
+          "src": "vehicles/coupe-sports-02-1983.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_LEVIN_GT_APEX_(E-AE86-ECMVF)_front.jpg"
+        },
+        "1987": {
+          "src": "vehicles/coupe-sports-02-1987.jpg",
+          "credit": "Shadman Samee from Dhaka, Bangladesh",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Levin_AE92,_Bangladesh._(37856197696).jpg"
+        },
+        "1991": {
+          "src": "vehicles/coupe-sports-02-1991.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993-1995_Toyota_Corolla_Levin_(AE101)_GT_Apex_coupe_01.jpg"
+        },
+        "1995": {
+          "src": "vehicles/coupe-sports-02-1995.jpg",
+          "credit": "ae_works",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995_Toyota_Corolla_Levin_XZ_(AE111).jpg"
+        }
       }
     },
     {
@@ -522,6 +1530,7 @@
       "sub": "派生 / スプリンター",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 2000,
       "derivativeOf": "スプリンター",
       "branchYear": 1972,
       "generations": [1972, 1979, 1983, 1987, 1991, 1995],
@@ -532,6 +1541,44 @@
         "1987": "4代目AE92。レビンと同様に前輪駆動化した。ハチロクからの方向転換で性格は変わったが、装備と車体はしっかり現代化された。姉妹のレビンと歩みをそろえた世代だった。",
         "1991": "5代目AE101。豪華さと車格が増し、20バルブの4A-Gを積む型も設定された。トレノとレビンの差はますます小さくなり、選ぶ楽しみより中身の完成度で語られるようになっていった。",
         "1995": "6代目AE111が最終型。軽量化に振り直したものの、クーペ人気の後退には抗えなかった。スプリンタートレノの名前はこの代で使われなくなった。"
+      },
+      "images": {
+        "1972": {
+          "src": "vehicles/coupe-sports-03-1972.jpg",
+          "credit": "dacheket from Tochigi, Japan, cropped and altered by uploader Mr.choppers",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Trueno_TE27_orange.jpg"
+        },
+        "1979": {
+          "src": "vehicles/coupe-sports-03-1979.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-TE71_Sprinter_COUPE_1600_TRUENO_(24041409514).jpg"
+        },
+        "1983": {
+          "src": "vehicles/trueno-1983.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE86_Sprinter_Trueno_GT_APEX_(22010314081).jpg"
+        },
+        "1987": {
+          "src": "vehicles/coupe-sports-03-1987.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_GT_APEX_(E-AE92)_front.jpg"
+        },
+        "1991": {
+          "src": "vehicles/coupe-sports-03-1991.jpg",
+          "credit": "Almighty Franklinstein",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_E-AE101_Sprinter_Trueno_GT_APEX_(06061701492).jpg"
+        },
+        "1995": {
+          "src": "vehicles/coupe-sports-03-1995.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPRINTER_TRUENO_BZ-G_(AE111)_front.JPG"
+        }
       }
     },
     {
@@ -539,10 +1586,25 @@
       "sub": "1991–1999 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1991, 1995],
       "overviews": {
         "1991": "小型のスターレットやカローラの部品を使い、若い層に向けた手頃なクーペとして企画された初代。北米ではパセオの名で売られた。速さより気軽さと見た目で選ばせる、いわゆるスペシャリティ入門の一台だった。",
         "1995": "2代目。曲面を強めた丸みのある姿に一新した。中身は引き続き小型車がベースで、日常使いしやすい軽快なクーペという性格は変わらなかった。だが手頃なクーペ需要の縮小もあり、サイノスの名はこの代で終わった。"
+      },
+      "images": {
+        "1991": {
+          "src": "vehicles/coupe-sports-08-1991.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Toyota_Cynos_Beta.jpg"
+        },
+        "1995": {
+          "src": "vehicles/coupe-sports-08-1995.jpg",
+          "credit": "韋駄天狗",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CYNOS_2nd.JPG"
+        }
       }
     },
     {
@@ -550,9 +1612,18 @@
       "sub": "1990–1996 廃番",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1996,
       "generations": [1990],
       "overviews": {
         "1990": "小型車スターレットの部品を使いながら、上へ跳ね上がるバタフライドアと大きなガラスの天井で強烈な個性を打ち出した小型クーペ。実用性より見た目の楽しさに振り切った企画で、その珍しさから今も記憶に残る一台として挙げられることが多い。"
+      },
+      "images": {
+        "1990": {
+          "src": "vehicles/coupe-sports-15-1990.jpg",
+          "credit": "SG2012",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sera_(1990).jpg"
+        }
       }
     },
     {
@@ -560,11 +1631,20 @@
       "sub": "派生 / セリカ",
       "category": "coupe-sports",
       "status": "discontinued",
+      "endYear": 1998,
       "derivativeOf": "セリカ",
       "branchYear": 1994,
       "generations": [1994],
       "overviews": {
         "1994": "セリカの部品を使い、後ろを箱型にしたノッチバックのクーペとして登場した。姉妹のセリカがハッチバックだったのに対し、こちらは落ち着いた形と大人びた雰囲気で差をつけた。販売は振るわず一代限りで姿を消したと言われる。"
+      },
+      "images": {
+        "1994": {
+          "src": "vehicles/coupe-sports-16-1994.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_CURREN_FS_(E-ST206)_front.jpg"
+        }
       }
     },
     {
@@ -578,6 +1658,14 @@
       "generations": [2020],
       "overviews": {
         "2020": "ラリー参戦に必要な認定を得るため、ヤリスの名を借りて専用に作り上げたスポーツモデル。3気筒ターボと四輪駆動のGR-FOURを組み合わせ、屋根やドアまで専用設計にした。市販車をベースにする従来のやり方と逆に、競技のための車を一般にも売った点が異例だった。"
+      },
+      "images": {
+        "2020": {
+          "src": "vehicles/coupe-sports-17-2020.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Yaris_RZ_(2020)_IMG_9308.jpg"
+        }
       }
     },
     {
@@ -591,6 +1679,14 @@
       "generations": [2022],
       "overviews": {
         "2022": "GRヤリスで作った3気筒ターボと四輪駆動を、より実用的なカローラのハッチバック車体に移した高性能モデル。二人乗り寄りのヤリスに対し、後席や積載を確保しつつ本格的な走りを持たせた。GRの技術を日常使える形へ広げた一台と位置づけられる。"
+      },
+      "images": {
+        "2022": {
+          "src": "vehicles/coupe-sports-18-2022.jpg",
+          "credit": "MercurySable99",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Toyota_GR_Corolla_Circuit_Edition,_front_left,_06-08-2024.jpg"
+        }
       }
     },
     {
@@ -608,6 +1704,50 @@
         "1998": "100系は乗用向けにV型8気筒を積み、舗装路での快適さと静かさをさらに追った世代。悪路重視の70系を別系統として残しつつ、本流は上級SUVへと舵を切った。北米や中東の富裕層にも広く売られ、高価格帯の四駆として定着していった。",
         "2007": "200系はさらに大柄で装備を充実させ、フラッグシップSUVとしての格を固めた代。電子制御の走破デバイスを増やし、悪路も舗装路もこなす万能さを前に出した。中東や豪州では公用車や過酷地の足として重宝され、リセールの高さでも知られた。",
         "2021": "300系で車台を新設計に切り替え、軽量化しつつV型6気筒ツインターボへ移した世代。悪路性能を電子制御でさらに扱いやすくしながら、原点である道具としての骨太さも残そうとした。世界的な人気で長い納車待ちが話題になったモデルでもある。"
+      },
+      "images": {
+        "1951": {
+          "src": "vehicles/landcruiser-1951.jpg",
+          "credit": "Intrnt explodr",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_jeep-bj_1951_pictures_1_b.jpg"
+        },
+        "1960": {
+          "src": "vehicles/suv-01-1960.jpg",
+          "credit": "Sicnag",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Toyota_Landcruiser_FJ40_Hardtop_(46452076825).jpg"
+        },
+        "1980": {
+          "src": "vehicles/suv-01-1980.jpg",
+          "credit": "Imconfused11887 at English Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1986_Toyota_Land_Cruiser_(60_Series)_01.jpg"
+        },
+        "1989": {
+          "src": "vehicles/suv-01-1989.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Toyota_Land_Cruiser_80_4.5i_24V_Automatic_(53062883102).jpg"
+        },
+        "1998": {
+          "src": "vehicles/suv-01-1998.jpg",
+          "credit": "sv1ambo",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003_Toyota_LandCruiser_100_series_DX_wagon_(5350771500).jpg"
+        },
+        "2007": {
+          "src": "vehicles/suv-01-2007.jpg",
+          "credit": "DXR",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_in_the_Desert_Side-Front_View_20120409_2.jpg"
+        },
+        "2021": {
+          "src": "vehicles/suv-01-2021.jpg",
+          "credit": "Mohammed Hamad",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_GR_Sport.jpg"
+        }
       }
     },
     {
@@ -625,6 +1765,38 @@
         "2002": "120系はデザインを角張った力強い方向へ振り、装備も上級化した代。国内では本流ランクルより買いやすい本格四駆として支持され、海外でも過酷地の実用車として売れた。",
         "2009": "150系は長く作り続けられたロングセラーで、途中で顔つきを何度か変えながら息長く販売された。悪路の信頼性とほどよい高級感の釣り合いが評価され、中古市場でも人気が高かった。",
         "2024": "250系で本流の300系と車台の考え方をそろえつつ、四角く素朴な原点回帰のデザインをまとった世代。名称は「ランドクルーザー」に整理され、道具らしい実直さを前面に出した。発表直後から注目を集めた。"
+      },
+      "images": {
+        "1990": {
+          "src": "vehicles/suv-02-1990.jpg",
+          "credit": "天然ガス",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_70_003.JPG"
+        },
+        "1996": {
+          "src": "vehicles/suv-02-1996.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_90_002.JPG"
+        },
+        "2002": {
+          "src": "vehicles/suv-02-2002.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_120_002.JPG"
+        },
+        "2009": {
+          "src": "vehicles/suv-02-2009.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_150.jpg"
+        },
+        "2024": {
+          "src": "vehicles/suv-02-2024.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Land_Cruiser_Prado_250_2.4_Turbo_in_White_Pearl_Mica,_front_left.jpg"
+        }
       }
     },
     {
@@ -640,6 +1812,26 @@
         "1984": "40系の後を継ぐ本格四駆として登場した70系。舗装路の快適さより悪路と耐久を優先し、世界の過酷地で働くクルマとして作られた。長く基本を変えずに供給され続けた実直な一族の始まり。",
         "2014": "誕生30周年に合わせて日本で期間限定で再販された世代。海外では作り続けられていた70系を、往年のファン向けに一時的に国内へ戻した形で、無骨さを懐かしむ声に応えた。",
         "2023": "再び日本で販売された世代で、今度は期間限定ではなく通常ラインナップに近い形で扱われた。現代の安全装備を足しつつも、四角く飾らない道具らしさは保った。往年の70系の空気を求める層に迎えられた。"
+      },
+      "images": {
+        "1984": {
+          "src": "vehicles/suv-06-1984.jpg",
+          "credit": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_(Seri_70,_depan).jpg"
+        },
+        "2014": {
+          "src": "vehicles/suv-06-2014.jpg",
+          "credit": "Yuya Tamai",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_land_cruiser_70.jpg"
+        },
+        "2023": {
+          "src": "vehicles/suv-06-2023.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Land_Cruiser_70_front_left.jpg"
+        }
       }
     },
     {
@@ -654,6 +1846,32 @@
         "2000": "2代目は初代の性格を保ちつつ実用性と快適さを増した世代。都会派SUVという路線が世界的に受け入れられ、輸出でも数を伸ばしていった。",
         "2005": "3代目で北米市場を強く意識して大柄になり、3列シート仕様も設けた。日本ではこの流れの中でいったん販売が終わり、しばらく国内カタログから姿を消していた。",
         "2019": "新型プラットフォームを得て、力強い四角いデザインとともに日本市場へ復活した世代。悪路もこなす本格志向を打ち出し、都会派に振れていた路線を再びアウトドア寄りへ戻したと受け止められた。ハイブリッドやPHEVも用意された。"
+      },
+      "images": {
+        "1994": {
+          "src": "vehicles/suv-03-1994.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_(XA10)_IMG_1260.jpg"
+        },
+        "2000": {
+          "src": "vehicles/suv-03-2000.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_RAV4_(XA20)_5-DOOR_China.jpg"
+        },
+        "2005": {
+          "src": "vehicles/suv-03-2005.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Toyota_RAV4_(ACA33R)_Cruiser_wagon_(2008-11-07).jpg"
+        },
+        "2019": {
+          "src": "vehicles/suv-03-2019.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Hybrid_(XA50)_DSC_2709.jpg"
+        }
       }
     },
     {
@@ -668,6 +1886,32 @@
         "2003": "2代目は初代の路線を洗練させ、内外装の質感をさらに上げた世代。国内では余裕のある大人のSUVとして人気を保ち、上質さを求める層に支持された。",
         "2013": "3代目でレクサス側と分かれ、日本を主戦場とする専用モデルとして生まれ変わった世代。手が届く高級SUVという立ち位置を鮮明にし、都会的なデザインで幅広い年代に売れた。",
         "2020": "4代目は新しい車台で走りと静粛性を高め、内装の高級感を一段引き上げた世代。悪路性能よりも上質な移動を突き詰め、国内で高い人気を保った。ハイブリッドの比率も高い。"
+      },
+      "images": {
+        "1997": {
+          "src": "vehicles/suv-04-1997.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Harrier_03.jpg"
+        },
+        "2003": {
+          "src": "vehicles/suv-04-2003.jpg",
+          "credit": "EurovisionNim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Harrier_(XU30)_2.4_wagon_(2016-01-05)_02.jpg"
+        },
+        "2013": {
+          "src": "vehicles/suv-04-2013.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-2020_Toyota_Harrier_Hybrid_Premium_front_left.jpg"
+        },
+        "2020": {
+          "src": "vehicles/suv-04-2020.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_G_4WD.jpg"
+        }
       }
     },
     {
@@ -675,9 +1919,18 @@
       "sub": "2016–2023",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2023,
       "generations": [2016],
       "overviews": {
         "2016": "新しい車台をもとに、走りとデザインを前面に出したコンパクトSUV。屋根が後ろへ絞られたクーペ風の姿が目を引き、悪路よりも見た目と乗り味で若い層に訴えた。国内外で人気を集めたが、後にヨーロッパ主体の展開へと整理された。"
+      },
+      "images": {
+        "2016": {
+          "src": "vehicles/suv-08-2016.jpg",
+          "credit": "Kārlis Dambrāns",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_C-HR_Hybrid_2017.jpg"
+        }
       }
     },
     {
@@ -689,6 +1942,14 @@
       "generations": [2019],
       "overviews": {
         "2019": "ダイハツが開発した小型SUVをもとにトヨタが売り出したコンパクトモデル。取り回しの良さと手頃な価格で、初めてSUVに乗る層や街乗り中心の人に広く受け入れられた。登録車の販売ランキング上位に入る売れ筋になった。"
+      },
+      "images": {
+        "2019": {
+          "src": "vehicles/suv-09-2019.jpg",
+          "credit": "Ahri.boy",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Raize_2021_Red.jpg"
+        }
       }
     },
     {
@@ -700,6 +1961,14 @@
       "generations": [2020],
       "overviews": {
         "2020": "コンパクトカーのヤリスをもとに背を高くしたSUVで、扱いやすい大きさと荷室の使い勝手を両立させた。四輪駆動やハイブリッドも選べ、都市で使うちょうどよいSUVとして人気を得た。"
+      },
+      "images": {
+        "2020": {
+          "src": "vehicles/suv-10-2020.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1846.jpg"
+        }
       }
     },
     {
@@ -711,6 +1980,14 @@
       "generations": [2021],
       "overviews": {
         "2021": "カローラの車台を用いて仕立てたSUVで、ヤリスクロスより一回り大きく、家族向けの余裕を持たせた。悪路志向は控えめで、普段使いのしやすさとハイブリッドの燃費を売りにした。世界各地で幅広く売られている。"
+      },
+      "images": {
+        "2021": {
+          "src": "vehicles/suv-11-2021.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_Hybrid_1X7A1861.jpg"
+        }
       }
     },
     {
@@ -722,6 +1999,14 @@
       "generations": [2022],
       "overviews": {
         "2022": "トヨタが電気自動車専用に設計した最初の量産SUV。スバルと共同で開発し、姉妹車のソルテラと車台を分け合った。ガソリン車から置き換わる時代を見据えた一台で、電動化に向けたトヨタの新しいブランド名を冠している。"
+      },
+      "images": {
+        "2022": {
+          "src": "vehicles/suv-12-2022.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5895.jpg"
+        }
       }
     },
     {
@@ -729,9 +2014,18 @@
       "sub": "2010–2018",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2018,
       "generations": [2010],
       "overviews": {
         "2010": "往年の40系ランドクルーザーを思わせるレトロなデザインで作られた個性派SUV。北米を主戦場としつつ、日本でも取り扱われた。四角い顔や観音開きのドアなど遊び心の強い作りで、実用よりも趣味性を楽しむ層に好まれた。"
+      },
+      "images": {
+        "2010": {
+          "src": "vehicles/suv-13-2010.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_1X7A0304.jpg"
+        }
       }
     },
     {
@@ -739,6 +2033,7 @@
       "sub": "派生 / ハイラックス",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2009,
       "derivativeOf": "ハイラックス",
       "branchYear": 1984,
       "generations": [1984, 1989, 1995, 2002],
@@ -747,6 +2042,32 @@
         "1989": "2代目は屋根を一体成形の本格的なワゴン形状へ改め、乗用車らしい使い勝手を増した世代。悪路四駆でありながら日常でも扱いやすくなり、支持を広げた。",
         "1995": "3代目は内外装を洗練させ、快適装備を充実させた世代。90年代のRVブームの中で人気車の一つとなり、街でもよく見かける存在になった。",
         "2002": "4代目は大柄で上級感を強めた世代。国内ではブームの沈静やSUV人気の変化を受けて需要が細り、この代を最後に日本での販売は幕を閉じた。海外では4ランナーとして続いた。"
+      },
+      "images": {
+        "1984": {
+          "src": "vehicles/suv-05-1984.jpg",
+          "credit": "Mr.choppers",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Toyota_4Runner,_canopy_off_(front_left).jpg"
+        },
+        "1989": {
+          "src": "vehicles/suv-05-1989.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_Surf_N130.jpg"
+        },
+        "1995": {
+          "src": "vehicles/suv-05-1995.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_Surf_N180_(front).jpg"
+        },
+        "2002": {
+          "src": "vehicles/suv-05-2002.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_Surf_210_001.JPG"
+        }
       }
     },
     {
@@ -754,9 +2075,18 @@
       "sub": "2006–2016",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [2006],
       "overviews": {
         "2006": "ダイハツが開発した小型の本格四駆をもとにトヨタが販売したコンパクトSUV。姉妹車のビーゴと中身を共有し、手頃な悪路走破車をねらった。小さくてもラダーフレームを持つ本格志向が特徴だった。"
+      },
+      "images": {
+        "2006": {
+          "src": "vehicles/suv-14-2006.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Rush_001.jpg"
+        }
       }
     },
     {
@@ -764,9 +2094,18 @@
       "sub": "1999–2006",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2006,
       "generations": [1999],
       "overviews": {
         "1999": "ダイハツのテリオスをもとにトヨタが売った小型SUV。街乗りしやすい大きさで、若い層や女性を意識した手頃な四駆という位置づけだった。派手さはないが、コンパクトSUVの一角を担った。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/suv-15-1999.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999-2000_Toyota_Cami_Q_Aero_Version.jpg"
+        }
       }
     },
     {
@@ -774,9 +2113,18 @@
       "sub": "2000–2007",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [2000],
       "overviews": {
         "2000": "乗用車の車台をもとにした中型SUVで、海外のハイランダーにあたる日本向けモデル。3列シートも選べる余裕のある室内を持ち、悪路より快適さを重んじたファミリー志向の一台だった。国内ではこの一代で終わった。"
+      },
+      "images": {
+        "2000": {
+          "src": "vehicles/suv-16-2000.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003_Toyota_Kluger_01.jpg"
+        }
       }
     },
     {
@@ -784,9 +2132,18 @@
       "sub": "2007–2013",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2013,
       "generations": [2007],
       "overviews": {
         "2007": "海外向けRAV4の大きい車台をもとに国内で展開した中型SUV。3列シートを備え、家族で使える余裕を売りにした。ハリアーとRAV4のあいだを埋める位置づけだったが、販売は一代で区切られた。"
+      },
+      "images": {
+        "2007": {
+          "src": "vehicles/suv-17-2007.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Vanguard_01.jpg"
+        }
       }
     },
     {
@@ -794,9 +2151,18 @@
       "sub": "1996–2001",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 2001,
       "generations": [1996],
       "overviews": {
         "1996": "自衛隊向けの高機動車をもとに民間へ回した超大型の四駆。幅の広い車体と四輪操舵で桁外れの走破力を持ち、消防や特殊用途で使われた。数がごく限られた特殊なクルマで、いまでは希少な存在として知られる。"
+      },
+      "images": {
+        "1996": {
+          "src": "vehicles/suv-18-1996.jpg",
+          "credit": "MPM2007",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Mega_Cruiser.jpg"
+        }
       }
     },
     {
@@ -804,10 +2170,25 @@
       "sub": "1980–1990",
       "category": "suv",
       "status": "discontinued",
+      "endYear": 1990,
       "generations": [1980, 1984],
       "overviews": {
         "1980": "ランドクルーザーより小さい枠の本格四駆として、ダイハツ製の車をもとに送り出された初代。手頃な悪路走破車をねらったが、販売の主役にはなりきれなかったと言われる。",
         "1984": "2代目はディーゼルにターボを与えるなど実用性を高めた世代。それでも小型四駆の市場でランドクルーザーやプラドの影に隠れがちで、後継を残さずに姿を消した。"
+      },
+      "images": {
+        "1980": {
+          "src": "vehicles/suv-07-1980.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Toyota_Blizzard_LD10V.jpg"
+        },
+        "1984": {
+          "src": "vehicles/suv-07-1984.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Blizzard_LD20_2.4_LX_wagon.jpg"
+        }
       }
     },
     {
@@ -822,6 +2203,32 @@
         "2008": "2代目。この代からトヨペット店向けの兄弟車ヴェルファイアが加わり、押し出しの強い顔つきの二本立てになった。内装の質感やもてなし装備をさらに引き上げ、法人送迎から大家族まで幅広く使われたと言われる。高級ミニバンの人気が定着していった時期にあたる。",
         "2015": "3代目。大きなメッキグリルで前から見た存在感を一段と強めた世代で、街なかでも目立つ顔になった。ハイブリッドを設定し、静かさと燃費を求める層にも広がった。後席まわりのくつろぎ装備を厚くし、いわゆるショーファーカー的な使われ方も増えていったらしい。",
         "2023": "4代目の現行型。新しい車台に替えて走りの安定感と静粛性を見直し、乗る人が疲れにくいことを主眼に据えた。ヴェルファイアも引き続き設定され、走りに振った性格分けがなされている。人気は高く、納車まで長く待つ状態が続いたと伝えられる。"
+      },
+      "images": {
+        "2002": {
+          "src": "vehicles/minivan-wagon-01-2002.jpg",
+          "credit": "Andrew Bone",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Alphard_(2002)_-_front.jpg"
+        },
+        "2008": {
+          "src": "vehicles/minivan-wagon-01-2008.jpg",
+          "credit": "Andrew Bone from Weymouth, England",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Alphard_(2008)_AH20_(49038154897).jpg"
+        },
+        "2015": {
+          "src": "vehicles/minivan-wagon-01-2015.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_ALPHARD_SA_(H30W)_front.JPG"
+        },
+        "2023": {
+          "src": "vehicles/minivan-wagon-01-2023.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Alphard_Hybrid_X_E-Four.jpg"
+        }
       }
     },
     {
@@ -837,6 +2244,26 @@
         "2008": "アルファードの兄弟車として登場した初代。ネッツ店向けに、より押し出しの強い顔つきと若向きの装いを与えられた。中身の多くをアルファードと共有しながら、大型ミニバンの中でもスポーティな性格を担う枝として分けられたと言われる。",
         "2015": "2代目。アルファードと足並みをそろえてモデルチェンジし、大きなグリルで威圧感のある外観を強めた。上級ミニバン需要が伸びるなか、送迎や法人利用でも選ばれ、アルファードと双子で高級ミニバン市場を押さえた世代とされる。",
         "2023": "現行。販売店の統合でアルファードとの棲み分けが問われるなか、ヴェルファイアはより走り寄りの上級版として性格を整理し直した。落ち着いた高級路線のアルファードに対し、こちらは硬めの足まわりや専用の内装で差を付けていると言われる。"
+      },
+      "images": {
+        "2008": {
+          "src": "vehicles/minivan-wagon-17-2008.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Vellfire_01.jpg"
+        },
+        "2015": {
+          "src": "vehicles/minivan-wagon-17-2015.jpg",
+          "credit": "User3204",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Toyota_Vellfire_ZA.jpg"
+        },
+        "2023": {
+          "src": "vehicles/minivan-wagon-17-2023.jpg",
+          "credit": "Chanokchon",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Vellfire_Z_Premier.jpg"
+        }
       }
     },
     {
@@ -851,6 +2278,32 @@
         "2007": "2代目。低床と広い室内という初代の狙いを引き継ぎつつ、内外装を新しくした。両側のパワースライドドアやフラットにたためるシートなど、子育て世帯が使いやすい装備をそろえた世代とされる。ヴォクシーとの姉妹関係も続き、堅実な売れ筋ミニバンの地位を保った。",
         "2014": "3代目。ハイブリッドを加え、燃費を気にする層まで対象を広げた。この代からメッキを多用した上級版のエスクァイアが仲間に加わり、ノア／ヴォクシー／エスクァイアの3兄弟体制になった。低床設計をさらに進め、乗り降りのしやすさを売りにしたと言われる。",
         "2022": "4代目で現行。TNGA系のプラットフォームに切り替え、走りと安全装備を刷新した。上級版のエスクァイアは整理され、ノアとヴォクシーの2本立てに戻った。デジタル計器や運転支援を積極的に採り入れ、ミニバンながら先進装備を前面に出す売り方へ変わっている。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/minivan-wagon-16-2001.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001-2004_Toyota_Noah.jpg"
+        },
+        "2007": {
+          "src": "vehicles/minivan-wagon-16-2007.jpg",
+          "credit": "Andrew Bone",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Noah_(front).jpg"
+        },
+        "2014": {
+          "src": "vehicles/minivan-wagon-16-2014.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-2017_Toyota_Noah_X.jpg"
+        },
+        "2022": {
+          "src": "vehicles/minivan-wagon-16-2022.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Noah_X.jpg"
+        }
       }
     },
     {
@@ -867,6 +2320,32 @@
         "2007": "2代目。全体を四角く整えた背の高い箱型で室内空間を稼ぎ、使い勝手をさらに突き詰めた。ノアと基本を共有しつつ、ヴォクシーはより強めの顔つきで差をつけた。ミニバン人気が高い時期に数を伸ばした世代と言われる。",
         "2014": "3代目。細く吊り上がったヘッドランプの鋭い顔で、若い父親層に強く売り込んだ。ハイブリッドを本格的に加え、燃費を理由に選ぶ人も増えた。エアロ仕様が標準的に選ばれるなど、押し出しの強さがこの代の売りになったらしい。",
         "2022": "4代目の現行型。新しい車台に替えて走りと静けさを見直し、運転を助ける装備も一新した。販売店の区分が撤廃された時期に出たため、ノアともども全店で扱われるようになった。ヴォクシーはより精悍な顔として性格分けされている。"
+      },
+      "images": {
+        "2001": {
+          "src": "vehicles/minivan-wagon-02-2001.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_Voxy_01.jpg"
+        },
+        "2007": {
+          "src": "vehicles/minivan-wagon-02-2007.jpg",
+          "credit": "User 3204",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Voxy_(front).jpg"
+        },
+        "2014": {
+          "src": "vehicles/minivan-wagon-02-2014.jpg",
+          "credit": "Charles from Port Chester, New York",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_Hybrid_(2014)_(53326806788).jpg"
+        },
+        "2022": {
+          "src": "vehicles/minivan-wagon-02-2022.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_VOXY_S-Z_2WD_(6BA-MZRA90W).jpg"
+        }
       }
     },
     {
@@ -874,11 +2353,20 @@
       "sub": "派生 / ノア",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2021,
       "derivativeOf": "ノア",
       "branchYear": 2014,
       "generations": [2014],
       "overviews": {
         "2014": "ノア／ヴォクシーをもとにした上級版として加えられた枝。大きなメッキグリルや上質な内装で、送迎や法人利用にも映える落ち着いた高級感を狙ったと言われる。5ナンバーサイズのミニバンで格上感を求める層に向けて用意された、ノアの兄貴分にあたる一台。"
+      },
+      "images": {
+        "2014": {
+          "src": "vehicles/minivan-wagon-23-2014.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-2017_Toyota_Esquire_front.jpg"
+        }
       }
     },
     {
@@ -886,11 +2374,32 @@
       "sub": "1990–2019 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2019,
       "generations": [1990, 2000, 2006],
       "overviews": {
         "1990": "床下にエンジンを寝かせて置く独特のパッケージで、前後の重量配分と広い室内を狙った初代。丸みのある卵形から「天才タマゴ」の愛称で呼ばれた。整備性やコスト面では難しさもあったらしいが、他社にない未来的なミニバンとして注目を集めた。",
         "2000": "2代目。凝った床下エンジンをやめ、カムリなどと共通のFFへ改めて、量産しやすく実用的な大型ミニバンになった。日本で初めての量産ミニバン用ハイブリッドとされるエスティマハイブリッドを設定し、後席まで使える3列の広さと低燃費を両立させた点が話題になった。",
         "2006": "3代目で最後の世代。基本を大きく変えないまま長く売られ、途中でハイブリッドやアエラスなどの改良を重ねた。後発のアルファードやヴェルファイアに上級ミニバンの主役を譲りつつも、根強い支持を保ったまま2019年に姿を消した。"
+      },
+      "images": {
+        "1990": {
+          "src": "vehicles/minivan-wagon-18-1990.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991_Toyota_Tarago_(TCR11R)_GLX_van_(2008-11-12).jpg"
+        },
+        "2000": {
+          "src": "vehicles/minivan-wagon-18-2000.jpg",
+          "credit": "Charles01",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Estima_3.0_ca_2000_UK_reg_presumed_grey_import_in_Sylvester_Road.JPG"
+        },
+        "2006": {
+          "src": "vehicles/minivan-wagon-18-2006.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Toyota_Estima_01.jpg"
+        }
       }
     },
     {
@@ -904,6 +2413,26 @@
         "2003": "小さな車体に両側スライドドアと三列シートを詰め込んだ、コンパクトミニバンの初代。ヴィッツ系の部品を使って手ごろな価格に抑え、ファンカーゴの後を継ぐ形で実用の足として売られた。取り回しの良さと乗り降りのしやすさで、送り迎えの多い家庭に選ばれたという。",
         "2015": "2代目。曇り止めのブーツを思わせる遊びのある外観に振り、若い家族へ向けて売り直した世代。ハイブリッドを設定し、アウトドア寄りの派生も加えて使い方の幅を広げた。実用一辺倒だった初代から、見た目で選ばせる方向へ舵を切ったと言える。",
         "2022": "3代目の現行型。角を落とした四角い姿に改め、道具のような親しみやすさを前面に出した。新しい車台で室内を使いやすく整え、5人乗りと7人乗りを用意する。街乗りの取り回しと燃費を軸に、堅実な選び方をする層へ向けられている。"
+      },
+      "images": {
+        "2003": {
+          "src": "vehicles/minivan-wagon-03-2003.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SIENTA_1.5DICE-G_2WD_(NCP80G)_front.JPG"
+        },
+        "2015": {
+          "src": "vehicles/minivan-wagon-03-2015.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sienta_G_(DBA-NSP170GMWXQB)_front.JPG"
+        },
+        "2022": {
+          "src": "vehicles/minivan-wagon-03-2022.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Sienta_Hybrid_Z.jpg"
+        }
       }
     },
     {
@@ -911,10 +2440,25 @@
       "sub": "2003–2017 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2017,
       "generations": [2003, 2009],
       "overviews": {
         "2003": "背の低い3列シートのミニバンとして登場した初代。ホンダのストリームを強く意識し、ワゴンのように走れて7人乗れる手頃な一台を狙ったと言われる。若いファミリーや通勤にも向く、扱いやすい大きさが売りだった。",
         "2009": "2代目で最後の世代。低い車高でスポーティに走れるという性格を引き継ぎ、内外装を新しくした。同種のロールーフミニバンが減っていくなか、2017年に販売を終えた。"
+      },
+      "images": {
+        "2003": {
+          "src": "vehicles/minivan-wagon-20-2003.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003-2005_Toyota_Wish.jpg"
+        },
+        "2009": {
+          "src": "vehicles/minivan-wagon-20-2009.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Toyota_Wish_01.jpg"
+        }
       }
     },
     {
@@ -922,10 +2466,25 @@
       "sub": "1996–2009 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2009,
       "generations": [1996, 2001],
       "overviews": {
         "1996": "乗用車の車台を使い、無理のない大きさに三列シートを収めたミディアムミニバンの初代。当時流行していた背高ミニバンの流れに乗り、家族向けの使いやすい一台として売られた。ガイアと並ぶ、トヨタの中型ミニバンの一角だったと言える。",
         "2001": "2代目。車体を大きくし、アベンシス系の車台を使って走りと居住性を見直した。三列目の使い勝手や乗り心地を改め、より本格的なミニバンへ寄せた世代。ミニバン競争が激しくなるなかで戦った代だが、後に役目を終えた。"
+      },
+      "images": {
+        "1996": {
+          "src": "vehicles/minivan-wagon-05-1996.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996-1998_Toyota_Ipsum.jpg"
+        },
+        "2001": {
+          "src": "vehicles/minivan-wagon-05-2001.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001-2003_Toyota_Ipsum.jpg"
+        }
       }
     },
     {
@@ -933,9 +2492,18 @@
       "sub": "1998–2004 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2004,
       "generations": [1998],
       "overviews": {
         "1998": "イプサムより背を高くして三列目までゆとりを持たせた、中型ミニバンの一台。乗用車の車台を使いながら室内の高さを稼ぎ、大家族の移動を意識して売られた。イプサムと近い立ち位置で並行して扱われたが、一代かぎりで役目を終えた。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/minivan-wagon-08-1998.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Gaia_1998_(cropped).jpg"
+        }
       }
     },
     {
@@ -943,9 +2511,18 @@
       "sub": "1998–2003 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2003,
       "generations": [1998],
       "overviews": {
         "1998": "イプサムの土台を使った背の高い5人乗り車として登場。3列ミニバンほど大きくせず、広い室内と乗り降りのしやすさを持つ実用車を狙ったとされる。ミニバンとセダンの中間のような立ち位置で、目立った人気には届かず2003年に姿を消した。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/minivan-wagon-24-1998.jpg",
+          "credit": "ChengH",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Nadia_front.JPG"
+        }
       }
     },
     {
@@ -953,9 +2530,18 @@
       "sub": "2004–2017 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2017,
       "generations": [2004],
       "overviews": {
         "2004": "助手席側のセンターピラーを無くし、前後のドアを開け放つと大きな開口が現れる仕掛けを備えたミニバン。車いすや大きな荷物の出し入れを楽にするねらいで、この左右非対称の構造が最大の売りだった。ひと工夫きいた実用車として一定の期間売られた。"
+      },
+      "images": {
+        "2004": {
+          "src": "vehicles/minivan-wagon-09-2004.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Isis_001.JPG"
+        }
       }
     },
     {
@@ -963,10 +2549,25 @@
       "sub": "1997–2011 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2011,
       "generations": [1997, 2003],
       "overviews": {
         "1997": "カローラの土台を使った背の高いコンパクトとして登場した初代。乗り降りのしやすさや使い勝手を重視し、誰にでもやさしい設計を掲げた。段差の少ない床や広い開口部など、実用性を前面に出したファミリー向けの一台とされる。",
         "2003": "2代目。助手席側のセンターピラーをなくし、前後のドアを開けると大きく開口するパノラマオープンドアを採り入れた。子どもや高齢者の乗り降り、荷物の積み下ろしをしやすくする狙いで、乗降のしやすさをさらに突き詰めた世代と言われる。"
+      },
+      "images": {
+        "1997": {
+          "src": "vehicles/minivan-wagon-21-1997.jpg",
+          "credit": "order_242 from Chile",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Raum_1.5_1997_(15730577178).jpg"
+        },
+        "2003": {
+          "src": "vehicles/minivan-wagon-21-2003.jpg",
+          "credit": "User 3204",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003_Toyota_Raum_(front).jpg"
+        }
       }
     },
     {
@@ -974,10 +2575,25 @@
       "sub": "2004–2020 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2020,
       "generations": [2004, 2012],
       "overviews": {
         "2004": "助手席側だけを大きく開く一枚のスライドドアが最大の特徴だった初代。低い床と広い開口で、子どもや高齢者の乗り降りのしやすさを売りにした変わり種。運転席側は普通のドアという左右非対称の造りで、街の実用車として個性を放っていた。",
         "2012": "2代目。基本の考えは受け継ぎつつ、左右のドア構成を見直し、兄弟車のスペイドを両側スライドドアの姉妹として設定した。乗り降りのしやすさを軸にした性格はそのままに、選び方の幅を広げた世代。これを最後に姿を消した。"
+      },
+      "images": {
+        "2004": {
+          "src": "vehicles/minivan-wagon-06-2004.jpg",
+          "credit": "Mr.choppers",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-2012_Toyota_Porte_in_Beige_Metallic,_front_right.jpg"
+        },
+        "2012": {
+          "src": "vehicles/minivan-wagon-06-2012.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Porte_(NP14).JPG"
+        }
       }
     },
     {
@@ -985,11 +2601,20 @@
       "sub": "派生 / ポルテ",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2020,
       "derivativeOf": "ポルテ",
       "branchYear": 2012,
       "generations": [2012],
       "overviews": {
         "2012": "ポルテの兄弟車として、トヨタ店向けに設けられた枝。助手席側に柱のない大きなスライドドアを持ち、街中での乗り降りや荷物の積み下ろしをしやすくした点が特徴とされる。ポルテより引き締めた外観で、同じ実用パッケージを別の顔で売り分けた一台。"
+      },
+      "images": {
+        "2012": {
+          "src": "vehicles/minivan-wagon-25-2012.jpg",
+          "credit": "User 3204",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Toyota_Spade_(front).jpg"
+        }
       }
     },
     {
@@ -1001,6 +2626,14 @@
       "generations": [2016],
       "overviews": {
         "2016": "ダイハツが造る小さなトールワゴンをトヨタ向けに供給した一台。背が高く両側スライドドアを備え、小さな車体で室内を広く使えることが売り。当初は兄弟のタンクと二本立てだったが、後にルーミーへ一本化された。手ごろな価格で、はじめての車としても選ばれている。"
+      },
+      "images": {
+        "2016": {
+          "src": "vehicles/minivan-wagon-10-2016.jpg",
+          "credit": "Oq10pass",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Roomy_X_'17_(1).jpg"
+        }
       }
     },
     {
@@ -1008,11 +2641,20 @@
       "sub": "派生 / ルーミー",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2020,
       "derivativeOf": "ルーミー",
       "branchYear": 2016,
       "generations": [2016],
       "overviews": {
         "2016": "ルーミーの兄弟車で、ダイハツが作る背高コンパクトのOEM供給を受けた枝。両側スライドドアと広い室内を手頃な価格で持てる点が受け、若いファミリーに売れた。のちに車種整理でルーミーへ一本化され、タンクの名は使われなくなった。"
+      },
+      "images": {
+        "2016": {
+          "src": "vehicles/minivan-wagon-26-2016.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_TANK_G%22S%22_(DBA-M900A-BGBGE)_front.jpg"
+        }
       }
     },
     {
@@ -1020,9 +2662,18 @@
       "sub": "1995–2002 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2002,
       "generations": [1995],
       "overviews": {
         "1995": "ハイエースの車台を使い、大人数を上等に運ぶことを狙った大型の高級ミニバン。商用バン由来ながら乗用として仕立て、送迎や大家族の長距離に向けて売られた。後のアルファードにつながる、トヨタの上級ミニバンの下地になった車と言える。"
+      },
+      "images": {
+        "1995": {
+          "src": "vehicles/minivan-wagon-11-1995.jpg",
+          "credit": "Niels de Wit from Ede, The Netherlands",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1995-2002_Toyota_Granvia_(28657373495).jpg"
+        }
       }
     },
     {
@@ -1030,10 +2681,25 @@
       "sub": "1997–2007 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [1997, 2001],
       "overviews": {
         "1997": "カローラをもとにした背の高い3列シートのミニトールワゴンとして登場した初代。大きなミニバンほどではない手頃な大きさで、たまに使う3列目を持てる実用車を狙ったとされる。カローラ系の派生として、家族の増減に対応しやすい一台だった。",
         "2001": "2代目。3列6人乗りのパッケージを見直し、内外装を新しくした。コンパクトなボディに多人数と荷物を収める使い勝手を引き継いだが、同種の需要がミニバンへ移るなか2007年に廃番となった。"
+      },
+      "images": {
+        "1997": {
+          "src": "vehicles/minivan-wagon-22-1997.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Corolla-Spacio_01.jpg"
+        },
+        "2001": {
+          "src": "vehicles/minivan-wagon-22-2001.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Toyota_Corolla-Spacio_01.jpg"
+        }
       }
     },
     {
@@ -1041,9 +2707,18 @@
       "sub": "2007–2015 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2015,
       "generations": [2007],
       "overviews": {
         "2007": "北米で人気だったサイオンxB系の四角い箱型デザインを日本へ持ち込んだ一台。カローラの名を冠しつつ、直線的で個性の強い外観を売りにした。実用一辺倒のカローラ系のなかでは異色の存在で、好みの分かれるスタイルのまま2015年に販売を終えた。"
+      },
+      "images": {
+        "2007": {
+          "src": "vehicles/minivan-wagon-27-2007.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Toyota_Corolla-Rumion_01.jpg"
+        }
       }
     },
     {
@@ -1051,9 +2726,18 @@
       "sub": "1999–2005 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2005,
       "generations": [1999],
       "overviews": {
         "1999": "ヴィッツの部品を使いながら背を高くし、四角い箱のような室内をつくったトールコンパクト。後席を畳んだり跳ね上げたりして荷室を自在に使えることが売りで、名前のとおり荷物を積む楽しさを打ち出した。後のシエンタへ通じる実用コンパクトの一つだった。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/minivan-wagon-12-1999.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999-2002_Toyota_Fun_Cargo.jpg"
+        }
       }
     },
     {
@@ -1061,9 +2745,18 @@
       "sub": "2000–2003 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2003,
       "generations": [2000],
       "overviews": {
         "2000": "ダイハツのYRVをもとにしたOEMのコンパクトトールワゴン。小さなボディに3列シートを収め、多人数を手頃に運べる一台を狙ったとされる。トヨタ扱いの小型実用車として売られたが目立った人気には届かず、短い期間で姿を消した。"
+      },
+      "images": {
+        "2000": {
+          "src": "vehicles/minivan-wagon-28-2000.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_SPARKY_1.3X_J_Package_(S221E)_front.JPG"
+        }
       }
     },
     {
@@ -1071,9 +2764,18 @@
       "sub": "2000–2005 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2005,
       "generations": [2000],
       "overviews": {
         "2000": "セダンでもワゴンでもない、背の高いハッチバックとして企画された変わり種。低い床と広い室内で見晴らしよく使えることを売りにし、肩の力の抜けた日常車として売られた。個性は評価されたものの数は伸びず、短い期間で姿を消した。"
+      },
+      "images": {
+        "2000": {
+          "src": "vehicles/minivan-wagon-13-2000.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000-2002_Toyota_Opa_i.jpg"
+        }
       }
     },
     {
@@ -1081,9 +2783,18 @@
       "sub": "2008–2012 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2012,
       "generations": [2008],
       "overviews": {
         "2008": "コンパクトなパッソに3列シートを与えた派生で、中身はダイハツのブーンルミナスにあたるOEM。小さな体で7人乗れる手軽さを売りにしたが、パッソ本体との性格の違いが伝わりにくかったのか販売は伸びず、短命に終わった。"
+      },
+      "images": {
+        "2008": {
+          "src": "vehicles/minivan-wagon-29-2008.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_SETTE_X_(CBA-M502E)_front.jpg"
+        }
       }
     },
     {
@@ -1091,11 +2802,20 @@
       "sub": "派生 / プリウス",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2021,
       "derivativeOf": "プリウス",
       "branchYear": 2011,
       "generations": [2011],
       "overviews": {
         "2011": "プリウスの技術を使い、車体を伸ばして荷室や三列目を持たせた派生車。ハイブリッドの燃費を保ちつつ、家族の荷物や人数に対応させたのがねらい。5人乗りと7人乗りを用意し、プリウスの実用版として一定の支持を得たと言われる。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/minivan-wagon-14-2011.jpg",
+          "credit": "CEFICEFI",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZVW41_FRONT.jpg"
+        }
       }
     },
     {
@@ -1103,11 +2823,32 @@
       "sub": "1992–2007 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2007,
       "generations": [1992, 1997, 2002],
       "overviews": {
         "1992": "コロナやカリーナの土台を使ったステーションワゴンとして登場した初代。乗用ワゴンだけでなく商用のバンも用意し、仕事にも家族にも使える実用車として売られた。当時のワゴンブームに乗り、荷室の広さと扱いやすさで支持を得たと言われる。",
         "1997": "2代目。商用色を薄め、乗用ワゴンとしての性格を強めた。内外装を上質にまとめ、レジャーや日常の足として使う層を意識した世代とされる。",
         "2002": "3代目で最後の世代。デザインをスポーティにまとめ直し、ターボの4WDなど走りを楽しむグレードもそろえた。ワゴン人気がミニバンに移っていく流れのなかで販売を終え、2007年に廃番となった。"
+      },
+      "images": {
+        "1992": {
+          "src": "vehicles/minivan-wagon-19-1992.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Toyota_Caldina_01.jpg"
+        },
+        "1997": {
+          "src": "vehicles/minivan-wagon-19-1997.jpg",
+          "credit": "Ilya p",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Caldina_01.jpg"
+        },
+        "2002": {
+          "src": "vehicles/minivan-wagon-19-2002.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2002_Toyota_Caldina_01.jpg"
+        }
       }
     },
     {
@@ -1115,11 +2856,20 @@
       "sub": "派生 / マークII",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2007,
       "derivativeOf": "マークII",
       "branchYear": 2002,
       "generations": [2002],
       "overviews": {
         "2002": "マークIIのステーションワゴン版として設けられた枝。セダンの走りや後輪駆動の素性を保ちながら、広い荷室を持たせた大人向けのワゴンを狙ったと言われる。スポーティなiR系まで用意されたが、ワゴン需要の縮小とともにマークII系の終息に合わせて消えていった。"
+      },
+      "images": {
+        "2002": {
+          "src": "vehicles/minivan-wagon-30-2002.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_MARK_II_BLIT_2.5iR-V_(GH-JZX110W)_front.jpg"
+        }
       }
     },
     {
@@ -1127,11 +2877,32 @@
       "sub": "1982–2002 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2002,
       "generations": [1982, 1988, 1995],
       "overviews": {
         "1982": "カローラ／スプリンターの部品をもとに仕立てた、背の高い4WDワゴンの初代。舗装路も雪道もこなす気軽なアウトドア車として売られ、当時としては珍しい乗用ベースの四駆ワゴンだった。スキーやレジャーの足として一定の支持を得たという。",
         "1988": "2代目。初代の武骨さを抑え、乗用車らしい仕立てへ寄せた世代。四駆ワゴンとしての性格は残しつつ、日常でも使いやすい方向へ整えられた。似た用途の車が各社から出はじめた時期にあたる。",
         "1995": "3代目。スバルのレガシィツーリングワゴンなどが牽引したワゴン人気を背に、乗用ワゴン寄りの性格をさらに強めた。四駆の実用性を残しながら、街でも違和感のない姿に改められた。これが最後の世代となり、後に廃番となった。"
+      },
+      "images": {
+        "1982": {
+          "src": "vehicles/minivan-wagon-04-1982.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1986-1988_Toyota_Sprinter_Carib.jpg"
+        },
+        "1988": {
+          "src": "vehicles/sprinter-carib-1988.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Carib_001.JPG"
+        },
+        "1995": {
+          "src": "vehicles/sprinter-carib-1995.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Sprinter-Carib_01.jpg"
+        }
       }
     },
     {
@@ -1139,10 +2910,25 @@
       "sub": "2003–2018 廃番",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2018,
       "generations": [2003, 2011],
       "overviews": {
         "2003": "もともと欧州で企画されたカリーナEの後継にあたり、日本へは英国生産のワゴンとして持ち込まれた初代。欧州流の引き締まった走りと質感を売りにし、国産ワゴンとは違う味を求める層へ向けられた。日本での販売台数は多くなかったと言われる。",
         "2011": "2代目。欧州で鍛えた走りの性格を保ちつつ、内外装の質感を上げた世代。日本でもワゴンを中心に売られたが、国内のワゴン需要そのものが細っていく時期と重なった。やがて日本市場から退いた。"
+      },
+      "images": {
+        "2003": {
+          "src": "vehicles/minivan-wagon-07-2003.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Toyota_Avensis-wagon_01.jpg"
+        },
+        "2011": {
+          "src": "vehicles/minivan-wagon-07-2011.jpg",
+          "credit": "CEFICEFI",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVENSIS_JPN_2011_01.jpg"
+        }
       }
     },
     {
@@ -1150,11 +2936,20 @@
       "sub": "派生 / ビスタ",
       "category": "minivan-wagon",
       "status": "discontinued",
+      "endYear": 2003,
       "derivativeOf": "ビスタ",
       "branchYear": 1998,
       "generations": [1998],
       "overviews": {
         "1998": "ビスタのセダンから派生した、背をやや高くしたステーションワゴン。ただのワゴンより室内高を稼ぎ、荷物と人を無理なく積めることを売りにした。当時のワゴン人気を背に売られたが、ビスタともども後に役目を終えた。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/minivan-wagon-15-1998.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000-2003_Toyota_Vista_Ardeo_200S.jpg"
+        }
       }
     },
     {
@@ -1162,10 +2957,25 @@
       "sub": "1961–1978",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 1978,
       "generations": [1961, 1969],
       "overviews": {
         "1961": "政府が唱えた国民車構想に応える形で、トヨタが空冷の小さなエンジンを積んだ大衆車として送り出した。安さを優先して装備を削ったため当初は売れ悩んだが、のちにデラックス版を足して持ち直したと言われる。トヨタの大衆車路線の起点にあたる。",
         "1969": "2代目。初代の素っ気なさを改め、装備や快適さを見直した。この系統はやがてスターレットやカローラに客を譲り、役目を移していった。"
+      },
+      "images": {
+        "1961": {
+          "src": "vehicles/compact-09-1961.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1961_Toyota_Publica_01.jpg"
+        },
+        "1969": {
+          "src": "vehicles/compact-09-1969.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Publica_UP20.jpg"
+        }
       }
     },
     {
@@ -1173,6 +2983,7 @@
       "sub": "1973–1999",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1973, 1978, 1984, 1989, 1996],
       "overviews": {
         "1973": "トヨタはパブリカの上級版としてスターレットの名を与え、当初はパブリカスターレットと呼んで売り出した。大衆車パブリカにもう少し華やかさと走りを持たせた位置づけだったという。車名がまだ独り立ちする前の、いわば助走の一代にあたる。",
@@ -1180,6 +2991,38 @@
         "1984": "3代目でトヨタは駆動方式を前輪駆動へ切り替えた。「かっとびスターレット」という広告文句で機敏さを前面に出し、ターボ車も加えて走りのイメージを強めた。若い買い手へ向けた性格がこの代ではっきりした。",
         "1989": "4代目は丸みのある顔つきが目印。GTと呼ぶスポーツ版が人気を集め、軽い車体に力のあるエンジンを積んだ組み合わせが走り好きに支持されたという。",
         "1996": "5代目がスターレットの最終型になった。ターボのグランツァVなどを設定して走りの系譜を締めくくり、この後の小型車の役目はヴィッツへ引き継がれた。"
+      },
+      "images": {
+        "1973": {
+          "src": "vehicles/starlet-1973.jpg",
+          "credit": "Ypy31",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-PublicaStarletSR.JPG"
+        },
+        "1978": {
+          "src": "vehicles/compact-01-1978.jpg",
+          "credit": "Calreyn88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Toyota_Starlet_S.jpg"
+        },
+        "1984": {
+          "src": "vehicles/compact-01-1984.jpg",
+          "credit": "Jirapat Chroenkeskij",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1987-1988_Toyota_Starlet_(EP71)_Sporty_1.3_XL_Hatchbacks_(04-07-2020)_07.jpg"
+        },
+        "1989": {
+          "src": "vehicles/compact-01-1989.jpg",
+          "credit": "Calreyn88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Starlet_GLi.jpg"
+        },
+        "1996": {
+          "src": "vehicles/compact-01-1996.jpg",
+          "credit": "Calreyn88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Starlet_Glanza_V.jpg"
+        }
       }
     },
     {
@@ -1187,6 +3030,7 @@
       "sub": "1978–1999",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1978, 1982, 1986, 1990, 1994],
       "overviews": {
         "1978": "トヨタはこの初代でエンジンを縦に置く独特の前輪駆動を採り、自社の小型車で前輪駆動へ踏み出した。姉妹車のコルサと合わせ、カローラの下に新しい層をつくる狙いだったといわれる。",
@@ -1194,6 +3038,38 @@
         "1986": "3代目。背を高くして室内を広く使う版なども採り入れ、限られた大きさで使い勝手を伸ばそうとした。実用重視の性格は変わらなかった。",
         "1990": "4代目。丸みを帯びた形に改め、装備も見直された。時代を映して上級感を持たせた仕様も用意されたと伝わる。",
         "1994": "5代目がターセルの最終型。姉妹車ともども役目を終え、この小型の前輪駆動系はのちのヴィッツやプラッツへ道を譲った。"
+      },
+      "images": {
+        "1978": {
+          "src": "vehicles/compact-02-1978.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1978_Toyota_Corolla_Tercel.jpg"
+        },
+        "1982": {
+          "src": "vehicles/compact-02-1982.jpg",
+          "credit": "Emmka at de.wikipedia",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tercel_1983.jpg"
+        },
+        "1986": {
+          "src": "vehicles/compact-02-1986.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Tercel_EL31_1.5L_Coupe_White_01.jpg"
+        },
+        "1990": {
+          "src": "vehicles/compact-02-1990.jpg",
+          "credit": "order_242 from Chile",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Tercel_1.3_DLX_1992_(16501919727).jpg"
+        },
+        "1994": {
+          "src": "vehicles/compact-02-1994.jpg",
+          "credit": "Throwawayacc222",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Tercel_hatchback_purple_front.jpg"
+        }
       }
     },
     {
@@ -1201,6 +3077,7 @@
       "sub": "1978–1999",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1978, 1982, 1986, 1990, 1994],
       "overviews": {
         "1978": "ターセルの姉妹として同時に登場し、トヨペット店で扱われた。中身はターセルとほぼ同じで、販売網ごとに車名と顔を変えて売る当時のトヨタらしい一台だった。",
@@ -1208,6 +3085,32 @@
         "1986": "3代目。姉妹車と同じく背の高い版なども設定し、限られた寸法で使い勝手を広げようとした。性格はあくまで暮らしの道具だった。",
         "1990": "4代目。時代に合わせて丸い形へ改め、装備を充実させた。姉妹のターセルと大きな違いはなかったといわれる。",
         "1994": "5代目でコルサも幕を閉じた。三つ子の小型系はこの代を最後にまとめて姿を消し、後の世代へ役目を引き継いだ。"
+      },
+      "images": {
+        "1982": {
+          "src": "vehicles/corsa-1982.jpg",
+          "credit": "Zinnsoldat",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corsa,_Odessa,_2019.jpg"
+        },
+        "1986": {
+          "src": "vehicles/corsa-1986.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corsa_1986.jpg"
+        },
+        "1990": {
+          "src": "vehicles/corsa-1990.jpg",
+          "credit": "Kuha455405",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corsa_1990_1.jpg"
+        },
+        "1994": {
+          "src": "vehicles/corsa-1994.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Corsa_01.jpg"
+        }
       }
     },
     {
@@ -1215,12 +3118,39 @@
       "sub": "1982–1999",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 1999,
       "generations": [1982, 1986, 1990, 1994],
       "overviews": {
         "1982": "ターセルとコルサの姉妹車として、カローラ店向けに用意された小型車。名前にカローラを冠しつつ中身は前輪駆動の別系統で、上のカローラより一回り小さい層を埋める役目を負った。",
         "1986": "2代目。背の高い版を設けるなど、限られた大きさで室内を活かす工夫を姉妹車と共有した。若い層へ向けた親しみやすい広告を打ち出したという。",
         "1990": "3代目。小さなカローラらしい扱いやすさを保ちつつ、丸みのある形へ改めた。暮らしの足として堅実に売られた。",
         "1994": "4代目がカローラIIの最終型。姉妹のターセル、コルサとともに役目を終え、この小型系はヴィッツ登場を機にまとめて整理された。"
+      },
+      "images": {
+        "1982": {
+          "src": "vehicles/corolla2-1982.jpg",
+          "credit": "Сталкер65",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2_AL-20.jpg"
+        },
+        "1986": {
+          "src": "vehicles/compact-05-1986.jpg",
+          "credit": "Ypy31",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-CorollaIISR.JPG"
+        },
+        "1990": {
+          "src": "vehicles/corolla2-1990.jpg",
+          "credit": "Ho229",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota-corollaII_EL45-front.jpg"
+        },
+        "1994": {
+          "src": "vehicles/compact-05-1994.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_II_Super_Windy_G_(E-EL51)_front.jpg"
+        }
       }
     },
     {
@@ -1228,9 +3158,18 @@
       "sub": "1998–2004",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2004,
       "generations": [1998],
       "overviews": {
         "1998": "ダイハツのストーリアをもとにしたトヨタ最小級の乗用車。開発と生産をダイハツが担い、トヨタは車名を変えて自社の販売網で扱った。気軽な足として売られたが、のちのパッソへ役目を譲った。"
+      },
+      "images": {
+        "1998": {
+          "src": "vehicles/compact-14-1998.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Duet_1.0V_(M100A)_front.JPG"
+        }
       }
     },
     {
@@ -1245,6 +3184,32 @@
         "2005": "2代目のヴィッツ。一回り大きくなり、質感と安全装備を高めた。国内外で数を売る主力コンパクトとしての立場を固めた。",
         "2010": "3代目のヴィッツ。世界共通の車として設計され、後にはハイブリッド仕様も加わった。手頃な実用車としての性格を保った。",
         "2020": "この代から日本でも車名をヤリスに統一した。新しい車台で走りを鍛え、燃費のよいハイブリッドや、競技向けの高性能版ヤリスGRも派生させて幅を広げた。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/compact-06-1999.jpg",
+          "credit": "Qwedvit",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999_Toyota_Yaris.jpg"
+        },
+        "2005": {
+          "src": "vehicles/compact-06-2005.jpg",
+          "credit": "arakaki",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Toyota_Vitz_(XP90).jpg"
+        },
+        "2010": {
+          "src": "vehicles/compact-06-2010.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Vitz_1.5U_(XP130)_front.JPG"
+        },
+        "2020": {
+          "src": "vehicles/compact-06-2020.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-2024_Toyota_Yaris_Hybrid.jpg"
+        }
       }
     },
     {
@@ -1252,10 +3217,25 @@
       "sub": "2000–2016",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [2000, 2005],
       "overviews": {
         "2000": "ヴィッツの車台を使い、四角い箱形の車体に若い買い手を狙った一台。大きな音響機器を積み込むなど遊び心のある仕立てで、車をくつろぎや趣味の場として使う提案をしたという。",
         "2005": "2代目はダイハツが開発と生産を担い、ダイハツのクーと姉妹になった。箱形と音を楽しむ性格は受け継いだが、市場の変化のなかでこの代を最後に姿を消した。"
+      },
+      "images": {
+        "2000": {
+          "src": "vehicles/compact-10-2000.jpg",
+          "credit": "Calreyn88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2002_Toyota_bB.jpg"
+        },
+        "2005": {
+          "src": "vehicles/compact-10-2005.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_Toyota_bB_01.jpg"
+        }
       }
     },
     {
@@ -1263,10 +3243,25 @@
       "sub": "2002–2016",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [2002, 2007],
       "overviews": {
         "2002": "ヴィッツの車台をもとに、背をやや高くして道具感のある装いにまとめた小型車。北米ではサイオンの入門車として売られ、若い層の取り込みを狙った。",
         "2007": "2代目。一回り大きくなり装備を整えたが、日本ではこの手のハッチバックの人気が薄れ、この代でistの名は途絶えた。北米向けの姉妹も同じ流れをたどった。"
+      },
+      "images": {
+        "2002": {
+          "src": "vehicles/compact-11-2002.jpg",
+          "credit": "DY5W-sport",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Ist_1st_generation.JPG"
+        },
+        "2007": {
+          "src": "vehicles/compact-11-2007.jpg",
+          "credit": "Kalmarle",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-2016_Toyota_Ist_front.png"
+        }
       }
     },
     {
@@ -1274,11 +3269,32 @@
       "sub": "2004–2023",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2023,
       "generations": [2004, 2010, 2016],
       "overviews": {
         "2004": "トヨタとダイハツが共同で企画し、開発と生産をダイハツが受け持った小型車。ダイハツのブーンと姉妹の関係で、初めて車を持つ人や女性を意識した親しみやすさを狙ったという。",
         "2010": "2代目。低燃費と手頃さをさらに押し出し、飾らない装いで日常の足に徹した。街乗り中心の使われ方が多かった。",
         "2016": "3代目。安全装備を加えつつ気軽さを保ったが、コンパクトの主役はヤリスやアクアへ移り、この代を最後にパッソの名は途絶えた。"
+      },
+      "images": {
+        "2004": {
+          "src": "vehicles/compact-07-2004.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_PASSO_X_2WD_(DBA-KGC10)_front.jpg"
+        },
+        "2010": {
+          "src": "vehicles/compact-07-2010.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Passo_1.0_%2BHana_(KGC30)_front.JPG"
+        },
+        "2016": {
+          "src": "vehicles/compact-07-2016.jpg",
+          "credit": "Mr.choppers",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Passo_Moda_in_Powdery_Beige_Metallic,_front_left.jpg"
+        }
       }
     },
     {
@@ -1286,10 +3302,25 @@
       "sub": "2005–2016",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [2005, 2010],
       "overviews": {
         "2005": "ファンカーゴの後継として、背の高いコンパクトに広い室内と使いやすい荷室を持たせた実用車。小さな車体で人も荷物も運べる点を売りにした。",
         "2010": "2代目。スバルへ供給されトレジアとして売られたことでも知られる。実用一辺倒の性格は変えなかったが、この代を最後にラクティスの名は終わった。"
+      },
+      "images": {
+        "2005": {
+          "src": "vehicles/compact-12-2005.jpg",
+          "credit": "Retired electrician",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Toyota_Ractis_(XP100)_Sept_2025_01.jpg"
+        },
+        "2010": {
+          "src": "vehicles/compact-12-2010.jpg",
+          "credit": "Kalmarle",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010-2014_Toyota_Ractis_L%27%C3%A9pice_front.png"
+        }
       }
     },
     {
@@ -1297,9 +3328,18 @@
       "sub": "2008–2016",
       "category": "compact",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [2008],
       "overviews": {
         "2008": "トヨタが全長3メートルほどに切り詰めながら大人が乗れることを目指した超小型車。前席をずらして配置するなどの工夫で、限られた長さに四人分の居場所を確保しようとした。英アストンマーティンがシグネットとして仕立て直したことでも知られる。"
+      },
+      "images": {
+        "2008": {
+          "src": "vehicles/compact-15-2008.jpg",
+          "credit": "Thomas doerfer",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_iQ.JPG"
+        }
       }
     },
     {
@@ -1315,6 +3355,38 @@
         "2009": "3代目。燃費をさらに詰め、屋根にソーラーパネルを付ける仕様なども話題になった。ハイブリッドの代名詞としての立場がこの頃に固まった。",
         "2015": "4代目はトヨタが新しく整えた車台を最初に採り入れた一台。走りや乗り味を鍛え直す一方、賛否の分かれる大胆な造形でも注目された。",
         "2023": "5代目でトヨタは燃費一辺倒だった性格を改め、見た目の魅力を前面に出した。低く構えた姿への評価は高く、実用車から憧れの持てる車へ立ち位置を動かした世代とされる。"
+      },
+      "images": {
+        "1997": {
+          "src": "vehicles/compact-04-1997.jpg",
+          "credit": "Ghostofakina",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Prius_NHW10_at_the_Toyota_Automobile_Museum.jpg"
+        },
+        "2003": {
+          "src": "vehicles/compact-04-2003.jpg",
+          "credit": "IFCAR",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-2009_Toyota_Prius_Touring_--_03-16-2012.JPG"
+        },
+        "2009": {
+          "src": "vehicles/compact-04-2009.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_ZVW30_1.8_HSD_White_Pearl_Crystal_Shine.jpg"
+        },
+        "2015": {
+          "src": "vehicles/compact-04-2015.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-2018_Toyota_Prius_S.jpg"
+        },
+        "2023": {
+          "src": "vehicles/compact-04-2023.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg"
+        }
       }
     },
     {
@@ -1330,6 +3402,26 @@
         "2012": "プリウスに外部充電の機能を足し、短い距離ならモーターだけで走れるようにした派生版。家庭のコンセントから充電できる電気自動車寄りの使い方を、ハイブリッドの延長で示そうとした一台だった。",
         "2017": "2代目。電池を積み増して電気だけで走れる距離を大きく伸ばし、屋根のソーラーパネルで充電を補う仕様も設けた。前を独立させた顔つきなど、標準のプリウスと見た目でも差をつけた。",
         "2023": "現行プリウスと同じ車台で刷新され、外部充電できる版として力の余裕と電気走行の距離をさらに高めた。標準のハイブリッドとの違いは駆動用電池と充電機能が中心になっている。"
+      },
+      "images": {
+        "2012": {
+          "src": "vehicles/compact-08-2012.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_PHV_1.JPG"
+        },
+        "2017": {
+          "src": "vehicles/compact-08-2017.jpg",
+          "credit": "DestinationFearFan",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Prius_Prime_Advanced.jpg"
+        },
+        "2023": {
+          "src": "vehicles/compact-08-2023.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_(XW60)_Plug-in_Hybrid_IMG_9905.jpg"
+        }
       }
     },
     {
@@ -1342,6 +3434,20 @@
       "overviews": {
         "2011": "プリウスより小さい車体に専用のハイブリッドを積み、手の届く価格で低燃費を実現したコンパクト。街中での燃費のよさが評判となり、長く販売台数の上位に並ぶ売れ筋になった。",
         "2021": "2代目。新しい構造の電池を採り入れて力の出方と燃費を高め、低速では電気だけで走る使い方も広げた。堅実な実用ハイブリッドとしての立場を保っている。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/compact-13-2011.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Aqua_101_(cropped).JPG"
+        },
+        "2021": {
+          "src": "vehicles/compact-13-2021.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2nd_generation_Toyota_Aqua_Z.jpg"
+        }
       }
     },
     {
@@ -1354,6 +3460,20 @@
       "overviews": {
         "2012": "トヨタが軽自動車を自社の販売網で扱うため、ダイハツのミラ イースをそのまま受け取ってトヨタ名で売り始めた一台。中身はダイハツ製で、低燃費と買いやすさを前面に出したベーシックな軽セダンだった。トヨタにとって軽の乗用モデルを持つのはこれが実質の入り口だったと言われる。",
         "2017": "2代目。ベースのミラ イースが新しくなったのに合わせて切り替わった世代で、衝突を避けるための予防安全機能スマートアシストを備えるようになった。中身はダイハツ製という基本は変わらず、通勤や近所の足として手堅く使われている。"
+      },
+      "images": {
+        "2012": {
+          "src": "vehicles/kei-01-2012.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-2017_Toyota_Pixis_Epoch_Gf.jpg"
+        },
+        "2017": {
+          "src": "vehicles/kei-01-2017.jpg",
+          "credit": "DJ5F-XDTB",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Pixis_Epoch_L_4WD.jpg"
+        }
       }
     },
     {
@@ -1366,6 +3486,20 @@
       "overviews": {
         "2011": "ダイハツのハイゼットカーゴをトヨタ名で供給してもらう軽商用バン。荷室を広く取った箱型で、配送や職人の仕事車として使われる。中身はダイハツ製で、トヨタとしては商用の軽をそろえるための一台という位置づけだった。",
         "2021": "新しくなったハイゼットカーゴをベースにした世代。荷室の使い勝手を見直し、運転を支える安全装備も追加された。相変わらず中身はダイハツ製で、荷物を積んで働く現場向けという性格は前の代から引き継いでいる。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/pixis-van-2011.jpg",
+          "credit": "DY5W-sport",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Pixis_Van120803.jpg"
+        },
+        "2021": {
+          "src": "vehicles/pixis-van-2021.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_PIXIS_VAN_DELUXE_(3BD-S700M-ZBDF).jpg"
+        }
       }
     },
     {
@@ -1378,6 +3512,20 @@
       "overviews": {
         "2011": "ダイハツのハイゼットトラックを受け取ってトヨタ名で売る軽トラック。農作業や配達といった働く場面で使われる実用一辺倒の車で、中身はダイハツ製。トヨタが軽の商用ラインをそろえるために加えた一台だった。",
         "2014": "ベースのハイゼットトラックの改良に合わせて更新された世代。荷台まわりや装備が見直され、より使いやすくなったと言われる。中身はダイハツ製のままで、田畑や現場の道具として淡々と働く役回りは変わっていない。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/pixis-truck-2011.jpg",
+          "credit": "DY5W-sport",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota%E3%83%BBPixis-Truck_Standard_Part-time_4WD_S510U.jpg"
+        },
+        "2014": {
+          "src": "vehicles/kei-03-2014.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-2021_Toyota_Pixis_Truck_Standard.jpg"
+        }
       }
     },
     {
@@ -1385,9 +3533,18 @@
       "sub": "2011–2017",
       "category": "kei",
       "status": "discontinued",
+      "endYear": 2017,
       "generations": [2011],
       "overviews": {
         "2011": "ダイハツのムーヴ コンテをトヨタ名で供給してもらった背の高い軽ワゴン。四角い形で室内を広く取り、日常の買い物や送り迎えを想定した乗用の軽だった。中身はダイハツ製。のちにトヨタが軽の乗用モデルを整理する中で姿を消した。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/kei-04-2011.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Pixis_Space_Custom_X.jpg"
+        }
       }
     },
     {
@@ -1395,9 +3552,18 @@
       "sub": "2015–2022",
       "category": "kei",
       "status": "discontinued",
+      "endYear": 2022,
       "generations": [2015],
       "overviews": {
         "2015": "ダイハツのウェイクをトヨタ名で受け取った、天井をとくに高くした軽。車内で立ち上がれるほどの高さを売りにして、アウトドアの道具を積んだり遊びの拠点にしたりという使い方を想定していた。中身はダイハツ製で、背の高い軽が人気を集めた時期の一台だった。"
+      },
+      "images": {
+        "2015": {
+          "src": "vehicles/kei-05-2015.jpg",
+          "credit": "DJ5F-XDTB",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota%E3%83%BBPixis-Mega_X-TURBO.jpg"
+        }
       }
     },
     {
@@ -1405,9 +3571,18 @@
       "sub": "2016–2023",
       "category": "kei",
       "status": "discontinued",
+      "endYear": 2023,
       "generations": [2016],
       "overviews": {
         "2016": "ダイハツのキャストをトヨタ名で売った軽で、SUV風のジョイCとすっきりした外観のジョイFなど、見た目で選べる何種類かをそろえていた。中身はダイハツ製。おしゃれさを前に出した軽が増えた流れに合わせた一台だったが、比較的短い期間で終わった。"
+      },
+      "images": {
+        "2016": {
+          "src": "vehicles/kei-06-2016.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_PIXIS_JOY_F_G_Turbo%22SA_II%22_(DBA-LA250A-GBVZ)_front.jpg"
+        }
       }
     },
     {
@@ -1423,6 +3598,38 @@
         "1982": "3代目。運転席の居住性や乗り心地を高め、より扱いやすいワンボックスへと磨いた。商用のバンやコミューターに加え、家族で乗るワゴンとしても選ばれるようになっていった代。",
         "1989": "4代目。ロングボディやスーパーロングなど車体のバリエーションを増やし、送迎から荷物運びまで幅広い現場をひとつの車種で受け止められるようにした。海外でも商用の定番として広まり、丈夫で直しやすいという評価が根づいた頃でもある。",
         "2004": "いまも作り続けられている代で、商用バンとコミューターに絞った構成が特徴。世界中で人や荷物を運ぶ道具として使われ、耐久性の高さゆえに盗難が多いという話が出るほど中古市場でも人気が高い。長寿ゆえに部品や改造の受け皿が厚いのも強みとされる。"
+      },
+      "images": {
+        "1967": {
+          "src": "vehicles/commercial-12-1967.jpg",
+          "credit": "Ypsilon from Finland",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hiace_H10_front_view.jpg"
+        },
+        "1977": {
+          "src": "vehicles/commercial-12-1977.jpg",
+          "credit": "User:Two hundred percent .",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hiace_(second_generation,_first_facelift)_(pickup)_(front),_Serdang.jpg"
+        },
+        "1982": {
+          "src": "vehicles/commercial-12-1982.jpg",
+          "credit": "User:Two hundred percent .",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hiace_(third_generation)_(front),_Serdang.jpg"
+        },
+        "1989": {
+          "src": "vehicles/commercial-12-1989.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_HIACE_(H100)_HONG_KONG.jpg"
+        },
+        "2004": {
+          "src": "vehicles/commercial-12-2004.jpg",
+          "credit": "天然ガス",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hiace_H200_501.JPG"
+        }
       }
     },
     {
@@ -1430,12 +3637,27 @@
       "sub": "派生 / ハイエース",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2020,
       "derivativeOf": "ハイエース",
       "branchYear": 1999,
       "generations": [1999, 2004],
       "overviews": {
         "1999": "ネッツ店向けに用意されたハイエースの姉妹車で、荷室を重んじたバンが中心。中身はハイエースとほぼ同じで、扱う販売店を分けるために名前を変えたものだったと言われる。",
         "2004": "2代目にあたる代。土台のハイエースが新型になったのに合わせて一新された。中身はハイエースと共通のまま、ネッツ店の商用バンとして長く売られ続けたとされる。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/regiusace-1999.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Regiusace_001.JPG"
+        },
+        "2004": {
+          "src": "vehicles/regiusace-2004.jpg",
+          "credit": "Iwao from Tokyo, Japan",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Regiusace_Super_GL,_2015_(8380233775).jpg"
+        }
       }
     },
     {
@@ -1453,6 +3675,50 @@
         "1988": "5代目。乗り心地と快適さを上げ、乗用車のような装備も厚くした代。北米では別の車種へ分かれる動きもあり、地域ごとに性格を変えながら売られた。",
         "1997": "6代目。国内では税制や趣味用途の移り変わりでピックアップの需要が細り、この代を最後に日本ではいったん姿を消した。海外では引き続き主力として作り続けられたとされる。",
         "2017": "現行として日本へ呼び戻された代。海外で売っていた世代を国内向けに整え、久しぶりに日本のカタログへ戻った。アウトドア人気の高まりを受け、趣味の車としても迎えられたという。"
+      },
+      "images": {
+        "1968": {
+          "src": "vehicles/hilux-1968.jpg",
+          "credit": "先従隗始",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_RN10-D_Hilux_Long_Body_Deluxe_(No.005)_(24042109512).jpg"
+        },
+        "1972": {
+          "src": "vehicles/hilux-1972.jpg",
+          "credit": "Jeremy from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_RN20_(15959791349).jpg"
+        },
+        "1978": {
+          "src": "vehicles/hilux-1978.jpg",
+          "credit": "Riley from Christchurch, New Zealand",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Hilux_(7554932158).jpg"
+        },
+        "1983": {
+          "src": "vehicles/hilux-1983.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_HiLux_(YN55R)_2-door_utility_(2015-06-15)_01.jpg"
+        },
+        "1988": {
+          "src": "vehicles/hilux-1988.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990-1997_Toyota_Hilux_(LN106R)_DX_4-door_utility_(2007-09-28).jpg"
+        },
+        "1997": {
+          "src": "vehicles/hilux-1997.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999_Toyota_HiLux_(RZN169R)_2-door_cab_chassis_(2015-07-24).jpg"
+        },
+        "2017": {
+          "src": "vehicles/hilux-2017.jpg",
+          "credit": "Turbo-myu-z",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_hilux_2017_japan.jpg"
+        }
       }
     },
     {
@@ -1471,6 +3737,44 @@
         "1995": "6代目。安全や排ガスへの求めが高まるなかで基本設計を作り直した代。トヨタと日野で中型トラックを共通化する話が進み、この後の兄弟車化への下地になったと言われる。",
         "1999": "7代目。日野の同クラス車と車台を共通にし、日野デュトロと中身を分け合う兄弟車になった代。開発や生産を寄せることで、商用トラックの負担を軽くするねらいがあったらしい。",
         "2011": "現行の代。日野が開発するデュトロと車台を共通にした兄弟車で、トヨタはダイナの名のまま売り続けている。ハイブリッド仕様も加わり、都市部の配送を意識した設定がそろえられた。"
+      },
+      "images": {
+        "1969": {
+          "src": "vehicles/dyna-1969.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U10_001.JPG"
+        },
+        "1977": {
+          "src": "vehicles/dyna-1977.jpg",
+          "credit": "Jeremy from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1981_Toyota_Dyna_(BU20R)_truck_(21917034594).jpg"
+        },
+        "1985": {
+          "src": "vehicles/dyna-1985.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_U60_011.JPG"
+        },
+        "1995": {
+          "src": "vehicles/dyna-1995.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6th_generation_Toyota_Dyna.jpg"
+        },
+        "1999": {
+          "src": "vehicles/dyna-1999.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:7th_generation_Toyota_DYNA_route_van_front.JPG"
+        },
+        "2011": {
+          "src": "vehicles/dyna-2011.jpg",
+          "credit": "Joost J. Bakker from IJmuiden",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Dyna_crew_cab.jpg"
+        }
       }
     },
     {
@@ -1478,6 +3782,7 @@
       "sub": "1954–2020",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2020,
       "generations": [1954, 1964, 1971, 1979, 1985, 1995, 1999, 2011],
       "overviews": {
         "1954": "三輪トラックがまだ幅を利かせていた頃、トヨタが四輪の小型トラックとして送り出した一台。当初はトヨペットライトトラックSKBという名前で、後に一般公募で「トヨエース」と改められたという。安く扱いやすいと評判で、商店や農家が仕事の足として買い、日本の小型商用車の裾野を広げたと言われている。",
@@ -1488,6 +3793,56 @@
         "1995": "6代目。キャブの安全性や快適さを高め、ディーゼルの排出ガス対策も進めた世代。商用トラックとしての基礎体力を上げつつ、運転する人の負担を減らす方向で改良を重ねている。",
         "1999": "7代目。この頃からトヨエースは日野のデュトロと車台を共通にする関係に整理され、生産や開発を一本化する流れに入ったと言われる。トヨタ販売網向けの小型トラックという役回りは変わらず、堅実な働き手として売られ続けた。",
         "2011": "最終となった8代目で、中身は日野デュトロと共通のトラック。ハイブリッド車も設定され、都市配送での環境性能が意識された。後にトヨタが商用トラックのブランドをダイナへ集約したことで、トヨエースの名は役目を終えている。"
+      },
+      "images": {
+        "1954": {
+          "src": "vehicles/commercial-11-1954.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1956_Toyota_Toyoace_01.jpg"
+        },
+        "1964": {
+          "src": "vehicles/toyoace-1964.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyopet_Toyoace_001.JPG"
+        },
+        "1971": {
+          "src": "vehicles/commercial-11-1971.jpg",
+          "credit": "Kzaral , cropped and altered by uploader Mr.choppers",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_or_71_Toyota_Toyoace.jpg"
+        },
+        "1979": {
+          "src": "vehicles/toyoace-1979.jpg",
+          "credit": "NZ Car Freak",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_ToyoAce_(fourth_generation).jpg"
+        },
+        "1985": {
+          "src": "vehicles/toyoace-1985.jpg",
+          "credit": "うなしん",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Toyoace_5th_1991~1995.jpg"
+        },
+        "1995": {
+          "src": "vehicles/toyoace-1995.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Toyoace_003.JPG"
+        },
+        "1999": {
+          "src": "vehicles/toyoace-1999.jpg",
+          "credit": "Ypy31",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyoace.jpg"
+        },
+        "2011": {
+          "src": "vehicles/toyoace-2011.jpg",
+          "credit": "Ypy31",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Toyoace_U600_Dry_Van.jpg"
+        }
       }
     },
     {
@@ -1502,6 +3857,32 @@
         "1982": "2代目。居住性と乗用向けの装備を厚くし、行楽で使うワゴンの需要にも応えた代。兄弟車のライトエースと車台を分け合い、販売店ごとに名前を変えて並んだ。",
         "1996": "3代目。運転席をエンジンの前に戻す設計へ改め、安全性や乗り心地を今風にした代。乗用ワゴンの役目は、やがてノアやヴォクシーへ譲っていくことになったと言われる。",
         "2008": "現行の代。トヨタ独自開発をやめ、ダイハツが作る車を受け取って商用へ振り切った代。小さな商店や配送の道具として割り切られ、装備を絞った実用本位の車になっている。"
+      },
+      "images": {
+        "1976": {
+          "src": "vehicles/townace-1976.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Town_Ace_Wagon_001.JPG"
+        },
+        "1982": {
+          "src": "vehicles/townace-1982.jpg",
+          "credit": "DestinationFearFan",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Toyota_TownAce_front.jpg"
+        },
+        "1996": {
+          "src": "vehicles/townace-1996.jpg",
+          "credit": "OSX",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997-1999_Toyota_TownAce_(KR42R)_van_01.jpg"
+        },
+        "2008": {
+          "src": "vehicles/townace-2008.jpg",
+          "credit": "Ypy31",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TownaceS402.jpg"
+        }
       }
     },
     {
@@ -1517,6 +3898,38 @@
         "1985": "3代目。箱型のワゴンとして人気が高く、広い車内を生かしてキャンプや車中泊の道具としても親しまれた。タウンエースと作り分けられ、レジャーブームの追い風もあって街でよく見かける一台だった。",
         "1996": "4代目。安全性や快適さを高め、乗用ミニバンとしての性格を強めた。もっとも、この後トヨタの乗用ワンボックスはノアやヴォクシーへ発展していくため、乗用主体のライトエースとしてはひとつの区切りとなった代でもある。",
         "2008": "現行は商用のバンとトラックに絞られ、中身はダイハツのグランマックスを受けたOEM車。自社開発から供給を受ける形へ切り替わり、業務用の実用車という役割に徹している。かつての乗用ワゴンの面影はここには残っていない。"
+      },
+      "images": {
+        "1970": {
+          "src": "vehicles/liteace-1970.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Liteace_Wagon_001.JPG"
+        },
+        "1979": {
+          "src": "vehicles/commercial-13-1979.jpg",
+          "credit": "Rutger van der Maar",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_LiteAce_1.3.jpg"
+        },
+        "1985": {
+          "src": "vehicles/commercial-13-1985.jpg",
+          "credit": "RL GNZLZ from Chile",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Liteace_Cargo_1988_(49735687943).jpg"
+        },
+        "1996": {
+          "src": "vehicles/commercial-13-1996.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Toyota_LiteAce_1.5L,_front_right.jpg"
+        },
+        "2008": {
+          "src": "vehicles/commercial-13-2008.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_LiteAce_FX_2022_20221019.jpg"
+        }
       }
     },
     {
@@ -1528,6 +3941,14 @@
       "generations": [2002],
       "overviews": {
         "2002": "営業や配送に使う小型ライトバンとして開発され、荷物の積みやすさと社内で書き物ができる助手席まわりの使い勝手を突き詰めた実用車。派手さは一切なく、外回りの相棒として全国の商用現場に浸透した。姉妹車のサクシードと二本立てで売られていたが、後にプロボックスへ一本化された。"
+      },
+      "images": {
+        "2002": {
+          "src": "vehicles/commercial-16-2002.jpg",
+          "credit": "TTTNIS",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Probox_Van_DX.jpg"
+        }
       }
     },
     {
@@ -1535,11 +3956,20 @@
       "sub": "派生 / プロボックス",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2020,
       "derivativeOf": "プロボックス",
       "branchYear": 2002,
       "generations": [2002],
       "overviews": {
         "2002": "プロボックスの姉妹として同時に売り出された小型商用車で、こちらは少し上級の装いや長めの荷室など、やや幅広い使い方を想定していた。中身の多くはプロボックスと共通で、販売網や客層で作り分けられていた。後にプロボックスへ統合される形でその名は整理された。"
+      },
+      "images": {
+        "2002": {
+          "src": "vehicles/commercial-17-2002.jpg",
+          "credit": "Mytho88",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2002_Toyota_Succeed_01.jpg"
+        }
       }
     },
     {
@@ -1554,6 +3984,32 @@
         "1982": "2代目。車内の居住性や視界を改め、乗る人にも運転する人にも配慮した。送迎バスとしての基本を固め、幼稚園バスや観光の足として日本各地に広まっていった世代とされる。",
         "1993": "3代目。二十年以上にわたって作り続けられた長寿の代で、安全装備や排出ガス対策を折々に加えながら現役を保った。海外の送迎需要にも応え、丈夫で直しやすいマイクロバスとして各国で使われたと言われる。",
         "2017": "四半世紀ぶりに全面刷新された現行世代。安全装備を今の水準に引き上げ、運転や乗降のしやすさを見直した。送迎という役割は変わらないが、車体の骨格から作り直された点で久々の大きな節目となった。"
+      },
+      "images": {
+        "1969": {
+          "src": "vehicles/coaster-1969.jpg",
+          "credit": "Shijimi",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%88%9D%E4%BB%A3%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC.jpg"
+        },
+        "1982": {
+          "src": "vehicles/coaster-1982.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COASTER_(B20)_front.JPG"
+        },
+        "1993": {
+          "src": "vehicles/commercial-14-1993.jpg",
+          "credit": "Bernhard Wintersperger",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Toyota_Coaster_Bus_in_Beijing_2013.jpg"
+        },
+        "2017": {
+          "src": "vehicles/commercial-14-2017.jpg",
+          "credit": "Patiparn.Nice2002bkk",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Coaster_in_Yala_(Specific_Bus).jpg"
+        }
       }
     },
     {
@@ -1565,6 +4021,14 @@
       "generations": [2017],
       "overviews": {
         "2017": "タクシー専用に開発された代。LPガスとハイブリッドを組み合わせ、車いすでも乗り込める広い後席の乗降口を備えた。海外の街で見かける専用タクシーを思わせる姿で、日本の流しの新しい顔になることを狙ったという。"
+      },
+      "images": {
+        "2017": {
+          "src": "vehicles/japantaxi-2017.jpg",
+          "credit": "Vlchang",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYOTA_JPNTAXI_NIHONKOTSU_TAXI_003.jpg"
+        }
       }
     },
     {
@@ -1572,9 +4036,18 @@
       "sub": "1995–2018",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2018,
       "generations": [1995],
       "overviews": {
         "1995": "タクシーと教習車という業務用途に的を絞って作られたセダン。運転席の視界や耐久性、乗り降りのしやすさなど、一日中働く現場で求められる要素を優先している。クラウンコンフォートとして上級版も用意され、長らく日本のタクシーの定番として街を走った。"
+      },
+      "images": {
+        "1995": {
+          "src": "vehicles/commercial-18-1995.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_COMFORT_(XS10)_used_as_a_taxi_of_Kyowa_Taxi.jpg"
+        }
       }
     },
     {
@@ -1582,11 +4055,20 @@
       "sub": "派生 / コンフォート",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2017,
       "derivativeOf": "コンフォート",
       "branchYear": 1995,
       "generations": [1995],
       "overviews": {
         "1995": "タクシーや教習車に向けたコンフォートの上級版で、後席の広さや装備を厚くした代。個人タクシーなどで長く重宝され、クラウンの名を冠した実用車として街を走った。"
+      },
+      "images": {
+        "1995": {
+          "src": "vehicles/crown-comfort-1995.jpg",
+          "credit": "Toyotaboy95-Specialist in Wikipedia (talk)",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Comfort_2.0.JPG"
+        }
       }
     },
     {
@@ -1602,6 +4084,26 @@
         "1992": "ハイエースを土台にした高規格救急車の初代。救命士が車内で処置できる広さと装備を備え、消防や病院へ納められた。一般には売られず、救急の現場に向けて仕立てられた特装車。",
         "2006": "2代目。土台のハイエースが新しくなったのに合わせて作り直され、車内をより広く使えるようにした代。医療機器の進歩に合わせ、電源や収納も見直されたという。",
         "2017": "現行の代。ベース車の改良に合わせて安全装備を厚くし、救急隊員の負担を減らす工夫を重ねた代。感染対策や増える機材にも対応できるよう、車内の設えが更新されている。"
+      },
+      "images": {
+        "1992": {
+          "src": "vehicles/himedic-1992.jpg",
+          "credit": "Kuronekohannzou",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Red_Cross_Kitami_Hospital_Toyota_HiMedic_ambulance.jpg"
+        },
+        "2006": {
+          "src": "vehicles/himedic-2006.jpg",
+          "credit": "PRiMENON",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_TOYOTA_HIMEDIC_2nd_ambulance.jpg"
+        },
+        "2017": {
+          "src": "vehicles/himedic-2017.jpg",
+          "credit": "PRiMENON",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_TOYOTA_HIMEDIC_3rd_ambulance.jpg"
+        }
       }
     },
     {
@@ -1615,6 +4117,14 @@
       "generations": [1999],
       "overviews": {
         "1999": "ダイナから派生した架装向けのトラックで、キャンピングカーの土台として広く使われることで知られる。荷台に居室を載せることを前提に、車体の強度や積める重さに配慮してある。完成車というより、架装業者が仕立てるための素材としての性格が強い一台。"
+      },
+      "images": {
+        "1999": {
+          "src": "vehicles/commercial-19-1999.jpg",
+          "credit": "Comyu",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Camroad_TRY230_Vantech_Corde_Leaves_at_JCCS_2020.jpg"
+        }
       }
     },
     {
@@ -1622,9 +4132,18 @@
       "sub": "1989–1995",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 1995,
       "generations": [1989],
       "overviews": {
         "1989": "立ったまま荷物を出し入れできるウォークスルー型の小型商用車。宅配や配達の増加を見込んで作られ、こまめに停まっては届ける仕事に向けた一台だったという。"
+      },
+      "images": {
+        "1989": {
+          "src": "vehicles/deliboy-1989.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Deliboy_001.JPG"
+        }
       }
     },
     {
@@ -1632,10 +4151,25 @@
       "sub": "1982–2016",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 2016,
       "generations": [1982, 1995],
       "overviews": {
         "1982": "宅配便が急速に伸びた時代に、集配の現場向けに作られたウォークスルーバン。立ったまま運転席と荷室を行き来でき、右側にも大きな引き戸を備えるなど、こまめに止まって荷物を出し入れする作業に合わせてある。ヤマト運輸などが数多く採用したことで知られる。",
         "1995": "2代目。立ったまま乗り降りできるウォークスルーの利点はそのままに、車体や動力を今の規制に合わせて更新した。宅配や集配という限られた用途に特化した働く車で、街を走る姿は見慣れた光景だったが、2010年代半ばに役目を終えている。"
+      },
+      "images": {
+        "1982": {
+          "src": "vehicles/commercial-15-1982.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Quick_Delivery_100_001.JPG"
+        },
+        "1995": {
+          "src": "vehicles/commercial-15-1995.jpg",
+          "credit": "Tennen-Gas",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Quick_Delivery_200_004.JPG"
+        }
       }
     },
     {
@@ -1643,10 +4177,25 @@
       "sub": "1960–1989",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 1989,
       "generations": [1960, 1979],
       "overviews": {
         "1960": "トヨペット店で扱われた一トン積みクラスの小型トラック。ハイラックスより一回り大きく、より重い荷を運ぶ働き手として、農業や商店で使われたという。",
         "1979": "2代目にあたる代。基本の性格は変えずに改良を重ねたが、ハイラックスなど下のクラスが力をつけて役目が重なり、やがて姿を消していった。"
+      },
+      "images": {
+        "1960": {
+          "src": "vehicles/stout-1960.jpg",
+          "credit": "TTTNIS",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1960-style_Toyopet_Stout_1900.jpg"
+        },
+        "1979": {
+          "src": "vehicles/stout-1979.jpg",
+          "credit": "Qwerty242",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Stout_1981.jpg"
+        }
       }
     },
     {
@@ -1654,9 +4203,18 @@
       "sub": "1967–1975",
       "category": "commercial",
       "status": "discontinued",
+      "endYear": 1975,
       "generations": [1967],
       "overviews": {
         "1967": "大衆車パブリカの機構を使った小型の商用車で、バンやトラック、コーチが用意された。手頃な大きさと安さを売りに小口の配送などを狙ったが、販売は伸び悩んだと言われ、比較的短い期間で姿を消した。トヨタの小型商用のラインナップを埋めた地味な一台。"
+      },
+      "images": {
+        "1967": {
+          "src": "vehicles/commercial-20-1967.jpg",
+          "credit": "Kzaral , cropped and altered by uploader Mr.choppers",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1968_Toyota_MiniAce_truck_(UP100).jpg"
+        }
       }
     },
     {
@@ -1668,6 +4226,14 @@
       "generations": [2018],
       "overviews": {
         "2018": "トヨタが量産した燃料電池の路線バス。水素で発電して走り、走っている間は二酸化炭素を出さない。都市の公共交通を電動へ移す先触れとして、東京を中心に導入が進められたとされる。"
+      },
+      "images": {
+        "2018": {
+          "src": "vehicles/sora-2018.jpg",
+          "credit": "Comyu",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobus_S-C105_Toyota_SORA_Fuel_Cell_Bus.jpg"
+        }
       }
     },
     {
@@ -1680,6 +4246,20 @@
       "overviews": {
         "2006": "日本ではセルシオとして売られていた高級セダンを、レクサスのLSとして引き継いだ最初の代。トヨタ店のセルシオを畳んでレクサス店へ移した節目でもある。8速の自動変速機や、自動で駐車を手伝う機能など、当時としては新しい装備を数多く積んで最上級車らしさを狙った。",
         "2017": "クーペのような低い姿へ大きく振った5代目。LCと共通の骨格を使い、それまでの四角い威厳とは違う見せ方を選んだ。動力はV6のツインターボと、多段化したハイブリッドを用意した。堂々とした偉さより、流れるような造形で存在感を出そうとした世代と言える。"
+      },
+      "images": {
+        "2006": {
+          "src": "vehicles/lexus-ls-2006.jpg",
+          "credit": "Damian B Oh",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LS_460_XF40_black_(2).jpg"
+        },
+        "2017": {
+          "src": "vehicles/lexus-ls-2017.jpg",
+          "credit": "Tokumeigakarinoaoshima",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LS_500_F_SPORT_(3BA-VXFA50-AEUQT(F))_front.jpg"
+        }
       }
     },
     {
@@ -1687,10 +4267,25 @@
       "sub": "2005–2020",
       "category": "lexus",
       "status": "discontinued",
+      "endYear": 2020,
       "generations": [2005, 2012],
       "overviews": {
         "2005": "日本ではアリストの名で売られていたスポーツセダンを、レクサスのGSとして仕切り直した代。走りのよさを前面に出した中型セダンで、後にはハイブリッドのGS450hも加わった。RXやLSと並べて、レクサスの車種を一気に揃えようとした立ち上げ期の一台にあたる。",
         "2012": "スピンドルグリルを本格的に採り入れて顔つきを一新した4代目。走りに振った性格はそのままに、内装や乗り味の質を上げてきた。後には高性能版のGS Fも登場したが、セダンの需要が細っていく中でこの代を最後にGSの歴史は閉じられた。"
+      },
+      "images": {
+        "2005": {
+          "src": "vehicles/lexus-gs-2005.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_GS_(S190)_China_(9).jpg"
+        },
+        "2012": {
+          "src": "vehicles/lexus-gs-2012.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_GS_350_F_SPORT_(L10)_China.jpg"
+        }
       }
     },
     {
@@ -1703,6 +4298,20 @@
       "overviews": {
         "2005": "日本ではアルテッツァとして売られていた小型スポーツセダンを、レクサスのISとして引き継いだ最初の代。若い層に向けた運転して楽しい車という位置づけで、後にはV8を積んだIS Fも派生した。レクサスの入り口に近い価格帯を受け持つ役割を担った。",
         "2013": "骨格を鍛え直して走りの素性を高めた3代目。以後は大きな作り替えをせず、内外装の手直しを重ねながら長く売り続けられている。セダンが減っていく時代に、運転好きのために踏みとどまって残されてきた車と言える。"
+      },
+      "images": {
+        "2005": {
+          "src": "vehicles/lexus-is-2005.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_IS_250_(XE20)_China.jpg"
+        },
+        "2013": {
+          "src": "vehicles/lexus-is-2013.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_IS_350_GSE31_FL2_F_Sport_White_Nova_Glass_Flake.jpg"
+        }
       }
     },
     {
@@ -1714,6 +4323,14 @@
       "generations": [2018],
       "overviews": {
         "2018": "海外では長く売られてきた前輪駆動の高級セダンを、日本で初めてESとして導入した代。役割の重なっていたHSやGSに代わって、扱いやすい大きさの上級セダンを受け持つことになった。走りより静かさと乗り心地に軸足を置いた性格の車と言える。"
+      },
+      "images": {
+        "2018": {
+          "src": "vehicles/lexus-es-2018.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_ES_300h(XZ10)_China.jpg"
+        }
       }
     },
     {
@@ -1721,9 +4338,18 @@
       "sub": "2009–2018",
       "category": "lexus",
       "status": "discontinued",
+      "endYear": 2018,
       "generations": [2009],
       "overviews": {
         "2009": "ハイブリッド専用に仕立てたレクサスのセダンとして登場した一代限りの車。プリウスと近い技術を使いながら、静かさと燃費のよさを高級車の形に載せることをねらった。環境性能を看板にした車だったが、後にESなどへ役割が移り姿を消した。"
+      },
+      "images": {
+        "2009": {
+          "src": "vehicles/lexus-hs-2009.jpg",
+          "credit": "Mariordo Mario Roberto Duran Ortiz",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Lexus_HS_250h_Hybrid_WAS_2010_9017.JPG"
+        }
       }
     },
     {
@@ -1731,9 +4357,18 @@
       "sub": "2011–2021",
       "category": "lexus",
       "status": "discontinued",
+      "endYear": 2021,
       "generations": [2011],
       "overviews": {
         "2011": "レクサスの入門にあたる小さなハイブリッドのハッチバックとして売り出した車。プリウス系の仕組みを使いつつ、走りと内装をレクサスらしく仕立て直した。若い世代や街乗り中心の人に向けた一台で、10年ほど売られた後に一代で終わった。"
+      },
+      "images": {
+        "2011": {
+          "src": "vehicles/lexus-ct-2011.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_CT_200h_Filderstadt_1Y7A4909.jpg"
+        }
       }
     },
     {
@@ -1745,6 +4380,14 @@
       "generations": [2014],
       "overviews": {
         "2014": "ISの機構を土台に、2ドアクーペとして仕立てた車。実用のセダンとは別に、見た目と走りを楽しむための一台という位置づけで作られた。派手さのある造形と低く構えた姿で、レクサスのラインナップに華を添える役割を担っている。"
+      },
+      "images": {
+        "2014": {
+          "src": "vehicles/lexus-rc-2014.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_RC_350_P4250853.jpg"
+        }
       }
     },
     {
@@ -1758,6 +4401,14 @@
       "generations": [2014],
       "overviews": {
         "2014": "RCに大排気量のV8を積んで走りを突き詰めた高性能版。ふだん使いのクーペを、サーキットでも通用する速さへ引き上げた派生車で、専用の内外装や空力の造形で見た目からも違いを分かるようにしている。レクサスの走りの看板を担う一台と言える。"
+      },
+      "images": {
+        "2014": {
+          "src": "vehicles/lexus-rcf-2014.jpg",
+          "credit": "Calreyn88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Lexus_RC_F_Auto.jpg"
+        }
       }
     },
     {
@@ -1769,6 +4420,14 @@
       "generations": [2017],
       "overviews": {
         "2017": "見せるための旗艦クーペとして送り出した車。ショーに出した概念車の姿をほぼそのまま市販へ持ち込んだと言われ、大きく開いた口元と流れるような車体が目を引く。LSと共通の骨格を使い、優雅な長距離クルーザーという性格でまとめられている。"
+      },
+      "images": {
+        "2017": {
+          "src": "vehicles/lexus-lc-2017.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Lexus_LC_500_in_Radiant_Red_Contrast_Layering,_front_right.jpg"
+        }
       }
     },
     {
@@ -1776,9 +4435,18 @@
       "sub": "2005–2010",
       "category": "lexus",
       "status": "discontinued",
+      "endYear": 2010,
       "generations": [2005],
       "overviews": {
         "2005": "屋根が金属のまま畳めるオープンカーで、もとはソアラの名で売られていた車をレクサスのSCとして引き継いだ代。ボタンひとつで屋根を開閉できる仕組みが売りで、優雅に流す大人のオープンカーという性格を持っていた。数年売られた後に姿を消した。"
+      },
+      "images": {
+        "2005": {
+          "src": "vehicles/lexus-sc-2005.jpg",
+          "credit": "IFCAR",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_SC_430.jpg"
+        }
       }
     },
     {
@@ -1790,6 +4458,14 @@
       "generations": [2018],
       "overviews": {
         "2018": "レクサスで一番小さい部類のクロスオーバーとして立ち上げた車。車高を上げすぎず、街で扱いやすい大きさに収めているのが特徴で、レクサスに初めて触れる層の入り口をねらった。後には電気自動車のUX300eも加えられている。"
+      },
+      "images": {
+        "2018": {
+          "src": "vehicles/lexus-ux-2018.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_UX_250h_Genf_2018.jpg"
+        }
       }
     },
     {
@@ -1802,6 +4478,20 @@
       "overviews": {
         "2014": "RXの下に置く一回り小さいSUVとして立ち上げた初代。レクサスで初めてターボエンジンのNX200tを積んだ車でもあり、ハイブリッドのNX300hと合わせて街で使いやすい大きさをねらった。若い購入層をレクサスに呼び込む入り口の役目を負った。",
         "2021": "中身をほぼ一から作り直した2代目。レクサスとして初めて外部充電できるプラグインハイブリッドのNX450h＋を設定した。手綱を意味する新しい考え方で運転席まわりをまとめ、ドアを電気仕掛けで開ける機構なども採り入れている。"
+      },
+      "images": {
+        "2014": {
+          "src": "vehicles/lexus-nx-2014.jpg",
+          "credit": "Damian B Oh",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_NX_200t_F_Sport_AGZ10_Black_(10).jpg"
+        },
+        "2021": {
+          "src": "vehicles/lexus-nx-2021.jpg",
+          "credit": "Alexander Migl",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_(AAZH20,AAZH25)_IMG_6346.jpg"
+        }
       }
     },
     {
@@ -1815,6 +4505,26 @@
         "2009": "レクサスが日本で店を開いてから初めてRXの名で売った3代目。それまで日本では初代と2代目をハリアーとして扱っていたので、同じ系統がレクサス車として並んだ格好になる。高級な乗用車の乗り味とSUVの背の高さを両立させた車で、ハイブリッドのRX450hも用意された。",
         "2015": "縦に大きく開いたスピンドルグリルと、後ろのピラーを黒く塗って屋根が浮いて見せる造形で押し出しを強めた4代目。デザインの好き嫌いは分かれたが、レクサスらしさを見た目ですぐ分かるようにした一台と言われる。ターボエンジンのRX200tも加わり、選び方が広がった。",
         "2022": "土台を新しいプラットフォームに替えた5代目。外から充電できるRX450h＋と、走りに振ったハイブリッドのRX500hを揃え、動力の選択肢を性格ごとに分けた。長く続いてきたレクサスの主力SUVを、電動化の流れに合わせて作り直した世代にあたる。"
+      },
+      "images": {
+        "2009": {
+          "src": "vehicles/lexus-rx-2009.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_RX_450h_(AL10)_China.jpg"
+        },
+        "2015": {
+          "src": "vehicles/lexus-rx-2015.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_RX_450h_(AL20)_China.jpg"
+        },
+        "2022": {
+          "src": "vehicles/lexus-rx-2022.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_RX_500h_F_Sport_Performance_(TALH17)_1X7A7073.jpg"
+        }
       }
     },
     {
@@ -1827,6 +4537,20 @@
       "overviews": {
         "2015": "ランドクルーザーを土台にした最上級SUVを、日本でもLXとして売り始めた代。悪路を走り切る本格的な四輪駆動の実力に、レクサスらしい内装の仕立てを重ねた車で、砂漠の多い中東などで特に好まれてきたと言われる。",
         "2022": "新型ランドクルーザーと同じ新しい骨格へ替えた世代。重いV8をやめてV6のツインターボに切り替え、車体を軽くしつつ力を確保した。悪路の踏破力と高級車の快適さを両立させるという役どころは、この代でも変わっていない。"
+      },
+      "images": {
+        "2015": {
+          "src": "vehicles/lexus-lx-2015.jpg",
+          "credit": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LX_570_URJ201_FL2_Sport_Starlight_Black_Glass_Flake_01.jpg"
+        },
+        "2022": {
+          "src": "vehicles/lexus-lx-2022.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_LX_600_(J310)_China.jpg"
+        }
       }
     },
     {
@@ -1838,6 +4562,14 @@
       "generations": [2023],
       "overviews": {
         "2023": "レクサスとして初めて、電気自動車専用に設計して売り出した車。トヨタのbZ4Xと兄弟にあたる骨格を使いつつ、内外装や走りの仕立てをレクサスらしく整えた。ハンドルと前輪を機械でつながず電気信号で操る方式なども話題になった、電動化の先頭を担う一台。"
+      },
+      "images": {
+        "2023": {
+          "src": "vehicles/lexus-rz-2023.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_RZ_450e_(XEBM15)_1X7A0836.jpg"
+        }
       }
     },
     {
@@ -1849,6 +4581,14 @@
       "generations": [2023],
       "overviews": {
         "2023": "アルファードを土台にした、後席を主役にする高級ミニバン。先に中国やアジアで売られていた車を、この代から日本にも導入した。運転して楽しむより、後ろに座る人をもてなすための車で、送迎や商談の移動に使われることを見込んで作られている。"
+      },
+      "images": {
+        "2023": {
+          "src": "vehicles/lexus-lm-2023.jpg",
+          "credit": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEXUS_LM_500h_(AW10)_China.jpg"
+        }
       }
     },
     {
@@ -1860,6 +4600,14 @@
       "generations": [2023],
       "overviews": {
         "2023": "レクサスで最も小さい入門車として送り出したクロスオーバー。ヤリスクロスと同じ小型の骨格を使いながら、内外装をレクサスらしく仕立て直している。大きさで格を示すのをやめ、小さくても上質という新しい売り方を試した一台と言える。"
+      },
+      "images": {
+        "2023": {
+          "src": "vehicles/lexus-lbx-2023.jpg",
+          "credit": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LBX_Auto_Zuerich_2023_1X7A1221.jpg"
+        }
       }
     },
     {
@@ -1867,9 +4615,18 @@
       "sub": "2010–2012",
       "category": "lexus",
       "status": "discontinued",
+      "endYear": 2012,
       "generations": [2010],
       "overviews": {
         "2010": "レクサスが技術の粋を集めて作った限定のスーパーカー。専用に開発したV10エンジンや炭素繊維の車体を使い、世界で数百台だけ手作りに近い形で仕立てられた。採算より会社の実力を示すことをねらった車で、いまも特別な一台として語られている。"
+      },
+      "images": {
+        "2010": {
+          "src": "vehicles/lexus-lfa-2010.jpg",
+          "credit": "MrWalkr",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Lexus_LFA_White.jpg"
+        }
       }
     }
   ]

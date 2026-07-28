@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { css } from "../lib/css";
 import type { LineageGroup, LineageView, TreeNode } from "../lineage/lineageModel";
 import { CarSilhouette } from "./CarSilhouette";
@@ -43,6 +43,14 @@ function CategoryGroup({
   selectedKey?: string | null;
   onSelect?: (node: TreeNode) => void;
 }) {
+  // 横スクロールは右端＝直近の年代から始める（見たいのは今ある車種なので）。
+  // 展開した瞬間と、絞り込みで軸の幅が変わったときに右端へ寄せ直す。
+  const trackRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = trackRef.current;
+    if (el) el.scrollLeft = el.scrollWidth;
+  }, [open, group.trackW]);
+
   return (
     <div className="border-b border-line last:border-b-0">
       {/* カテゴリ見出し（縦スクロール追従・クリックで開閉） */}
@@ -81,7 +89,7 @@ function CategoryGroup({
           </div>
 
           {/* scrollable track */}
-          <div className="tl-scroll flex-1 overflow-x-auto">
+          <div ref={trackRef} className="tl-scroll flex-1 overflow-x-auto">
             <div style={css(group.trackStyle)}>
               {/* year gridlines + labels */}
               {group.ticks.map((tk, i) => (
@@ -128,6 +136,14 @@ function CategoryGroup({
                 </svg>
               </div>
 
+              {/* 廃番レーンの終端印（丸＋「YYYY年 販売終了」） */}
+              {group.endMarks.map((m) => (
+                <div key={`end-${m.label}`}>
+                  <div style={css(m.dotStyle)} />
+                  <div style={css(m.textStyle)}>{m.text}</div>
+                </div>
+              ))}
+
               {/* nodes */}
               {group.nodes.map((n, i) => {
                 const selected = selectedKey === nodeKey(n);
@@ -153,7 +169,16 @@ function CategoryGroup({
                     }
                   >
                     <div style={css(n.thumbStyle)}>
-                      <CarSilhouette color={n.silColor} width="78%" />
+                      {n.imageThumb ? (
+                        <img
+                          src={`${import.meta.env.BASE_URL}${n.imageThumb}`}
+                          alt={`${n.label} ${n.genLabel}`}
+                          loading="lazy"
+                          className="h-full w-full rounded-[4px] object-cover"
+                        />
+                      ) : (
+                        <CarSilhouette color={n.silColor} width="78%" />
+                      )}
                     </div>
                     <span style={css(n.genStyle)}>{n.genLabel}</span>
                     {n.isCurrent && (
@@ -176,10 +201,15 @@ export function GenealogySection({
   view,
   selectedKey,
   onSelect,
+  activeOnly,
+  onActiveOnlyChange,
 }: {
   view: LineageView;
   selectedKey?: string | null;
   onSelect?: (node: TreeNode) => void;
+  /** 現行車種のみ表示するか（絞り込み自体は App が view を組み直して行う） */
+  activeOnly: boolean;
+  onActiveOnlyChange: (value: boolean) => void;
 }) {
   // 折りたたみ状態。既定は先頭カテゴリのみ展開（初期 DOM 量を抑える）。
   const [open, setOpen] = useState<Record<string, boolean>>(() =>
@@ -201,6 +231,15 @@ export function GenealogySection({
           カテゴリ見出しをクリックで開閉／← 横スクロールで年代を移動 →
         </p>
         <div className="flex items-center gap-2 text-[12px]">
+          <label className="mr-1 inline-flex cursor-pointer items-center gap-[7px] font-semibold text-fg-muted select-none">
+            <input
+              type="checkbox"
+              checked={activeOnly}
+              onChange={(e) => onActiveOnlyChange(e.target.checked)}
+              className="h-[13px] w-[13px] accent-toyota-red"
+            />
+            現行車種のみ表示
+          </label>
           <button
             type="button"
             onClick={() => setAll(true)}

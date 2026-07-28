@@ -13,6 +13,13 @@ const genealogy = genealogyData as unknown as Genealogy;
 const lineup = lineupData as Lineup;
 const specs = specsData as Specs;
 
+// public/vehicles 配下の実ファイル一覧（"vehicles/xxx.jpg" 形式）。
+// genealogy.json の images が指す先が実在するかを照合するために使う。
+// node:fs を使わないのは @types/node に依存しないため（vite が解決する）。
+const vehicleFiles = Object.keys(import.meta.glob("../../public/vehicles/**/*.jpg")).map((p) =>
+  p.replace("../../public/", ""),
+);
+
 function isPriceRange(v: unknown): v is PriceRange {
   return (
     typeof v === "object" &&
@@ -59,6 +66,19 @@ describe("系譜レイヤ（genealogy.json）", () => {
         }
       });
 
+      it("販売終了年(endYear)は廃番にのみ付き、最終世代より後である", () => {
+        if (n.status === "discontinued") {
+          expect(typeof n.endYear, `${n.label} に endYear が無い`).toBe("number");
+          const last = n.generations[n.generations.length - 1];
+          expect(
+            n.endYear!,
+            `${n.label} の endYear=${n.endYear} が最終世代 ${last} 以前`,
+          ).toBeGreaterThan(last);
+        } else {
+          expect(n.endYear, `${n.label} は現行なのに endYear がある`).toBeUndefined();
+        }
+      });
+
       it("現行年(currentYear)は世代リストに含まれる", () => {
         if (n.currentYear !== undefined) {
           expect(n.generations).toContain(n.currentYear);
@@ -73,6 +93,33 @@ describe("系譜レイヤ（genealogy.json）", () => {
               key,
             );
           }
+        }
+      });
+
+      it("images のキーは実在する世代の年に対応し、必須メタを持つ", () => {
+        if (n.images !== undefined) {
+          const years = new Set(n.generations.map(String));
+          for (const [key, img] of Object.entries(n.images)) {
+            expect(years, `${n.label} の images キー「${key}」に対応する世代が無い`).toContain(key);
+            // CC 画像は出典明記が必須（credit / license / sourceUrl / src が揃っていること）
+            for (const field of ["src", "credit", "license", "sourceUrl"] as const) {
+              expect(
+                typeof img[field] === "string" && img[field].length > 0,
+                `${n.label} ${key} の画像に ${field} が無い`,
+              ).toBe(true);
+            }
+          }
+        }
+      });
+
+      it("images の実体ファイルとノード用サムネイルが public/ に存在する", () => {
+        for (const img of Object.values(n.images ?? {})) {
+          expect(vehicleFiles, `${img.src} が無い`).toContain(img.src);
+          const thumb = img.src.replace(/^vehicles\//, "vehicles/thumb/");
+          expect(
+            vehicleFiles,
+            `${thumb} が無い（node scripts/make-thumbs.mjs で生成する）`,
+          ).toContain(thumb);
         }
       });
     });

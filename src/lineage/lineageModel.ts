@@ -11,7 +11,15 @@
 // 不要になり、buildLineageView は折りたたみ状態から独立した純粋関数のまま保てる。
 
 import { CATEGORIES, type CategoryId } from "../data/categories";
-import type { Genealogy, Lineup, Nameplate, PriceRange, SpecColumn, Specs } from "../data/types";
+import type {
+  Genealogy,
+  Lineup,
+  Nameplate,
+  PriceRange,
+  SpecColumn,
+  Specs,
+  VehicleImage,
+} from "../data/types";
 
 export interface LabelItem {
   name: string;
@@ -36,6 +44,10 @@ export interface TreeNode {
   isCurrent: boolean;
   /** 世代ごとの解説文（genealogy.json の overviews 由来。無い場合あり） */
   overview?: string;
+  /** 世代ごとの写真（genealogy.json の images 由来。無ければシルエット表示） */
+  image?: VehicleImage;
+  /** 上記写真のノード用サムネイル（scripts/make-thumbs.mjs が生成する縮小版）のパス */
+  imageThumb?: string;
   silColor: string;
   thumbStyle: string;
   genStyle: string;
@@ -56,6 +68,16 @@ export type Connector =
   | { kind: "path"; d: string; stroke: string; strokeWidth: number; strokeDasharray: string }
   | { kind: "circle"; cx: number; cy: number; r: number; fill: string };
 
+/** 廃番レーンの終端に打つ印（丸＋「YYYY年 販売終了」） */
+export interface EndMark {
+  /** ネームプレート名（キー用） */
+  label: string;
+  /** 表示テキスト（例: "2001年 販売終了"） */
+  text: string;
+  dotStyle: string;
+  textStyle: string;
+}
+
 /** カテゴリ1つ分の自己完結サブトラック（縦積みされる単位＝折りたたみの単位） */
 export interface LineageGroup {
   id: CategoryId;
@@ -67,6 +89,8 @@ export interface LineageGroup {
   ticks: Tick[];
   nodes: TreeNode[];
   connectors: Connector[];
+  /** 廃番レーンの終端印（現行のみのグループでは空） */
+  endMarks: EndMark[];
   /** 全グループ共有の幅（年代を縦に揃えるため） */
   trackW: number;
   /** このグループ固有の高さ */
@@ -126,10 +150,17 @@ const NODE_H = 60,
   TIGHT = 72, // 派生とその親の縦間隔（詰め）
   LOOSE = 96; // 系統グループ間の縦間隔（余白）
 const AXIS = 34, // 年目盛り帯の高さ
-  NODE_W = 58; // ノード幅（旧66から微縮小。世代間隔が短い際の水平衝突を緩和）
+  NODE_W = 58, // ノード幅（旧66から微縮小。世代間隔が短い際の水平衝突を緩和）
+  END_LABEL_W = 96; // 「YYYY年 販売終了」注記の想定幅（右端でのはみ出し判定用）
 
 // 数値の表示整形（桁区切り。小数は保持）。例: 2850 → "2,850" / 22.4 → "22.4"
 const fmtNum = (n: number) => n.toLocaleString("ja-JP");
+
+// 中サイズ写真のパスから、ノード用サムネイル（scripts/make-thumbs.mjs が
+// public/vehicles/thumb/ に同名で吐く縮小版）のパスを導く。
+// 例: "vehicles/crown-1955.jpg" → "vehicles/thumb/crown-1955.jpg"
+const thumbPath = (image: VehicleImage | undefined) =>
+  image && image.src.replace(/^vehicles\//, "vehicles/thumb/");
 
 /**
  * カテゴリ1つ分のサブトラックを組む。縦位置・ラベル・ノード・コネクタ・目盛りを
@@ -218,6 +249,8 @@ function buildGroupTrack(
         genLabel: gi + 1 + "代目",
         isCurrent,
         overview: np.overviews?.[String(year)],
+        image: np.images?.[String(year)],
+        imageThumb: thumbPath(np.images?.[String(year)]),
         silColor: sil,
         thumbStyle: `width:100%;height:26px;background:${thumbBg};border-radius:5px;display:flex;align-items:center;justify-content:center;margin-bottom:5px`,
         genStyle: `font-size:10px;font-weight:700;color:${gc};letter-spacing:0.01em;line-height:1`,
@@ -232,20 +265,36 @@ function buildGroupTrack(
 
   // ---- コネクタ ----
   const connectors: Connector[] = [];
+  const endMarks: EndMark[] = [];
   members.forEach((np, i) => {
     const xs = np.generations.map(xFor);
     const y = ys[i] + CEN;
     const laneCol = np.status === "discontinued" ? GREY2 : GREY4;
+    // 廃番レーンは最終世代のノードで切らず、販売終了の年まで伸ばす。
+    const endYear = np.status === "discontinued" ? np.endYear : undefined;
+    const xEnd = endYear != null ? xFor(endYear) : xs[xs.length - 1];
     connectors.push({
       kind: "line",
       x1: xs[0],
       y1: y,
-      x2: xs[xs.length - 1],
+      x2: xEnd,
       y2: y,
       stroke: laneCol,
       strokeWidth: 3,
       strokeLinecap: "round",
     });
+    if (endYear != null) {
+      // 終端の丸＋注記。右端に近いレーンは注記が軌道からはみ出すので左側へ回す。
+      const flip = xEnd + END_LABEL_W > trackW;
+      endMarks.push({
+        label: np.label,
+        text: `${endYear}年 販売終了`,
+        dotStyle: `position:absolute;top:${y - 4}px;left:${xEnd - 4}px;width:8px;height:8px;border-radius:50%;background:${GREY4};z-index:2`,
+        textStyle:
+          `position:absolute;top:${y - 7}px;${flip ? `right:${trackW - xEnd + 10}px` : `left:${xEnd + 10}px`};` +
+          `font-size:10px;font-weight:700;color:${GREY6};letter-spacing:0.01em;white-space:nowrap;z-index:2`,
+      });
+    }
     // 派生系統: 親レーンから枝分かれ年で分岐する破線＋分岐点。
     // 親が同一グループ内にいる場合のみ描く（別カテゴリの派生は独立レーンへ縮退）。
     const parentY = np.derivativeOf != null ? yByLabel.get(np.derivativeOf) : undefined;
@@ -274,6 +323,7 @@ function buildGroupTrack(
     ticks,
     nodes,
     connectors,
+    endMarks,
     trackW,
     trackH,
     trackStyle,
