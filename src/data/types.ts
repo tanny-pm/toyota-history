@@ -17,6 +17,11 @@ export interface Nameplate {
   /** 樹形図のカテゴリ（グループ分割の所属先）。categories.ts の CategoryId のいずれか */
   category: CategoryId;
   status: NameplateStatus;
+  /**
+   * 販売終了の年（status=discontinued のとき）。最終世代のノードからこの年まで
+   * レーンを伸ばし、終端に「YYYY年 販売終了」の印を打つのに使う。
+   */
+  endYear?: number;
   /** 現行世代の年（status=active のとき）。現行ノードの強調に使う */
   currentYear?: number;
   /** 派生元ネームプレートの label（派生系統のとき） */
@@ -40,6 +45,23 @@ export interface Nameplate {
    * ノードクリック時の詳細パネルに表示するプロトタイプ用のダミー文。任意。
    */
   overviews?: Record<string, string>;
+  /**
+   * 世代ごとの写真（キー = generations の年を文字列化）。CC ライセンス画像のみ。
+   * 樹形図ノードの小画像と詳細パネルの中サイズ写真に使う。無い世代はシルエット表示にフォールバック。任意。
+   */
+  images?: Record<string, VehicleImage>;
+}
+
+/** 世代の写真1枚とその出典。CC ライセンスの再利用可能画像のみを収録する。 */
+export interface VehicleImage {
+  /** 画像パス。public/ 配下からの相対（例: "vehicles/2000gt-1967.jpg"）。表示時に BASE_URL を前置する */
+  src: string;
+  /** クレジット表記（撮影者・提供元） */
+  credit: string;
+  /** ライセンス名（例: "CC BY-SA 4.0", "CC BY 2.0", "Public domain"） */
+  license: string;
+  /** 出典ページの URL */
+  sourceUrl: string;
 }
 
 export interface Genealogy {

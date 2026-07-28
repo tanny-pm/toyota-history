@@ -112,6 +112,26 @@ export function DetailPanel({
 
             {/* 中身（スクロール） */}
             <div className="flex-1 overflow-y-auto px-6 py-6">
+              {n.image && (
+                <figure className="mb-6">
+                  <img
+                    src={`${import.meta.env.BASE_URL}${n.image.src}`}
+                    alt={`${n.label} ${n.genLabel}`}
+                    className="aspect-video w-full rounded-md border border-line object-cover"
+                  />
+                  <figcaption className="mt-2 text-[10px] text-fg-subtle">
+                    <a
+                      href={n.image.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="hover:text-fg-muted hover:underline"
+                    >
+                      {n.image.credit}／{n.image.license}
+                    </a>
+                  </figcaption>
+                </figure>
+              )}
+
               {(n.powertrains.length > 0 || n.drives.length > 0) && (
                 <section className="mb-8">
                   <div className="mb-3 text-[11px] font-bold tracking-[0.12em] text-toyota-red">
