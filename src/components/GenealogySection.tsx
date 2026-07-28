@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { POWERTRAINS, driveMeta, powertrainMeta } from "../data/badges";
 import { css } from "../lib/css";
 import type { LineageGroup, LineageView, TreeNode } from "../lineage/lineageModel";
 import { CarSilhouette } from "./CarSilhouette";
@@ -25,6 +26,23 @@ function Legend() {
         <span className="h-0 w-4 border-t-2 border-dashed border-grey-400" />
         派生系統
       </span>
+    </div>
+  );
+}
+
+/** ノード内の色点が何のパワートレインかを示す凡例。 */
+function PowertrainLegend() {
+  return (
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[12.5px] text-fg-muted">
+      {POWERTRAINS.map((p) => (
+        <span key={p.id} className="inline-flex items-center gap-[7px]">
+          <span
+            className="h-[9px] w-[9px] flex-none rounded-full"
+            style={{ background: p.color }}
+          />
+          {p.label}
+        </span>
+      ))}
     </div>
   );
 }
@@ -137,7 +155,13 @@ function CategoryGroup({
                     role="button"
                     tabIndex={0}
                     aria-pressed={selected}
-                    aria-label={`${n.label} ${n.genLabel}（${n.year}年）`}
+                    aria-label={[
+                      `${n.label} ${n.genLabel}（${n.year}年）`,
+                      n.powertrains.map((p) => powertrainMeta(p).label).join("・"),
+                      n.drives.map((d) => driveMeta(d).label).join("・"),
+                    ]
+                      .filter(Boolean)
+                      .join(" ")}
                     onClick={() => onSelect?.(n)}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
@@ -156,6 +180,17 @@ function CategoryGroup({
                       <CarSilhouette color={n.silColor} width="78%" />
                     </div>
                     <span style={css(n.genStyle)}>{n.genLabel}</span>
+                    {/* バッジ行: 駆動方式の代表値＋パワートレインの色点（詳細は詳細パネルで） */}
+                    {(n.driveBadgeLabel || n.ptDotStyles.length > 0) && (
+                      <div style={css(n.badgeRowStyle)}>
+                        {n.driveBadgeLabel && (
+                          <span style={css(n.driveBadgeStyle)}>{n.driveBadgeLabel}</span>
+                        )}
+                        {n.ptDotStyles.map((st, di) => (
+                          <span key={di} style={css(st)} />
+                        ))}
+                      </div>
+                    )}
                     {n.isCurrent && (
                       <span className="absolute -top-[9px] -right-[8px] rounded-pill border-[1.5px] border-toyota-red bg-white px-[6px] py-px text-[9px] font-extrabold tracking-[0.06em] text-toyota-red">
                         現行
@@ -194,11 +229,16 @@ export function GenealogySection({
           <div className="mb-2 text-xs font-bold tracking-[0.14em] text-toyota-red">GENEALOGY</div>
           <h2 className="m-0 text-[32px] font-bold tracking-[-0.02em]">系譜の樹形図</h2>
         </div>
-        <Legend />
+        <div className="flex flex-col items-start gap-2 md:items-end">
+          <Legend />
+          <PowertrainLegend />
+        </div>
       </div>
       <div className="mt-0 mb-5 flex flex-wrap items-center justify-between gap-3">
         <p className="m-0 text-[13px] text-fg-subtle">
           カテゴリ見出しをクリックで開閉／← 横スクロールで年代を移動 →
+          <br />
+          ノード下の枠付き表記が駆動方式（複数ある世代は代表値）、丸がパワートレインです。
         </p>
         <div className="flex items-center gap-2 text-[12px]">
           <button
