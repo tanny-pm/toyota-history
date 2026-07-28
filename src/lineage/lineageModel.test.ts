@@ -8,9 +8,13 @@ describe("buildLineageView", () => {
   const allNodes = view.groups.flatMap((g) => g.nodes);
   const allConnectors = view.groups.flatMap((g) => g.connectors);
 
-  // 表示列の並び（発売年・世代を先頭ボディタイプ直後に合成挿入）:
-  // 0:ボディタイプ 1:発売年・世代 2:全長 3:全幅 4:全高 5:ホイールベース
-  // 6:車両重量 7:エンジン 8:最高出力 9:駆動方式 10:乗車定員 11:WLTC燃費 12:価格帯
+  // 表示列は lineup.columns に合成列（発売年・世代／パワトレ・駆動）を挿し込んだもの。
+  // 列の追加でテストが壊れないよう、番号直書きではなくラベル前方一致で引く。
+  const ci = (label: string) => {
+    const i = view.specCols.findIndex((c) => c.label.startsWith(label));
+    expect(i, `列「${label}」が見つからない`).toBeGreaterThanOrEqual(0);
+    return i;
+  };
 
   describe("カテゴリ別グループ化", () => {
     it("グループは空でなく、各 id は既知カテゴリで CATEGORIES の順に並ぶ", () => {
@@ -143,45 +147,107 @@ describe("buildLineageView", () => {
     expect(allConnectors.filter((c) => c.kind === "circle").length).toBe(sameCatDerivatives);
   });
 
-  it("ホイールベース列(idx5)は最大=アルファード・最小=ヤリスに色分けされる", () => {
+  it("ホイールベース列は最大=アルファード・最小=ヤリスに色分けされる", () => {
     const alphard = view.vehicleRows.find((v) => v.name === "アルファード");
     const yaris = view.vehicleRows.find((v) => v.name === "ヤリス");
-    expect(alphard?.cells[5].tag).toBe("最大");
-    expect(yaris?.cells[5].tag).toBe("最小");
+    expect(alphard?.cells[ci("ホイールベース")].tag).toBe("最大");
+    expect(yaris?.cells[ci("ホイールベース")].tag).toBe("最小");
   });
 
-  it("WLTC燃費列(idx11)は最大=ヤリス・最小=ランドクルーザーに色分けされる", () => {
+  it("WLTC燃費列は最大=ヤリス・最小=ランドクルーザーに色分けされる", () => {
     const yaris = view.vehicleRows.find((v) => v.name === "ヤリス");
     const landcruiser = view.vehicleRows.find((v) => v.name === "ランドクルーザー");
-    expect(yaris?.cells[11].tag).toBe("最大");
-    expect(landcruiser?.cells[11].tag).toBe("最小");
+    expect(yaris?.cells[ci("WLTC燃費")].tag).toBe("最大");
+    expect(landcruiser?.cells[ci("WLTC燃費")].tag).toBe("最小");
   });
 
-  it("非数値の列（ボディタイプ idx0）にはタグが付かない", () => {
-    expect(view.vehicleRows.every((v) => v.cells[0].tag === "")).toBe(true);
+  it("非数値の列（ボディタイプ）にはタグが付かない", () => {
+    expect(view.vehicleRows.every((v) => v.cells[ci("ボディタイプ")].tag === "")).toBe(true);
   });
 
-  it("compare:false の乗車定員列(idx10)は数値でもタグが付かない", () => {
-    expect(view.vehicleRows.every((v) => v.cells[10].tag === "")).toBe(true);
+  it("compare:false の乗車定員列は数値でもタグが付かない", () => {
+    expect(view.vehicleRows.every((v) => v.cells[ci("乗車定員")].tag === "")).toBe(true);
   });
 
-  it("単位は列ヘッダに一元化される（全長 idx2 は『全長 (mm)』・価格帯 idx12 は『価格帯 (万円)』）", () => {
-    expect(view.specCols[2].label).toBe("全長 (mm)");
-    expect(view.specCols[12].label).toBe("価格帯 (万円)");
+  it("単位は列ヘッダに一元化される（『全長 (mm)』『価格帯 (万円)』）", () => {
+    expect(view.specCols[ci("全長")].label).toBe("全長 (mm)");
+    expect(view.specCols[ci("価格帯")].label).toBe("価格帯 (万円)");
   });
 
   it("数値セルは桁区切り整形される（アルファードのホイールベース=3,000）", () => {
     const alphard = view.vehicleRows.find((v) => v.name === "アルファード");
-    expect(alphard?.cells[5].text).toBe("3,000");
+    expect(alphard?.cells[ci("ホイールベース")].text).toBe("3,000");
   });
 
   it("価格帯セルは min〜max で表示される（カローラ=230〜290）", () => {
     const corolla = view.vehicleRows.find((v) => v.name === "カローラ");
-    expect(corolla?.cells[12].text).toBe("230〜290");
+    expect(corolla?.cells[ci("価格帯")].text).toBe("230〜290");
   });
 
-  it("発売年・世代セル(idx1)は lineup.targetGen 由来", () => {
+  it("発売年・世代セルは lineup.targetGen 由来", () => {
     const crown = view.vehicleRows.find((v) => v.name === "クラウン");
-    expect(crown?.cells[1].text).toBe("2022年 / 16代目");
+    expect(crown?.cells[ci("発売年・世代")].text).toBe("2022年 / 16代目");
+  });
+
+  describe("パワートレイン・駆動方式バッジ", () => {
+    const nodeOf = (label: string, year: number) =>
+      allNodes.find((n) => n.label === label && n.year === year);
+
+    it("全ノードが genealogy の該当世代の語彙をそのまま持つ", () => {
+      for (const np of genealogy.nameplates) {
+        for (const year of np.generations) {
+          const node = nodeOf(np.label, year);
+          expect(node?.powertrains, `${np.label} ${year} のノードが無い`).toBeDefined();
+          expect(new Set(node!.powertrains)).toEqual(new Set(np.powertrains?.[String(year)] ?? []));
+          expect(new Set(node!.drives)).toEqual(new Set(np.drive?.[String(year)] ?? []));
+        }
+      }
+    });
+
+    it("バッジは世代ごとに変化する（クラウン: 1955=ガソリンFR → 2022=HEV/4WD）", () => {
+      expect(nodeOf("クラウン", 1955)?.powertrains).toEqual(["gas"]);
+      expect(nodeOf("クラウン", 1955)?.drives).toEqual(["FR"]);
+      expect(nodeOf("クラウン", 2022)?.powertrains).toEqual(["hev"]);
+      expect(nodeOf("クラウン", 2022)?.drives).toEqual(["4WD"]);
+    });
+
+    it("ノードの色点はパワートレイン数と一致し、駆動ピルは代表値（先頭）1つ", () => {
+      for (const n of allNodes) {
+        expect(n.ptDotStyles.length).toBe(n.powertrains.length);
+        expect(n.driveBadgeLabel).toBe(n.drives[0] ?? "");
+      }
+    });
+
+    it("諸元表のバッジ列は現行世代のパワトレ＋駆動をバッジで持つ（テキストは空）", () => {
+      const idx = ci("パワトレ・駆動");
+      for (const row of view.vehicleRows) {
+        expect(row.cells[idx].text).toBe("");
+        expect(row.cells[idx].badges.length, `${row.name} のバッジが空`).toBeGreaterThan(0);
+      }
+      const crown = view.vehicleRows.find((v) => v.name === "クラウン");
+      expect(crown?.cells[idx].badges.map((b) => b.label)).toEqual(["HEV", "4WD"]);
+    });
+
+    it("バッジ列以外のセルは badges を持たない", () => {
+      const idx = ci("パワトレ・駆動");
+      for (const row of view.vehicleRows) {
+        row.cells.forEach((c, i) => {
+          if (i !== idx) expect(c.badges).toEqual([]);
+        });
+      }
+    });
+  });
+
+  it("ノード幅は最小の世代間隔（2年）でも隣と重ならない", () => {
+    const gaps = genealogy.nameplates.flatMap((np) =>
+      np.generations.slice(1).map((y, i) => y - np.generations[i]),
+    );
+    const minGap = Math.min(...gaps);
+    // xFor の傾き（1年あたり px）をノード座標から逆算する
+    const crown = allNodes.filter((n) => n.label === "クラウン");
+    const xOf = (n: (typeof crown)[number]) => Number(/left:(-?\d+(?:\.\d+)?)px/.exec(n.style)![1]);
+    const px = (xOf(crown[1]) - xOf(crown[0])) / (crown[1].year - crown[0].year);
+    const nodeW = Number(/width:(\d+)px/.exec(crown[0].style)![1]);
+    expect(minGap * px).toBeGreaterThan(nodeW);
   });
 });

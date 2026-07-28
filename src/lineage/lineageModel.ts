@@ -10,6 +10,14 @@
 // これにより折りたたみ（コンポーネント側の UI 関心）でグループをまたぐ座標再計算が
 // 不要になり、buildLineageView は折りたたみ状態から独立した純粋関数のまま保てる。
 
+import {
+  type DriveLayout,
+  type Powertrain,
+  driveMeta,
+  powertrainMeta,
+  sortDrives,
+  sortPowertrains,
+} from "../data/badges";
 import { CATEGORIES, type CategoryId } from "../data/categories";
 import type {
   Genealogy,
@@ -48,9 +56,28 @@ export interface TreeNode {
   image?: VehicleImage;
   /** 上記写真のノード用サムネイル（scripts/make-thumbs.mjs が生成する縮小版）のパス */
   imageThumb?: string;
+  /** この世代のパワートレイン（表示順に整列済み。データ未設定なら空） */
+  powertrains: Powertrain[];
+  /** この世代の駆動方式（表示順に整列済み。データ未設定なら空） */
+  drives: DriveLayout[];
   silColor: string;
   thumbStyle: string;
   genStyle: string;
+  /** ノード下部のバッジ行（駆動ピル＋パワトレの点）のコンテナ */
+  badgeRowStyle: string;
+  /** ノードに出す駆動方式の代表値（drives の先頭）。空なら描画しない */
+  driveBadgeLabel: string;
+  driveBadgeStyle: string;
+  /** パワートレインごとの色点。powertrains と同じ並び */
+  ptDotStyles: string[];
+  style: string;
+}
+
+/** 文字入りバッジ1つ分（詳細パネル・諸元表で使う） */
+export interface Badge {
+  label: string;
+  /** ツールチップ用の正式名（例: "ハイブリッド"） */
+  title: string;
   style: string;
 }
 
@@ -106,6 +133,8 @@ export interface SpecCol {
 
 export interface Cell {
   text: string;
+  /** 文字ではなくバッジで見せるセル（パワトレ・駆動の合成列）。空なら text を描く */
+  badges: Badge[];
   tag: string;
   tagStyle: string;
   textStyle: string;
@@ -144,13 +173,13 @@ const RED = "#EB0A1E",
   GREY05 = "#F5F5F6";
 
 // ---- レイアウト定数（グループ幾何で共有） ----
-const NODE_H = 60,
-  CEN = 30, // ノード上端からの中心オフセット
+const NODE_H = 78, // バッジ行のぶん拡張（旧60）
+  CEN = 39, // ノード上端からの中心オフセット（= NODE_H / 2）
   START = 46, // グループ内 先頭ノードの top
-  TIGHT = 72, // 派生とその親の縦間隔（詰め）
-  LOOSE = 96; // 系統グループ間の縦間隔（余白）
+  TIGHT = 92, // 派生とその親の縦間隔（詰め。NODE_H より大きく保つこと）
+  LOOSE = 118; // 系統グループ間の縦間隔（余白）
 const AXIS = 34, // 年目盛り帯の高さ
-  NODE_W = 58, // ノード幅（旧66から微縮小。世代間隔が短い際の水平衝突を緩和）
+  NODE_W = 68, // ノード幅。バッジ行を入れるため拡幅（PX とセットで調整すること）
   END_LABEL_W = 96; // 「YYYY年 販売終了」注記の想定幅（右端でのはみ出し判定用）
 
 // 数値の表示整形（桁区切り。小数は保持）。例: 2850 → "2,850" / 22.4 → "22.4"
@@ -161,6 +190,33 @@ const fmtNum = (n: number) => n.toLocaleString("ja-JP");
 // 例: "vehicles/crown-1955.jpg" → "vehicles/thumb/crown-1955.jpg"
 const thumbPath = (image: VehicleImage | undefined) =>
   image && image.src.replace(/^vehicles\//, "vehicles/thumb/");
+
+/**
+ * パワートレインの文字入りバッジ（塗りつぶし＝badges.ts の色）。
+ * 詳細パネルと諸元表で使う。ノード内は幅が足りないので色点（ptDotStyles）に縮退させる。
+ */
+export const powertrainBadges = (ids: readonly Powertrain[]): Badge[] =>
+  sortPowertrains(ids).map((id) => {
+    const m = powertrainMeta(id);
+    return {
+      label: m.short,
+      title: m.label,
+      style:
+        `display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:0.04em;` +
+        `color:#fff;background:${m.color};padding:2px 7px;border-radius:var(--radius-pill);white-space:nowrap`,
+    };
+  });
+
+/** 駆動方式の文字入りバッジ（色は持たせず枠線のみ。色はパワトレ側の語彙に取っておく） */
+export const driveBadges = (ids: readonly DriveLayout[]): Badge[] =>
+  sortDrives(ids).map((id) => ({
+    label: id,
+    title: driveMeta(id).label,
+    style:
+      `display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:0.04em;` +
+      `color:${GREY6};background:#fff;border:1.5px solid ${GREY3};padding:1px 6px;` +
+      `border-radius:var(--radius-pill);white-space:nowrap`,
+  }));
 
 /**
  * カテゴリ1つ分のサブトラックを組む。縦位置・ラベル・ノード・コネクタ・目盛りを
@@ -243,6 +299,11 @@ function buildGroupTrack(
         thumbBg = GREY1;
         shadow = "0 1px 3px rgba(0,0,0,0.07)";
       }
+      // バッジ（世代ごと）。廃番世代は色を弱めて過去であることを保つ。
+      const powertrains = sortPowertrains(np.powertrains?.[String(year)] ?? []);
+      const drives = sortDrives(np.drive?.[String(year)] ?? []);
+      const dim = np.status === "discontinued" ? 0.55 : 1;
+
       nodes.push({
         label: np.label,
         year,
@@ -251,9 +312,22 @@ function buildGroupTrack(
         overview: np.overviews?.[String(year)],
         image: np.images?.[String(year)],
         imageThumb: thumbPath(np.images?.[String(year)]),
+        powertrains,
+        drives,
         silColor: sil,
         thumbStyle: `width:100%;height:26px;background:${thumbBg};border-radius:5px;display:flex;align-items:center;justify-content:center;margin-bottom:5px`,
         genStyle: `font-size:10px;font-weight:700;color:${gc};letter-spacing:0.01em;line-height:1`,
+        badgeRowStyle: `display:flex;align-items:center;justify-content:center;gap:3px;margin-top:5px;height:12px`,
+        // ノードは幅が足りないので駆動方式は代表値（先頭）1つだけ。全量は詳細パネルで見せる。
+        driveBadgeLabel: drives[0] ?? "",
+        driveBadgeStyle:
+          `font-size:8px;font-weight:800;letter-spacing:0.02em;line-height:1;color:${gc};` +
+          `border:1px solid ${np.status === "discontinued" ? GREY2 : GREY3};` +
+          `padding:2px 4px;border-radius:var(--radius-pill);white-space:nowrap`,
+        ptDotStyles: powertrains.map(
+          (id) =>
+            `width:6px;height:6px;flex:none;border-radius:50%;background:${powertrainMeta(id).color};opacity:${dim}`,
+        ),
         style:
           `position:absolute;top:${top}px;left:${x - NODE_W / 2}px;width:${NODE_W}px;height:${NODE_H}px;box-sizing:border-box;padding:6px 6px 7px;` +
           `display:flex;flex-direction:column;align-items:center;justify-content:center;` +
@@ -344,7 +418,7 @@ export function buildLineageView(
   const Y0 = Math.min(...allYears),
     Y1 = Math.max(nowYear, ...allYears), // 右端＝「現在」（データが未来年を含んでも安全側）
     PAD = 60,
-    PX = 30;
+    PX = 36; // 1年あたりの px。最小の世代間隔（2年）でも NODE_W が衝突しない幅を確保する
   const xFor = (y: number) => PAD + (y - Y0) * PX;
   const trackW = xFor(Y1) + 70;
 
@@ -367,6 +441,20 @@ export function buildLineageView(
     width: number; // grid 列幅(px)
   }
   const GEN_KEY = "__gen";
+  const BADGE_KEY = "__badges";
+
+  // 諸元表のバッジ列は系譜レイヤ（genealogy.json）の現行世代から引く。
+  // specs.json（PDF 由来の機械生成）にはスキーマを足さず、樹形図と同じ語彙で揃える。
+  const npByLabel = new Map(nameplates.map((np) => [np.label, np]));
+  const badgesForVehicle = (vehName: string): Badge[] => {
+    const np = npByLabel.get(vehName);
+    if (!np) return [];
+    const year = String(np.currentYear ?? np.generations[np.generations.length - 1]);
+    return [
+      ...powertrainBadges(np.powertrains?.[year] ?? []),
+      ...driveBadges(np.drive?.[year] ?? []),
+    ];
+  };
   const withUnit = (c: SpecColumn) =>
     (c.kind === "number" || c.kind === "range") && c.unit ? `${c.label} (${c.unit})` : c.label;
   const widthFor = (kind: SpecColumn["kind"]) =>
@@ -381,7 +469,7 @@ export function buildLineageView(
       compare: c.kind === "number" && c.compare === true,
       width: widthFor(c.kind),
     });
-    // 先頭（ボディタイプ）の直後に発売年・世代を挿入
+    // 先頭（ボディタイプ）の直後に発売年・世代とバッジ列を挿入
     if (ci === 0) {
       dispCols.push({
         key: GEN_KEY,
@@ -389,6 +477,13 @@ export function buildLineageView(
         kind: "text",
         compare: false,
         width: 128,
+      });
+      dispCols.push({
+        key: BADGE_KEY,
+        label: "パワトレ・駆動",
+        kind: "text",
+        compare: false,
+        width: 168,
       });
     }
   });
@@ -402,6 +497,7 @@ export function buildLineageView(
   // 各セルの表示文字列を算出（発売年・世代は lineup、諸元は specs から）
   const cellText = (c: DispCol, vehName: string, targetGen: string): string => {
     if (c.key === GEN_KEY) return targetGen;
+    if (c.key === BADGE_KEY) return "";
     const raw = specs[vehName]?.[c.key];
     if (raw == null) return "";
     if (c.kind === "range") {
@@ -462,6 +558,7 @@ export function buildLineageView(
       }
       return {
         text,
+        badges: c.key === BADGE_KEY ? badgesForVehicle(v.name) : [],
         tag,
         tagStyle,
         textStyle: `font-size:13.5px;font-weight:${isMax ? 700 : 500};color:${tc};letter-spacing:-0.01em`,

@@ -1,4 +1,7 @@
 import { useEffect, useState } from "react";
+import { driveMeta, powertrainMeta } from "../data/badges";
+import { css } from "../lib/css";
+import { driveBadges, powertrainBadges } from "../lineage/lineageModel";
 import type { LineageView, TreeNode } from "../lineage/lineageModel";
 import { CarSilhouette } from "./CarSilhouette";
 
@@ -127,6 +130,39 @@ export function DetailPanel({
                     </a>
                   </figcaption>
                 </figure>
+              )}
+
+              {(n.powertrains.length > 0 || n.drives.length > 0) && (
+                <section className="mb-8">
+                  <div className="mb-3 text-[11px] font-bold tracking-[0.12em] text-toyota-red">
+                    POWERTRAIN / DRIVE
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {powertrainBadges(n.powertrains).map((b) => (
+                      <span key={b.label} title={b.title} style={css(b.style)}>
+                        {b.label}
+                      </span>
+                    ))}
+                    {n.powertrains.length > 0 && n.drives.length > 0 && (
+                      <span aria-hidden className="text-[12px] text-fg-subtle">
+                        ／
+                      </span>
+                    )}
+                    {driveBadges(n.drives).map((b) => (
+                      <span key={b.label} title={b.title} style={css(b.style)}>
+                        {b.label}
+                      </span>
+                    ))}
+                  </div>
+                  <p className="mt-2 mb-0 text-[12px] leading-[1.7] text-fg-subtle">
+                    {[
+                      n.powertrains.map((p) => powertrainMeta(p).label).join("・"),
+                      n.drives.map((d) => driveMeta(d).label).join("・"),
+                    ]
+                      .filter(Boolean)
+                      .join(" ／ ")}
+                  </p>
+                </section>
               )}
 
               <section>

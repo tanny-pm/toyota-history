@@ -31,7 +31,9 @@ Lint の抑制は oxlint 構文を使う。例: `// oxlint-disable-next-line typ
 
 中心となる設計は「**データは `data/*.json`、1つの純粋関数がそれを描画用に変換し、コンポーネントは描画するだけ**」。
 
-- **データ層（`data/*.json` ＋ `src/data/`）** — 実データは3レイヤの JSON に分離（`real-data-plan.md` に全体設計）。`data/genealogy.json`（手書き：系譜ツリー）、`data/lineup.json`（手書き：諸元の列定義＋現行車種マニフェスト）、`data/specs.json`（機械生成：数値ネイティブの諸元）。型は `src/data/types.ts`（唯一の契約）。`src/data/index.ts` が JSON をビルド時に**静的 import** して型付きで再エクスポート（実行時 fetch なし）。`src/data/dataIntegrity.test.ts` が手書き層と生成層の整合（対応・型・派生の親の存在）を検査し、壊れたデータを `npm run check` / CI で落とす。
+- **データ層（`data/*.json` ＋ `src/data/`）** — 実データは3レイヤの JSON に分離（`real-data-plan.md` に全体設計）。`data/genealogy.json`（手書き：系譜ツリー。各世代に `overviews` / `powertrains` / `drive` を持つ）、`data/lineup.json`（手書き：諸元の列定義＋現行車種マニフェスト）、`data/specs.json`（機械生成：数値ネイティブの諸元）。型は `src/data/types.ts`（唯一の契約）。`src/data/index.ts` が JSON をビルド時に**静的 import** して型付きで再エクスポート（実行時 fetch なし）。`src/data/dataIntegrity.test.ts` が手書き層と生成層の整合（対応・型・派生の親の存在）を検査し、壊れたデータを `npm run check` / CI で落とす。
+
+- **`src/data/badges.ts`** — パワートレイン（gas / diesel / lpg / hev / phev / bev / fcev）と駆動方式（FF / FR / MR / RR / 4WD）の**語彙・表示ラベル・色の単一の正**。`types.ts` の `Powertrain` / `DriveLayout` はここから導出し、`lineageModel`（インライン CSS 文字列）・凡例コンポーネント・`dataIntegrity.test.ts` の検査がすべてここを読む。`categories.ts` と同じ「配列が正、型は導出」の形。バッジ色はトヨタレッドを避ける（レッドは「現行」バッジ専用）。
 
 - **`src/lineage/lineageModel.ts`** — `buildLineageView(genealogy, lineup, specs)` は純粋・決定的な関数（React にもプロップスにも依存しない）で、データを**引数で受け取り** `LineageView` を返す。中身はジオメトリ全般（タイムラインの x/y 座標、SVG コネクタのパス、ノード座標、系譜の縦位置＝配列順から算出）と各要素の**完成済みインライン CSS 文字列**の生成。デザインモックの `renderVals()` を移植したもの。レイアウトとスタイリングのロジック（諸元表の列ごとの最大/最小ハイライト、単位付与、桁区切りなど）の唯一の正となる場所であり、ユニットテストされている対象でもある。**データ本体はここには無い**（`data/*.json` にある）。
 

@@ -8,6 +8,7 @@ import lineupData from "../../data/lineup.json";
 import specsData from "../../data/specs.json";
 import type { Genealogy, Lineup, Specs, PriceRange } from "./types";
 import { isCategoryId } from "./categories";
+import { isDriveLayout, isPowertrain } from "./badges";
 
 const genealogy = genealogyData as unknown as Genealogy;
 const lineup = lineupData as Lineup;
@@ -82,6 +83,34 @@ describe("系譜レイヤ（genealogy.json）", () => {
       it("現行年(currentYear)は世代リストに含まれる", () => {
         if (n.currentYear !== undefined) {
           expect(n.generations).toContain(n.currentYear);
+        }
+      });
+
+      it("powertrains は全世代を網羅し、既知の語彙・非空である", () => {
+        const years = n.generations.map(String);
+        expect(n.powertrains, `${n.label} に powertrains が無い`).toBeDefined();
+        expect(Object.keys(n.powertrains!).sort()).toEqual([...years].sort());
+        for (const [year, ids] of Object.entries(n.powertrains!)) {
+          expect(ids.length, `${n.label} ${year} の powertrains が空`).toBeGreaterThan(0);
+          expect(new Set(ids).size, `${n.label} ${year} の powertrains に重複`).toBe(ids.length);
+          for (const id of ids) {
+            expect(isPowertrain(id), `${n.label} ${year} の「${id}」は未知のパワートレイン`).toBe(
+              true,
+            );
+          }
+        }
+      });
+
+      it("drive は全世代を網羅し、既知の語彙・非空である", () => {
+        const years = n.generations.map(String);
+        expect(n.drive, `${n.label} に drive が無い`).toBeDefined();
+        expect(Object.keys(n.drive!).sort()).toEqual([...years].sort());
+        for (const [year, ids] of Object.entries(n.drive!)) {
+          expect(ids.length, `${n.label} ${year} の drive が空`).toBeGreaterThan(0);
+          expect(new Set(ids).size, `${n.label} ${year} の drive に重複`).toBe(ids.length);
+          for (const id of ids) {
+            expect(isDriveLayout(id), `${n.label} ${year} の「${id}」は未知の駆動方式`).toBe(true);
+          }
         }
       });
 
