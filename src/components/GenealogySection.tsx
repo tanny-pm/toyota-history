@@ -30,16 +30,18 @@ function Legend() {
   );
 }
 
-/** ノード内の色点が何のパワートレインかを示す凡例。 */
+/** ノードのパワートレイン略称（GAS / HEV …）と和名の対応。 */
 function PowertrainLegend() {
   return (
-    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[12.5px] text-fg-muted">
+    <div className="flex flex-wrap items-center gap-x-3.5 gap-y-2 text-[12.5px] text-fg-muted">
       {POWERTRAINS.map((p) => (
-        <span key={p.id} className="inline-flex items-center gap-[7px]">
+        <span key={p.id} className="inline-flex items-center gap-[6px]">
           <span
-            className="h-[9px] w-[9px] flex-none rounded-full"
+            className="rounded-pill px-[6px] py-[2px] text-[9px] leading-none font-extrabold text-white"
             style={{ background: p.color }}
-          />
+          >
+            {p.short}
+          </span>
           {p.label}
         </span>
       ))}
@@ -180,15 +182,19 @@ function CategoryGroup({
                       <CarSilhouette color={n.silColor} width="78%" />
                     </div>
                     <span style={css(n.genStyle)}>{n.genLabel}</span>
-                    {/* バッジ行: 駆動方式の代表値＋パワートレインの色点（詳細は詳細パネルで） */}
-                    {(n.driveBadgeLabel || n.ptDotStyles.length > 0) && (
+                    {/* バッジ行: パワートレイン略称＋駆動方式の代表値（最大2段に折り返す） */}
+                    {(n.ptBadges.length > 0 || n.driveBadgeLabel) && (
                       <div style={css(n.badgeRowStyle)}>
-                        {n.driveBadgeLabel && (
-                          <span style={css(n.driveBadgeStyle)}>{n.driveBadgeLabel}</span>
-                        )}
-                        {n.ptDotStyles.map((st, di) => (
-                          <span key={di} style={css(st)} />
+                        {n.ptBadges.map((b) => (
+                          <span key={b.label} title={b.title} style={css(b.style)}>
+                            {b.label}
+                          </span>
                         ))}
+                        {n.driveBadgeLabel && (
+                          <span title={driveMeta(n.drives[0]).label} style={css(n.driveBadgeStyle)}>
+                            {n.driveBadgeLabel}
+                          </span>
+                        )}
                       </div>
                     )}
                     {n.isCurrent && (
@@ -238,7 +244,7 @@ export function GenealogySection({
         <p className="m-0 text-[13px] text-fg-subtle">
           カテゴリ見出しをクリックで開閉／← 横スクロールで年代を移動 →
           <br />
-          ノード下の枠付き表記が駆動方式（複数ある世代は代表値）、丸がパワートレインです。
+          ノード下の色付きバッジがパワートレイン、枠線のバッジが駆動方式（複数ある世代は代表値）です。
         </p>
         <div className="flex items-center gap-2 text-[12px]">
           <button

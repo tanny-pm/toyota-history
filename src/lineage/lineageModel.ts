@@ -51,13 +51,13 @@ export interface TreeNode {
   silColor: string;
   thumbStyle: string;
   genStyle: string;
-  /** ノード下部のバッジ行（駆動ピル＋パワトレの点）のコンテナ */
+  /** ノード下部のバッジ行（最大2段に折り返す）のコンテナ */
   badgeRowStyle: string;
   /** ノードに出す駆動方式の代表値（drives の先頭）。空なら描画しない */
   driveBadgeLabel: string;
   driveBadgeStyle: string;
-  /** パワートレインごとの色点。powertrains と同じ並び */
-  ptDotStyles: string[];
+  /** ノード内のパワートレインバッジ（文字入り）。powertrains と同じ並び */
+  ptBadges: Badge[];
   style: string;
 }
 
@@ -149,43 +149,65 @@ const RED = "#EB0A1E",
   GREY05 = "#F5F5F6";
 
 // ---- レイアウト定数（グループ幾何で共有） ----
-const NODE_H = 78, // バッジ行のぶん拡張（旧60）
-  CEN = 39, // ノード上端からの中心オフセット（= NODE_H / 2）
+const NODE_H = 86, // 文字入りバッジ2段ぶんを含む高さ（旧60）
+  CEN = 43, // ノード上端からの中心オフセット（= NODE_H / 2）
   START = 46, // グループ内 先頭ノードの top
-  TIGHT = 92, // 派生とその親の縦間隔（詰め。NODE_H より大きく保つこと）
-  LOOSE = 118; // 系統グループ間の縦間隔（余白）
+  TIGHT = 100, // 派生とその親の縦間隔（詰め。NODE_H より大きく保つこと）
+  LOOSE = 126; // 系統グループ間の縦間隔（余白）
 const AXIS = 34, // 年目盛り帯の高さ
-  NODE_W = 68; // ノード幅。バッジ行を入れるため拡幅（PX とセットで調整すること）
+  NODE_W = 80, // ノード幅。文字入りバッジを収めるため拡幅（PX とセットで調整すること）
+  BADGE_AREA_H = 25; // バッジ2段ぶん（1段11px＋段間3px）。1段の世代は上下中央に寄る
 
 // 数値の表示整形（桁区切り。小数は保持）。例: 2850 → "2,850" / 22.4 → "22.4"
 const fmtNum = (n: number) => n.toLocaleString("ja-JP");
 
+// バッジの寸法。"compact" は樹形図ノード内（幅が限られるので一回り小さい）。
+const BADGE_SIZE = {
+  normal: { font: 10, pad: "2px 7px", padOutline: "1px 6px", border: 1.5 },
+  compact: { font: 8, pad: "2px 4.5px", padOutline: "1px 3.5px", border: 1 },
+} as const;
+type BadgeSize = keyof typeof BADGE_SIZE;
+
 /**
  * パワートレインの文字入りバッジ（塗りつぶし＝badges.ts の色）。
- * 詳細パネルと諸元表で使う。ノード内は幅が足りないので色点（ptDotStyles）に縮退させる。
+ * GAS / HEV のような略称を出すので、色を覚えていなくてもバッジ単体で読める。
  */
-export const powertrainBadges = (ids: readonly Powertrain[]): Badge[] =>
-  sortPowertrains(ids).map((id) => {
+export const powertrainBadges = (
+  ids: readonly Powertrain[],
+  size: BadgeSize = "normal",
+  opacity = 1,
+): Badge[] => {
+  const z = BADGE_SIZE[size];
+  return sortPowertrains(ids).map((id) => {
     const m = powertrainMeta(id);
     return {
       label: m.short,
       title: m.label,
       style:
-        `display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:0.04em;` +
-        `color:#fff;background:${m.color};padding:2px 7px;border-radius:var(--radius-pill);white-space:nowrap`,
+        `display:inline-flex;align-items:center;font-size:${z.font}px;font-weight:800;letter-spacing:0.02em;` +
+        `line-height:1;color:#fff;background:${m.color};padding:${z.pad};opacity:${opacity};` +
+        `border-radius:var(--radius-pill);white-space:nowrap`,
     };
   });
+};
 
 /** 駆動方式の文字入りバッジ（色は持たせず枠線のみ。色はパワトレ側の語彙に取っておく） */
-export const driveBadges = (ids: readonly DriveLayout[]): Badge[] =>
-  sortDrives(ids).map((id) => ({
+export const driveBadges = (
+  ids: readonly DriveLayout[],
+  size: BadgeSize = "normal",
+  color = GREY6,
+  borderColor = GREY3,
+): Badge[] => {
+  const z = BADGE_SIZE[size];
+  return sortDrives(ids).map((id) => ({
     label: id,
     title: driveMeta(id).label,
     style:
-      `display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:0.04em;` +
-      `color:${GREY6};background:#fff;border:1.5px solid ${GREY3};padding:1px 6px;` +
-      `border-radius:var(--radius-pill);white-space:nowrap`,
+      `display:inline-flex;align-items:center;font-size:${z.font}px;font-weight:800;letter-spacing:0.02em;` +
+      `line-height:1;color:${color};background:#fff;border:${z.border}px solid ${borderColor};` +
+      `padding:${z.padOutline};border-radius:var(--radius-pill);white-space:nowrap`,
   }));
+};
 
 /**
  * カテゴリ1つ分のサブトラックを組む。縦位置・ラベル・ノード・コネクタ・目盛りを
@@ -272,6 +294,7 @@ function buildGroupTrack(
       const powertrains = sortPowertrains(np.powertrains?.[String(year)] ?? []);
       const drives = sortDrives(np.drive?.[String(year)] ?? []);
       const dim = np.status === "discontinued" ? 0.55 : 1;
+      const dimBorder = np.status === "discontinued" ? GREY2 : GREY3;
 
       nodes.push({
         label: np.label,
@@ -284,17 +307,13 @@ function buildGroupTrack(
         silColor: sil,
         thumbStyle: `width:100%;height:26px;background:${thumbBg};border-radius:5px;display:flex;align-items:center;justify-content:center;margin-bottom:5px`,
         genStyle: `font-size:10px;font-weight:700;color:${gc};letter-spacing:0.01em;line-height:1`,
-        badgeRowStyle: `display:flex;align-items:center;justify-content:center;gap:3px;margin-top:5px;height:12px`,
+        badgeRowStyle:
+          `display:flex;flex-wrap:wrap;align-items:center;align-content:center;justify-content:center;` +
+          `gap:3px;margin-top:4px;height:${BADGE_AREA_H}px;width:100%`,
         // ノードは幅が足りないので駆動方式は代表値（先頭）1つだけ。全量は詳細パネルで見せる。
         driveBadgeLabel: drives[0] ?? "",
-        driveBadgeStyle:
-          `font-size:8px;font-weight:800;letter-spacing:0.02em;line-height:1;color:${gc};` +
-          `border:1px solid ${np.status === "discontinued" ? GREY2 : GREY3};` +
-          `padding:2px 4px;border-radius:var(--radius-pill);white-space:nowrap`,
-        ptDotStyles: powertrains.map(
-          (id) =>
-            `width:6px;height:6px;flex:none;border-radius:50%;background:${powertrainMeta(id).color};opacity:${dim}`,
-        ),
+        driveBadgeStyle: driveBadges(drives.slice(0, 1), "compact", gc, dimBorder)[0]?.style ?? "",
+        ptBadges: powertrainBadges(powertrains, "compact", dim),
         style:
           `position:absolute;top:${top}px;left:${x - NODE_W / 2}px;width:${NODE_W}px;height:${NODE_H}px;box-sizing:border-box;padding:6px 6px 7px;` +
           `display:flex;flex-direction:column;align-items:center;justify-content:center;` +
@@ -367,7 +386,7 @@ export function buildLineageView(
   const Y0 = Math.min(...allYears),
     Y1 = Math.max(nowYear, ...allYears), // 右端＝「現在」（データが未来年を含んでも安全側）
     PAD = 60,
-    PX = 36; // 1年あたりの px。最小の世代間隔（2年）でも NODE_W が衝突しない幅を確保する
+    PX = 42; // 1年あたりの px。最小の世代間隔（2年）でも NODE_W が衝突しない幅を確保する
   const xFor = (y: number) => PAD + (y - Y0) * PX;
   const trackW = xFor(Y1) + 70;
 
