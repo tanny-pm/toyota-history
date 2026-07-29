@@ -1,10 +1,10 @@
 import { describe, it, expect } from "vitest";
 import { buildLineageView } from "./lineageModel";
-import { genealogy, lineup, specs } from "../data";
+import { genealogy, genspecs, lineup, specs } from "../data";
 import { CATEGORIES, categoryTitle } from "../data/categories";
 
 describe("buildLineageView", () => {
-  const view = buildLineageView(genealogy, lineup, specs);
+  const view = buildLineageView(genealogy, lineup, specs, genspecs);
   const allNodes = view.groups.flatMap((g) => g.nodes);
   const allConnectors = view.groups.flatMap((g) => g.connectors);
 

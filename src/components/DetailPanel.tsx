@@ -5,8 +5,9 @@ import { driveBadges, powertrainBadges } from "../lineage/lineageModel";
 import type { LineageView, TreeNode } from "../lineage/lineageModel";
 import { CarSilhouette } from "./CarSilhouette";
 
-// 詳細パネルに抜粋表示する主要諸元（ラベルの前方一致で列を特定する。単位付きヘッダにも対応）。
-const SPEC_PICKS = ["ボディタイプ", "全長", "エンジン", "最高出力", "価格帯"];
+// 諸元表から抜粋する列（ラベルの前方一致で特定する。単位付きヘッダにも対応）。
+// 寸法系は全世代ぶんを別セクション（node.genSpecRows）で出すのでここには入れない。
+const SPEC_PICKS = ["ボディタイプ", "エンジン", "最高出力", "WLTC燃費", "価格帯"];
 
 /**
  * 樹形図ノードのクリックで右からスライドインする詳細パネル。
@@ -172,6 +173,38 @@ export function DetailPanel({
                 <p className="m-0 text-[14px] leading-[1.9] text-fg-muted">
                   {n.overview ?? "この世代の解説は準備中です。"}
                 </p>
+              </section>
+
+              {/* 主要寸法（全世代ぶん。前世代との差分を ± で添える） */}
+              <section className="mt-8">
+                <div className="mb-3 flex items-baseline justify-between gap-3">
+                  <div className="text-[11px] font-bold tracking-[0.12em] text-toyota-red">
+                    DIMENSIONS
+                  </div>
+                  {n.genLabel !== "1代目" && (
+                    <div className="text-[11px] text-fg-subtle">± は前世代比</div>
+                  )}
+                </div>
+                <dl className="m-0 divide-y divide-line rounded-md border border-line">
+                  {n.genSpecRows
+                    .filter((r) => r.text !== "")
+                    .map((r) => (
+                      <div key={r.label} className="flex items-baseline gap-3 px-4 py-3">
+                        <dt className="flex-1 text-[12px] font-semibold text-fg-subtle">
+                          {r.label}
+                        </dt>
+                        {r.delta && <span style={css(r.deltaStyle)}>{r.delta}</span>}
+                        <dd className="m-0 min-w-[92px] text-right text-[14px] font-bold text-fg">
+                          {r.text}
+                        </dd>
+                      </div>
+                    ))}
+                </dl>
+                {n.hasEstimatedSpecs && (
+                  <p className="mt-2 mb-0 text-[11px] leading-[1.7] text-fg-subtle">
+                    ※ 寸法は公式諸元が公開されていない世代を含むため推定値です。
+                  </p>
+                )}
               </section>
 
               <section className="mt-8">

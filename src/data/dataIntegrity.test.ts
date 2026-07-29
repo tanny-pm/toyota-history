@@ -4,15 +4,17 @@
 
 import { describe, it, expect } from "vitest";
 import genealogyData from "../../data/genealogy.json";
+import genspecsData from "../../data/genspecs.json";
 import lineupData from "../../data/lineup.json";
 import specsData from "../../data/specs.json";
-import type { Genealogy, Lineup, Specs, PriceRange } from "./types";
+import type { GenSpecs, Genealogy, Lineup, Specs, PriceRange } from "./types";
 import { isCategoryId } from "./categories";
 import { isDriveLayout, isPowertrain } from "./badges";
 
 const genealogy = genealogyData as unknown as Genealogy;
 const lineup = lineupData as Lineup;
 const specs = specsData as Specs;
+const genspecs = genspecsData as unknown as GenSpecs;
 
 // public/vehicles 配下の実ファイル一覧（"vehicles/xxx.jpg" 形式）。
 // genealogy.json の images が指す先が実在するかを照合するために使う。
@@ -149,6 +151,61 @@ describe("系譜レイヤ（genealogy.json）", () => {
             vehicleFiles,
             `${thumb} が無い（node scripts/make-thumbs.mjs で生成する）`,
           ).toContain(thumb);
+        }
+      });
+    });
+  }
+});
+
+describe("世代別寸法レイヤ（genspecs.json ↔ genealogy.json）", () => {
+  // 妥当な寸法の範囲（バス・トラックまで含むので幅は広めに取る）。
+  // 桁の打ち間違い（4930 を 493 と書く類）を落とすのが目的。
+  const RANGE = {
+    length: [2900, 12000],
+    width: [1400, 2600],
+    height: [1100, 3500],
+    wheelbase: [1800, 6000],
+    weight: [500, 14000],
+  } as const;
+
+  it("genealogy と同じ系統集合を過不足なく持つ", () => {
+    expect(Object.keys(genspecs).sort()).toEqual(genealogy.nameplates.map((n) => n.label).sort());
+  });
+
+  for (const n of genealogy.nameplates) {
+    describe(`${n.label}`, () => {
+      it("全世代のキーを過不足なく持つ", () => {
+        const rows = genspecs[n.label];
+        expect(rows, `genspecs に「${n.label}」が無い`).toBeDefined();
+        expect(Object.keys(rows).sort()).toEqual(n.generations.map(String).sort());
+      });
+
+      it("各項目は妥当な範囲の有限数である", () => {
+        for (const [year, row] of Object.entries(genspecs[n.label] ?? {})) {
+          for (const [key, [lo, hi]] of Object.entries(RANGE)) {
+            const v = row[key as keyof typeof row];
+            if (v === undefined) continue;
+            expect(
+              typeof v === "number" && Number.isFinite(v) && v >= lo && v <= hi,
+              `${n.label} ${year} の ${key}=${v} が範囲 ${lo}〜${hi} 外`,
+            ).toBe(true);
+          }
+        }
+      });
+
+      it("全幅より全長が長い（縦横の取り違え検出）", () => {
+        for (const [year, row] of Object.entries(genspecs[n.label] ?? {})) {
+          if (row.length == null || row.width == null) continue;
+          expect(row.length, `${n.label} ${year} の全長が全幅以下`).toBeGreaterThan(row.width);
+        }
+      });
+
+      it("ホイールベースは全長より短い", () => {
+        for (const [year, row] of Object.entries(genspecs[n.label] ?? {})) {
+          if (row.length == null || row.wheelbase == null) continue;
+          expect(row.wheelbase, `${n.label} ${year} のホイールベースが全長以上`).toBeLessThan(
+            row.length,
+          );
         }
       });
     });

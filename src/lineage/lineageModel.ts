@@ -20,6 +20,8 @@ import {
 } from "../data/badges";
 import { CATEGORIES, type CategoryId } from "../data/categories";
 import type {
+  GenSpecs,
+  GenerationSpecs,
   Genealogy,
   Lineup,
   Nameplate,
@@ -27,6 +29,7 @@ import type {
   SpecColumn,
   Specs,
   VehicleImage,
+  VehicleSpecs,
 } from "../data/types";
 
 export interface LabelItem {
@@ -60,6 +63,10 @@ export interface TreeNode {
   powertrains: Powertrain[];
   /** この世代の駆動方式（表示順に整列済み。データ未設定なら空） */
   drives: DriveLayout[];
+  /** この世代の主要寸法と前世代からの差分（詳細パネル用。全世代に付く） */
+  genSpecRows: GenSpecRow[];
+  /** genSpecRows に推定値（非公式）が含まれるか。パネルの注記出し分けに使う */
+  hasEstimatedSpecs: boolean;
   silColor: string;
   thumbStyle: string;
   genStyle: string;
@@ -71,6 +78,22 @@ export interface TreeNode {
   /** ノード内のパワートレインバッジ（文字入り）。powertrains と同じ並び */
   ptBadges: Badge[];
   style: string;
+}
+
+/**
+ * 詳細パネルに出す主要寸法1行。全世代ぶん出せるのは genspecs.json（水準B の推定値）が
+ * 全世代を埋めているため。公式諸元（specs.json）に同じ値があればそちらを優先し official=true にする。
+ */
+export interface GenSpecRow {
+  /** 表示ラベル（例: "全長"） */
+  label: string;
+  /** 単位付きの値（例: "4,930 mm"）。値が無ければ空 */
+  text: string;
+  /** 前世代からの差分（例: "+20" / "−15"）。初代・欠損時は空 */
+  delta: string;
+  deltaStyle: string;
+  /** 公式諸元由来か（false は推定値。パネル側で注記を出す） */
+  official: boolean;
 }
 
 /** 文字入りバッジ1つ分（詳細パネル・諸元表で使う） */
@@ -192,6 +215,46 @@ const fmtNum = (n: number) => n.toLocaleString("ja-JP");
 const thumbPath = (image: VehicleImage | undefined) =>
   image && image.src.replace(/^vehicles\//, "vehicles/thumb/");
 
+// 詳細パネルに出す主要寸法の並びと単位（genspecs.json / specs.json の共通キー）。
+const GEN_SPEC_FIELDS = [
+  { key: "length", label: "全長", unit: "mm" },
+  { key: "width", label: "全幅", unit: "mm" },
+  { key: "height", label: "全高", unit: "mm" },
+  { key: "wheelbase", label: "ホイールベース", unit: "mm" },
+  { key: "weight", label: "車両重量", unit: "kg" },
+] as const;
+
+/**
+ * 1世代ぶんの主要寸法行を組む。前世代の同項目との差分を ± で添える。
+ * official（specs.json の公式値）があればそれを優先し、無ければ genspecs の推定値を使う。
+ */
+function buildGenSpecRows(
+  cur: GenerationSpecs | undefined,
+  prev: GenerationSpecs | undefined,
+  official: VehicleSpecs | undefined,
+): GenSpecRow[] {
+  return GEN_SPEC_FIELDS.map(({ key, label, unit }) => {
+    const off = official?.[key];
+    const isOfficial = typeof off === "number";
+    const value = isOfficial ? off : cur?.[key];
+    const before = prev?.[key];
+    // 差分は「同じ項目が両世代にある」ときだけ。−は U+2212（数字と並べたときの見栄え）。
+    const diff = typeof value === "number" && typeof before === "number" ? value - before : null;
+    return {
+      label,
+      text: typeof value === "number" ? `${fmtNum(value)} ${unit}` : "",
+      delta:
+        diff == null || diff === 0
+          ? diff === 0
+            ? "±0"
+            : ""
+          : `${diff > 0 ? "+" : "−"}${fmtNum(Math.abs(diff))}`,
+      deltaStyle: `font-size:11px;font-weight:700;color:${GREY4};letter-spacing:0.01em;white-space:nowrap`,
+      official: isOfficial,
+    };
+  });
+}
+
 // バッジの寸法。"compact" は樹形図ノード内（幅が限られるので一回り小さい）。
 const BADGE_SIZE = {
   normal: { font: 10, pad: "2px 7px", padOutline: "1px 6px", border: 1.5 },
@@ -253,6 +316,9 @@ function buildGroupTrack(
   Y0: number,
   Y1: number,
   trackW: number,
+  genspecs: GenSpecs,
+  /** その世代に公式諸元（specs.json）があれば返す。無ければ undefined */
+  officialFor: (label: string, year: number) => VehicleSpecs | undefined,
 ): LineageGroup {
   // ---- 縦位置レイアウト（グループ内ローカル） ----
   // 派生（derivativeOf）は配列上で親の直上に置く慣習。
@@ -327,6 +393,14 @@ function buildGroupTrack(
       const dim = np.status === "discontinued" ? 0.55 : 1;
       const dimBorder = np.status === "discontinued" ? GREY2 : GREY3;
 
+      // 主要寸法と前世代差分（gi=0 の初代は比較対象が無いので差分は空になる）
+      const byYear = genspecs[np.label];
+      const genSpecRows = buildGenSpecRows(
+        byYear?.[String(year)],
+        gi > 0 ? byYear?.[String(np.generations[gi - 1])] : undefined,
+        officialFor(np.label, year),
+      );
+
       nodes.push({
         label: np.label,
         year,
@@ -337,6 +411,8 @@ function buildGroupTrack(
         imageThumb: thumbPath(np.images?.[String(year)]),
         powertrains,
         drives,
+        genSpecRows,
+        hasEstimatedSpecs: genSpecRows.some((r) => r.text !== "" && !r.official),
         silColor: sil,
         thumbStyle: `width:100%;height:26px;background:${thumbBg};border-radius:5px;display:flex;align-items:center;justify-content:center;margin-bottom:5px`,
         genStyle: `font-size:10px;font-weight:700;color:${gc};letter-spacing:0.01em;line-height:1`,
@@ -428,9 +504,20 @@ export function buildLineageView(
   genealogy: Genealogy,
   lineup: Lineup,
   specs: Specs,
+  genspecs: GenSpecs,
   nowYear = 2026,
 ): LineageView {
   const nameplates = genealogy.nameplates;
+
+  // 公式諸元（specs.json）は lineup の車種の targetGen 世代にだけ存在する。
+  // その世代のノードでは推定値（genspecs）ではなくこちらを優先する。
+  const officialByKey = new Map<string, VehicleSpecs>();
+  for (const v of lineup.vehicles) {
+    const np = nameplates.find((n) => n.label === v.name);
+    const year = np?.currentYear ?? np?.generations[np.generations.length - 1];
+    if (year != null && specs[v.name]) officialByKey.set(`${v.name}::${year}`, specs[v.name]);
+  }
+  const officialFor = (label: string, year: number) => officialByKey.get(`${label}::${year}`);
 
   // ---- 共有タイムライン幾何 ----
   const allYears = nameplates.flatMap((np) => np.generations);
@@ -446,7 +533,9 @@ export function buildLineageView(
   for (const cat of CATEGORIES) {
     const members = nameplates.filter((np) => np.category === cat.id);
     if (members.length === 0) continue;
-    groups.push(buildGroupTrack(cat.id, cat.title, members, xFor, Y0, Y1, trackW));
+    groups.push(
+      buildGroupTrack(cat.id, cat.title, members, xFor, Y0, Y1, trackW, genspecs, officialFor),
+    );
   }
 
   // ---- 諸元比較表（車種=行 / 諸元=列） ----

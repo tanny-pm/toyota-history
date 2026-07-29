@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { buildLineageView, type TreeNode } from "./lineage/lineageModel";
-import { genealogy, lineup, specs } from "./data";
+import { genealogy, genspecs, lineup, specs } from "./data";
 import { Header } from "./components/Header";
 import { GenealogySection, nodeKey } from "./components/GenealogySection";
 import { CompareSection } from "./components/CompareSection";
@@ -15,7 +15,7 @@ export default function App() {
     const source = activeOnly
       ? { ...genealogy, nameplates: genealogy.nameplates.filter((np) => np.status === "active") }
       : genealogy;
-    return buildLineageView(source, lineup, specs);
+    return buildLineageView(source, lineup, specs, genspecs);
   }, [activeOnly]);
 
   // 選択中ノードのキー（label::year）。null なら詳細パネルは閉じている。

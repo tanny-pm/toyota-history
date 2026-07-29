@@ -122,3 +122,22 @@ export type VehicleSpecs = Record<string, string | number | PriceRange>;
 
 /** 車種名（LineupVehicle.name）→ 諸元 */
 export type Specs = Record<string, VehicleSpecs>;
+
+// ---- 世代別の主要寸法（手書き相当の生成データ: data/genspecs.json） ----
+
+/**
+ * 1世代ぶんの主要寸法。全世代ぶんの公式諸元は存在しない（toyota.jp の PDF は現行のみ）ため、
+ * この層は水準B の生成データで、出典を持たない推定値である。
+ * 公式値がある現行世代は specs.json 側が優先される（GenSpecs はフォールバックと差分計算に使う）。
+ * 単位は length/width/height/wheelbase=mm、weight=kg。欠損は undefined で表す。
+ */
+export interface GenerationSpecs {
+  length?: number;
+  width?: number;
+  height?: number;
+  wheelbase?: number;
+  weight?: number;
+}
+
+/** ネームプレート名 → 世代の年（文字列）→ 主要寸法 */
+export type GenSpecs = Record<string, Record<string, GenerationSpecs>>;
