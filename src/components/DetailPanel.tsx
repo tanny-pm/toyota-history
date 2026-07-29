@@ -1,12 +1,48 @@
 import { useEffect, useState } from "react";
 import { driveMeta, powertrainMeta } from "../data/badges";
 import { css } from "../lib/css";
-import { driveBadges, powertrainBadges } from "../lineage/lineageModel";
+import { adjacentGenerations, driveBadges, powertrainBadges } from "../lineage/lineageModel";
 import type { LineageView, TreeNode } from "../lineage/lineageModel";
 import { CarSilhouette } from "./CarSilhouette";
 
 // 詳細パネルに抜粋表示する主要諸元（ラベルの前方一致で列を特定する。単位付きヘッダにも対応）。
 const SPEC_PICKS = ["ボディタイプ", "全長", "エンジン", "最高出力", "価格帯"];
+
+/** 前後の世代へ移るボタン1つ分。target が無い端では、位置を保ったまま無効化する。 */
+function GenerationNav({
+  target,
+  dir,
+  onNavigate,
+}: {
+  target?: TreeNode;
+  dir: "prev" | "next";
+  onNavigate: (node: TreeNode) => void;
+}) {
+  const prev = dir === "prev";
+  return (
+    <button
+      type="button"
+      disabled={target == null}
+      onClick={() => target && onNavigate(target)}
+      aria-label={target ? `${target.genLabel}（${target.year}年）へ` : undefined}
+      className={
+        "flex min-w-0 flex-1 items-center gap-2 rounded-md border border-line px-3 py-2 text-left " +
+        "enabled:hover:bg-surface-sunken disabled:opacity-35 " +
+        (prev ? "" : "flex-row-reverse text-right")
+      }
+    >
+      <span aria-hidden className="flex-none text-[13px] text-fg-subtle">
+        {prev ? "←" : "→"}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-[12px] font-bold text-fg-muted">
+          {target ? target.genLabel : prev ? "最初の世代" : "最新の世代"}
+        </span>
+        {target && <span className="block text-[10px] text-fg-subtle">{target.year}年</span>}
+      </span>
+    </button>
+  );
+}
 
 /**
  * 樹形図ノードのクリックで右からスライドインする詳細パネル。
@@ -17,10 +53,13 @@ export function DetailPanel({
   node,
   view,
   onClose,
+  onNavigate,
 }: {
   node: TreeNode | null;
   view: LineageView;
   onClose: () => void;
+  /** 同じネームプレートの前後の世代へ移る（樹形図の選択も動く） */
+  onNavigate: (node: TreeNode) => void;
 }) {
   const open = node != null;
   // 閉じるアニメーション中も中身を見せるため、直近の非 null ノードを保持する。
@@ -29,15 +68,20 @@ export function DetailPanel({
     if (node) setShown(node);
   }, [node]);
 
-  // Esc で閉じる。
+  // 前後の世代（開いている間だけ意味を持つ。端では undefined）。
+  const { prev, next } = node ? adjacentGenerations(view, node) : {};
+
+  // Esc で閉じる。左右キーで世代を送る。
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
+      if (e.key === "ArrowLeft" && prev) onNavigate(prev);
+      if (e.key === "ArrowRight" && next) onNavigate(next);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open, onClose]);
+  }, [open, onClose, onNavigate, prev, next]);
 
   const n = shown;
 
@@ -108,6 +152,12 @@ export function DetailPanel({
               >
                 ×
               </button>
+            </div>
+
+            {/* 世代送り（同じネームプレートの前後へ。端は無効化して位置を保つ） */}
+            <div className="flex items-stretch gap-2 border-b border-line px-6 py-3">
+              <GenerationNav target={prev} dir="prev" onNavigate={onNavigate} />
+              <GenerationNav target={next} dir="next" onNavigate={onNavigate} />
             </div>
 
             {/* 中身（スクロール） */}

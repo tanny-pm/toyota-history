@@ -60,6 +60,8 @@ export interface TreeNode {
   powertrains: Powertrain[];
   /** この世代の駆動方式（表示順に整列済み。データ未設定なら空） */
   drives: DriveLayout[];
+  /** トラック座標でのノード中心の x（横スクロールで中央に寄せるのに使う） */
+  x: number;
   silColor: string;
   thumbStyle: string;
   genStyle: string;
@@ -314,6 +316,7 @@ function buildGroupTrack(
         imageThumb: thumbPath(np.images?.[String(year)]),
         powertrains,
         drives,
+        x,
         silColor: sil,
         thumbStyle: `width:100%;height:26px;background:${thumbBg};border-radius:5px;display:flex;align-items:center;justify-content:center;margin-bottom:5px`,
         genStyle: `font-size:10px;font-weight:700;color:${gc};letter-spacing:0.01em;line-height:1`,
@@ -403,6 +406,24 @@ function buildGroupTrack(
     trackH,
     trackStyle,
   };
+}
+
+/**
+ * 同じネームプレートの前後の世代ノードを返す（詳細パネルの世代送りに使う）。
+ * ノードは世代順（年の昇順）に積まれているので、その並びの隣を取るだけでよい。
+ * 端では undefined を返す。
+ */
+export function adjacentGenerations(
+  view: LineageView,
+  node: TreeNode,
+): { prev?: TreeNode; next?: TreeNode } {
+  const siblings = view.groups
+    .flatMap((g) => g.nodes)
+    .filter((n) => n.label === node.label)
+    .sort((a, b) => a.year - b.year);
+  const i = siblings.findIndex((n) => n.year === node.year);
+  if (i < 0) return {};
+  return { prev: siblings[i - 1], next: siblings[i + 1] };
 }
 
 export function buildLineageView(
