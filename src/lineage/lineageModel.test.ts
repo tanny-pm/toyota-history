@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildLineageView } from "./lineageModel";
+import { adjacentGenerations, buildLineageView } from "./lineageModel";
 import { genealogy, lineup, specs } from "../data";
 import { CATEGORIES, categoryTitle } from "../data/categories";
 
@@ -50,6 +50,46 @@ describe("buildLineageView", () => {
       expect(view.axis.Y0).toBe(min);
       expect(view.axis.Y1).toBeGreaterThanOrEqual(2026);
     });
+  });
+
+  describe("adjacentGenerations（詳細パネルの世代送り）", () => {
+    const crown = allNodes.filter((n) => n.label === "クラウン").sort((a, b) => a.year - b.year);
+
+    it("中間の世代は前後とも隣の年を指す", () => {
+      const mid = crown[3];
+      const { prev, next } = adjacentGenerations(view, mid);
+      expect(prev?.year).toBe(crown[2].year);
+      expect(next?.year).toBe(crown[4].year);
+    });
+
+    it("初代に prev は無く、最新世代に next は無い", () => {
+      expect(adjacentGenerations(view, crown[0]).prev).toBeUndefined();
+      expect(adjacentGenerations(view, crown[crown.length - 1]).next).toBeUndefined();
+    });
+
+    it("別のネームプレートへは移らない", () => {
+      for (const n of allNodes) {
+        const { prev, next } = adjacentGenerations(view, n);
+        expect(prev?.label ?? n.label).toBe(n.label);
+        expect(next?.label ?? n.label).toBe(n.label);
+      }
+    });
+
+    it("統合した系統は素の車種から GR 世代へ送れる（86 → GR86）", () => {
+      const first = allNodes.find((n) => n.label === "86 / GR86" && n.year === 2012)!;
+      expect(adjacentGenerations(view, first).next?.year).toBe(2021);
+    });
+  });
+
+  it("ノードは中心の x を持ち、世代順に単調増加する", () => {
+    for (const g of view.groups) {
+      const byLabel = new Map<string, number[]>();
+      for (const n of g.nodes) byLabel.set(n.label, [...(byLabel.get(n.label) ?? []), n.x]);
+      for (const [label, xs] of byLabel) {
+        expect(xs, `${label} の x が世代順に並んでいない`).toEqual([...xs].sort((a, b) => a - b));
+        expect(xs.every((x) => x > 0)).toBe(true);
+      }
+    }
   });
 
   it("後継としての GR は素の車種と1系統に統合される（86 / GR86）", () => {

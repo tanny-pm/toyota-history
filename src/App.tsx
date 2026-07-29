@@ -27,6 +27,9 @@ export default function App() {
   const handleSelect = (node: TreeNode) =>
     setSelectedKey((prev) => (prev === nodeKey(node) ? null : nodeKey(node)));
 
+  // 詳細パネルの世代送り。トグルではなく必ずそのノードを開く。
+  const handleNavigate = (node: TreeNode) => setSelectedKey(nodeKey(node));
+
   return (
     <div className="mx-auto max-w-[1200px] px-6 pt-0 pb-24">
       <Header />
@@ -38,7 +41,12 @@ export default function App() {
         onActiveOnlyChange={setActiveOnly}
       />
       <CompareSection view={view} />
-      <DetailPanel node={selectedNode} view={view} onClose={() => setSelectedKey(null)} />
+      <DetailPanel
+        node={selectedNode}
+        view={view}
+        onClose={() => setSelectedKey(null)}
+        onNavigate={handleNavigate}
+      />
     </div>
   );
 }

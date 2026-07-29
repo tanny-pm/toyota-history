@@ -71,6 +71,23 @@ function CategoryGroup({
     if (el) el.scrollLeft = el.scrollWidth;
   }, [open, group.trackW]);
 
+  // 選択中のノードがこのグループにあれば、その世代を中央へ寄せる。
+  // 詳細パネルの世代送りで表示中の世代が視界の外に出ないようにするための追従で、
+  // 上の「右端から」よりあとに書いて、両方が走る場面ではこちらを勝たせている。
+  const selected = selectedKey != null && group.nodes.find((n) => nodeKey(n) === selectedKey);
+  const selectedX = selected ? selected.x : null;
+  useEffect(() => {
+    const el = trackRef.current;
+    if (!el || !open || selectedX == null) return;
+    const left = selectedX - el.clientWidth / 2;
+    el.scrollTo({ left, behavior: "smooth" });
+    // 世代を続けて送ると、進行中の smooth に対する再指定がブラウザに取りこぼされ、
+    // 途中の世代の位置で止まってしまう。最後の1回だけ最終位置を当て直して確実に合わせる
+    // （1手ずつ送るぶんには smooth が先に到達しているので、この代入は何も動かさない）。
+    const settle = setTimeout(() => el.scrollTo({ left, behavior: "auto" }), 600);
+    return () => clearTimeout(settle);
+  }, [open, selectedX]);
+
   return (
     <div className="border-b border-line last:border-b-0">
       {/* カテゴリ見出し（縦スクロール追従・クリックで開閉） */}
