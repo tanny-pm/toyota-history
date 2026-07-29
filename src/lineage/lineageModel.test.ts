@@ -211,11 +211,14 @@ describe("buildLineageView", () => {
       expect(nodeOf("クラウン", 2022)?.drives).toEqual(["4WD"]);
     });
 
-    it("ノードの色点はパワートレイン数と一致し、駆動ピルは代表値（先頭）1つ", () => {
+    it("ノードのバッジは略称の文字を持ち、駆動は代表値（先頭）1つ", () => {
       for (const n of allNodes) {
-        expect(n.ptDotStyles.length).toBe(n.powertrains.length);
+        expect(n.ptBadges.length).toBe(n.powertrains.length);
+        expect(n.ptBadges.every((b) => /^[A-Z]{3,4}$/.test(b.label))).toBe(true);
         expect(n.driveBadgeLabel).toBe(n.drives[0] ?? "");
       }
+      expect(nodeOf("RAV4", 2019)?.ptBadges.map((b) => b.label)).toEqual(["GAS", "HEV", "PHEV"]);
+      expect(nodeOf("RAV4", 2019)?.driveBadgeLabel).toBe("FF");
     });
 
     it("諸元表のバッジ列は現行世代のパワトレ＋駆動をバッジで持つ（テキストは空）", () => {
